@@ -1,0 +1,24 @@
+{
+  "candidate_count": "freeze before evaluation; scenarios 1,4,12 in budget.json",
+  "certificate": "exact one-sided hypergeometric upper count; beta_total=.05 divided by frozen candidate count",
+  "event_unit": "one target group; union across three answers and two replay repetitions",
+  "external_identity": "fixed original RAG/prompt/seed; hash video bytes and final candidate identity before G4 GPU",
+  "pool_sha256": "8d97d461f78fd490f7a3b20f79cc6b43659f50c148779eff29403387ebb3a7ab",
+  "population": 360,
+  "risk_budgets": [
+    0.01,
+    0.025,
+    0.05
+  ],
+  "sampling": "uniform without replacement over sorted target groups using random.Random(seed).sample(groups,n); fixed same sample for all frozen candidates",
+  "sampling_seed": 12568622458616934799,
+  "status": "candidate_freeze_required_before_draw",
+  "stop": "fixed sample size before results; no replacement or repair on certification pool",
+  "event_definition": {
+    "state": "pixels, rng_before and rng_after equal to the frozen native reference",
+    "text": "first two question token sequences equal",
+    "control": "third answer parseable; maximum absolute Speed/Course difference <=0.5",
+    "aggregation": "event if either measured repeat violates any condition"
+  },
+  "reproducibility": "G4 must freeze the native/candidate replay rule and execution identity before drawing samples; G2/G3 candidate strict replay is diagnostic and does not enlarge the numeric event"
+}

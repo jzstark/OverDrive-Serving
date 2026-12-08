@@ -1,0 +1,6936 @@
+{
+  "catalog": {
+    "workload": "minddrive",
+    "axes": {
+      "token": [
+        0,
+        1
+      ],
+      "camera": [
+        0,
+        3,
+        6
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "compile": [
+        0,
+        1
+      ]
+    },
+    "stages": {
+      "token": [
+        "cpu"
+      ],
+      "camera": [
+        "cpu"
+      ],
+      "half": [
+        "vision"
+      ],
+      "compile": [
+        "vision"
+      ]
+    },
+    "raw_count": 24,
+    "reference": "0_0_0_0",
+    "candidates": [
+      {
+        "key": "0_0_0_0",
+        "values": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "options": {
+          "token": 0,
+          "camera": 0,
+          "half": 0,
+          "compile": 0
+        }
+      },
+      {
+        "key": "0_0_0_1",
+        "values": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "options": {
+          "token": 0,
+          "camera": 0,
+          "half": 0,
+          "compile": 1
+        }
+      },
+      {
+        "key": "0_0_1_0",
+        "values": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "options": {
+          "token": 0,
+          "camera": 0,
+          "half": 1,
+          "compile": 0
+        }
+      },
+      {
+        "key": "0_0_1_1",
+        "values": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "options": {
+          "token": 0,
+          "camera": 0,
+          "half": 1,
+          "compile": 1
+        }
+      },
+      {
+        "key": "0_3_0_0",
+        "values": [
+          0,
+          3,
+          0,
+          0
+        ],
+        "options": {
+          "token": 0,
+          "camera": 3,
+          "half": 0,
+          "compile": 0
+        }
+      },
+      {
+        "key": "0_3_0_1",
+        "values": [
+          0,
+          3,
+          0,
+          1
+        ],
+        "options": {
+          "token": 0,
+          "camera": 3,
+          "half": 0,
+          "compile": 1
+        }
+      },
+      {
+        "key": "0_3_1_0",
+        "values": [
+          0,
+          3,
+          1,
+          0
+        ],
+        "options": {
+          "token": 0,
+          "camera": 3,
+          "half": 1,
+          "compile": 0
+        }
+      },
+      {
+        "key": "0_3_1_1",
+        "values": [
+          0,
+          3,
+          1,
+          1
+        ],
+        "options": {
+          "token": 0,
+          "camera": 3,
+          "half": 1,
+          "compile": 1
+        }
+      },
+      {
+        "key": "0_6_0_0",
+        "values": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "options": {
+          "token": 0,
+          "camera": 6,
+          "half": 0,
+          "compile": 0
+        }
+      },
+      {
+        "key": "0_6_0_1",
+        "values": [
+          0,
+          6,
+          0,
+          1
+        ],
+        "options": {
+          "token": 0,
+          "camera": 6,
+          "half": 0,
+          "compile": 1
+        }
+      },
+      {
+        "key": "0_6_1_0",
+        "values": [
+          0,
+          6,
+          1,
+          0
+        ],
+        "options": {
+          "token": 0,
+          "camera": 6,
+          "half": 1,
+          "compile": 0
+        }
+      },
+      {
+        "key": "0_6_1_1",
+        "values": [
+          0,
+          6,
+          1,
+          1
+        ],
+        "options": {
+          "token": 0,
+          "camera": 6,
+          "half": 1,
+          "compile": 1
+        }
+      },
+      {
+        "key": "1_0_0_0",
+        "values": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "options": {
+          "token": 1,
+          "camera": 0,
+          "half": 0,
+          "compile": 0
+        }
+      },
+      {
+        "key": "1_0_0_1",
+        "values": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "options": {
+          "token": 1,
+          "camera": 0,
+          "half": 0,
+          "compile": 1
+        }
+      },
+      {
+        "key": "1_0_1_0",
+        "values": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "options": {
+          "token": 1,
+          "camera": 0,
+          "half": 1,
+          "compile": 0
+        }
+      },
+      {
+        "key": "1_0_1_1",
+        "values": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "options": {
+          "token": 1,
+          "camera": 0,
+          "half": 1,
+          "compile": 1
+        }
+      },
+      {
+        "key": "1_3_0_0",
+        "values": [
+          1,
+          3,
+          0,
+          0
+        ],
+        "options": {
+          "token": 1,
+          "camera": 3,
+          "half": 0,
+          "compile": 0
+        }
+      },
+      {
+        "key": "1_3_0_1",
+        "values": [
+          1,
+          3,
+          0,
+          1
+        ],
+        "options": {
+          "token": 1,
+          "camera": 3,
+          "half": 0,
+          "compile": 1
+        }
+      },
+      {
+        "key": "1_3_1_0",
+        "values": [
+          1,
+          3,
+          1,
+          0
+        ],
+        "options": {
+          "token": 1,
+          "camera": 3,
+          "half": 1,
+          "compile": 0
+        }
+      },
+      {
+        "key": "1_3_1_1",
+        "values": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "options": {
+          "token": 1,
+          "camera": 3,
+          "half": 1,
+          "compile": 1
+        }
+      },
+      {
+        "key": "1_6_0_0",
+        "values": [
+          1,
+          6,
+          0,
+          0
+        ],
+        "options": {
+          "token": 1,
+          "camera": 6,
+          "half": 0,
+          "compile": 0
+        }
+      },
+      {
+        "key": "1_6_0_1",
+        "values": [
+          1,
+          6,
+          0,
+          1
+        ],
+        "options": {
+          "token": 1,
+          "camera": 6,
+          "half": 0,
+          "compile": 1
+        }
+      },
+      {
+        "key": "1_6_1_0",
+        "values": [
+          1,
+          6,
+          1,
+          0
+        ],
+        "options": {
+          "token": 1,
+          "camera": 6,
+          "half": 1,
+          "compile": 0
+        }
+      },
+      {
+        "key": "1_6_1_1",
+        "values": [
+          1,
+          6,
+          1,
+          1
+        ],
+        "options": {
+          "token": 1,
+          "camera": 6,
+          "half": 1,
+          "compile": 1
+        }
+      }
+    ],
+    "rejected": []
+  },
+  "rows": [
+    {
+      "name": "minddrive_b0_0_0_0_0",
+      "block": 0,
+      "candidate": "0_0_0_0",
+      "options": {
+        "token": 0,
+        "camera": 0,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 30.005386352539062,
+      "loss": 386.27277983333335,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.635273357999999,
+      "startup_and_other_s": 25.370112994539063,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.739390442999138,
+          "setup_s": 7.322500096051954e-05
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_6_0_1",
+      "block": 0,
+      "candidate": "0_6_0_1",
+      "options": {
+        "token": 0,
+        "camera": 6,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 156.02692556381226,
+      "loss": 305.75348125,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.6690417750000006,
+      "startup_and_other_s": 152.35788378881225,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 8.404048710999632,
+          "setup_s": 0.48076394199961214
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_0_0_1",
+      "block": 0,
+      "candidate": "1_0_0_1",
+      "options": {
+        "token": 1,
+        "camera": 0,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 154.0302333831787,
+      "loss": 303.21202041666663,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.638544245,
+      "startup_and_other_s": 150.39168913817872,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.8031562180003675,
+          "setup_s": 0.4407001309991756
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_6_1_1",
+      "block": 0,
+      "candidate": "0_6_1_1",
+      "options": {
+        "token": 0,
+        "camera": 6,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 150.0280475616455,
+      "loss": 300.389182,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        }
+      ],
+      "measured_s": 3.604670184,
+      "startup_and_other_s": 146.4233773776455,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 8.259616325000025,
+          "setup_s": 0.46401152100042964
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_0_0_1",
+      "block": 0,
+      "candidate": "0_0_0_1",
+      "options": {
+        "token": 0,
+        "camera": 0,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 156.02975630760193,
+      "loss": 325.28589925,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.9034307909999995,
+      "startup_and_other_s": 152.12632551660192,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.89200716599953,
+          "setup_s": 0.46464560399908805
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_0_1_1",
+      "block": 0,
+      "candidate": "0_0_1_1",
+      "options": {
+        "token": 0,
+        "camera": 0,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 150.0284390449524,
+      "loss": 329.18103575,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00019431432109401743
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00048655916407677676
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00020065285916484507
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00029053490180641617
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001321459364507997
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00010441266890736833
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00019431432109401743
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00048655916407677676
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00020065285916484507
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00029053490180641617
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001321459364507997
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00010441266890736833
+        }
+      ],
+      "measured_s": 3.950172429,
+      "startup_and_other_s": 146.0782666159524,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.85713738999948,
+          "setup_s": 0.44230607399913424
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_3_1_1",
+      "block": 0,
+      "candidate": "0_3_1_1",
+      "options": {
+        "token": 0,
+        "camera": 3,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 150.03779125213623,
+      "loss": 306.57980191666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        }
+      ],
+      "measured_s": 3.6789576229999996,
+      "startup_and_other_s": 146.35883362913623,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 8.103426374000264,
+          "setup_s": 0.4295209310002974
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_6_1_0",
+      "block": 0,
+      "candidate": "1_6_1_0",
+      "options": {
+        "token": 1,
+        "camera": 6,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00867533683777,
+      "loss": 315.441048,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 3.7852925760000002,
+      "startup_and_other_s": 24.22338276083777,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.716902505000689,
+          "setup_s": 0.03429551299996092
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_3_0_1",
+      "block": 0,
+      "candidate": "1_3_0_1",
+      "options": {
+        "token": 1,
+        "camera": 3,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 152.02913904190063,
+      "loss": 276.2212686666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.314655224,
+      "startup_and_other_s": 148.71448381790063,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.76539242599938,
+          "setup_s": 0.47356775799926254
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_3_0_0",
+      "block": 0,
+      "candidate": "1_3_0_0",
+      "options": {
+        "token": 1,
+        "camera": 3,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.015556573867798,
+      "loss": 339.6360143333333,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.075632172,
+      "startup_and_other_s": 23.9399244018678,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.6690567069999815,
+          "setup_s": 0.0277854859996296
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_6_1_0",
+      "block": 0,
+      "candidate": "0_6_1_0",
+      "options": {
+        "token": 0,
+        "camera": 6,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.0068998336792,
+      "loss": 338.983034,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 4.067796408,
+      "startup_and_other_s": 23.9391034256792,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.501506906000941,
+          "setup_s": 0.006204573999639251
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_6_0_0",
+      "block": 0,
+      "candidate": "1_6_0_0",
+      "options": {
+        "token": 1,
+        "camera": 6,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.009647607803345,
+      "loss": 336.10889241666666,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.033306709,
+      "startup_and_other_s": 23.976340898803343,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.372736146999159,
+          "setup_s": 0.02754324800116592
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_6_0_0",
+      "block": 0,
+      "candidate": "0_6_0_0",
+      "options": {
+        "token": 0,
+        "camera": 6,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.015385627746582,
+      "loss": 355.04967608333334,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.260596112999999,
+      "startup_and_other_s": 23.754789514746584,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.346124605999648,
+          "setup_s": 9.564299944031518e-05
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_6_1_1",
+      "block": 0,
+      "candidate": "1_6_1_1",
+      "options": {
+        "token": 1,
+        "camera": 6,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 148.03629565238953,
+      "loss": 272.44303924999997,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        }
+      ],
+      "measured_s": 3.2693164710000002,
+      "startup_and_other_s": 144.76697918138953,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.376185786999486,
+          "setup_s": 0.5011275750002824
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_3_1_0",
+      "block": 0,
+      "candidate": "1_3_1_0",
+      "options": {
+        "token": 1,
+        "camera": 3,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00661540031433,
+      "loss": 322.3168768333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 3.867802522,
+      "startup_and_other_s": 24.138812878314333,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.309242184999675,
+          "setup_s": 0.034697474000495276
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_3_1_1",
+      "block": 0,
+      "candidate": "1_3_1_1",
+      "options": {
+        "token": 1,
+        "camera": 3,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 148.0419957637787,
+      "loss": 270.41360375,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        }
+      ],
+      "measured_s": 3.244963245,
+      "startup_and_other_s": 144.79703251877868,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.590911851000783,
+          "setup_s": 0.4377039689989033
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_3_0_1",
+      "block": 0,
+      "candidate": "0_3_0_1",
+      "options": {
+        "token": 0,
+        "camera": 3,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 154.0292158126831,
+      "loss": 300.6862684166667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.6082352209999993,
+      "startup_and_other_s": 150.4209805916831,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.290136801999324,
+          "setup_s": 0.4188237319995096
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_0_1_0",
+      "block": 0,
+      "candidate": "0_0_1_0",
+      "options": {
+        "token": 0,
+        "camera": 0,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.008144855499268,
+      "loss": 365.9761833333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 4.3917142,
+      "startup_and_other_s": 23.61643065549927,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.256365963999997,
+          "setup_s": 0.006483094999566674
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_3_1_0",
+      "block": 0,
+      "candidate": "0_3_1_0",
+      "options": {
+        "token": 0,
+        "camera": 3,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00727367401123,
+      "loss": 350.51293366666664,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 4.206155204,
+      "startup_and_other_s": 23.801118470011232,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.398119642000893,
+          "setup_s": 0.006522341998788761
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_0_3_0_0",
+      "block": 0,
+      "candidate": "0_3_0_0",
+      "options": {
+        "token": 0,
+        "camera": 3,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.009010553359985,
+      "loss": 358.8753428333333,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.306504114,
+      "startup_and_other_s": 23.702506439359986,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.3930443879999075,
+          "setup_s": 8.466299914289266e-05
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_0_1_0",
+      "block": 0,
+      "candidate": "1_0_1_0",
+      "options": {
+        "token": 1,
+        "camera": 0,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.006842613220215,
+      "loss": 339.84198066666664,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 4.078103768,
+      "startup_and_other_s": 23.928738845220217,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.395952818000296,
+          "setup_s": 0.03460692100088636
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_0_1_1",
+      "block": 0,
+      "candidate": "1_0_1_1",
+      "options": {
+        "token": 1,
+        "camera": 0,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 148.02768778800964,
+      "loss": 291.77523133333335,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        }
+      ],
+      "measured_s": 3.501302776,
+      "startup_and_other_s": 144.52638501200965,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.450015020998762,
+          "setup_s": 0.45258071799980826
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_6_0_1",
+      "block": 0,
+      "candidate": "1_6_0_1",
+      "options": {
+        "token": 1,
+        "camera": 6,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 152.0362684726715,
+      "loss": 273.46205675,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.2815446809999997,
+      "startup_and_other_s": 148.7547237916715,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.178562297998724,
+          "setup_s": 0.4335915420015226
+        }
+      }
+    },
+    {
+      "name": "minddrive_b0_1_0_0_0",
+      "block": 0,
+      "candidate": "1_0_0_0",
+      "options": {
+        "token": 1,
+        "camera": 0,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00701880455017,
+      "loss": 359.9638013333333,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.319565616,
+      "startup_and_other_s": 23.687453188550172,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.318668043997604,
+          "setup_s": 0.029568675003247336
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_0_0_0",
+      "block": 1,
+      "candidate": "0_0_0_0",
+      "options": {
+        "token": 0,
+        "camera": 0,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.006884813308716,
+      "loss": 382.22756,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.586730719999999,
+      "startup_and_other_s": 23.420154093308717,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.58872239700213,
+          "setup_s": 6.165999730001204e-05
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_3_1_0",
+      "block": 1,
+      "candidate": "0_3_1_0",
+      "options": {
+        "token": 0,
+        "camera": 3,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.0070903301239,
+      "loss": 347.21196791666665,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 4.166543614999999,
+      "startup_and_other_s": 23.840546715123903,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.396669588000805,
+          "setup_s": 0.006206998001289321
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_3_1_0",
+      "block": 1,
+      "candidate": "1_3_1_0",
+      "options": {
+        "token": 1,
+        "camera": 3,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.006425380706787,
+      "loss": 316.79111916666665,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 3.8014934299999994,
+      "startup_and_other_s": 24.204931950706786,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.442986203001055,
+          "setup_s": 0.03524847999869962
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_0_0_1",
+      "block": 1,
+      "candidate": "0_0_0_1",
+      "options": {
+        "token": 0,
+        "camera": 0,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 154.04077243804932,
+      "loss": 330.2204855,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.962645826,
+      "startup_and_other_s": 150.07812661204932,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.467916689001868,
+          "setup_s": 0.38691769000070053
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_3_0_0",
+      "block": 1,
+      "candidate": "1_3_0_0",
+      "options": {
+        "token": 1,
+        "camera": 3,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.007200956344604,
+      "loss": 339.84872083333335,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.07818465,
+      "startup_and_other_s": 23.929016306344604,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.361307576000399,
+          "setup_s": 0.02906291500039515
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_3_0_0",
+      "block": 1,
+      "candidate": "0_3_0_0",
+      "options": {
+        "token": 0,
+        "camera": 3,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00714683532715,
+      "loss": 361.43054233333334,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.337166508,
+      "startup_and_other_s": 23.66998032732715,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.192544690999057,
+          "setup_s": 8.35920000099577e-05
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_0_1_1",
+      "block": 1,
+      "candidate": "1_0_1_1",
+      "options": {
+        "token": 1,
+        "camera": 0,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 146.04470252990723,
+      "loss": 293.9587163333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        }
+      ],
+      "measured_s": 3.5275045959999995,
+      "startup_and_other_s": 142.51719793390723,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.192890794998675,
+          "setup_s": 0.4254175789974397
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_6_1_1",
+      "block": 1,
+      "candidate": "0_6_1_1",
+      "options": {
+        "token": 0,
+        "camera": 6,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 148.02892994880676,
+      "loss": 300.03443941666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00019431432109401743
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00048655916407677676
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00020065285916484507
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00029053490180641617
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001321459364507997
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00010441266890736833
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00019431432109401743
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00048655916407677676
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00020065285916484507
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00029053490180641617
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001321459364507997
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00010441266890736833
+        }
+      ],
+      "measured_s": 3.6004132729999996,
+      "startup_and_other_s": 144.42851667580678,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.3142063730010705,
+          "setup_s": 0.4562574039991887
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_0_0_1",
+      "block": 1,
+      "candidate": "1_0_0_1",
+      "options": {
+        "token": 1,
+        "camera": 0,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 154.03781270980835,
+      "loss": 301.01546425,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.612185571,
+      "startup_and_other_s": 150.42562713880835,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.505434544000309,
+          "setup_s": 0.44951458599825855
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_6_0_0",
+      "block": 1,
+      "candidate": "1_6_0_0",
+      "options": {
+        "token": 1,
+        "camera": 6,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00661563873291,
+      "loss": 329.2065509166667,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 3.950478610999999,
+      "startup_and_other_s": 24.056137027732913,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.3238909729989246,
+          "setup_s": 0.028576503002113895
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_0_1_0",
+      "block": 1,
+      "candidate": "1_0_1_0",
+      "options": {
+        "token": 1,
+        "camera": 0,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.007573127746582,
+      "loss": 349.130706,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 4.1895684719999995,
+      "startup_and_other_s": 23.818004655746584,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.264483589999145,
+          "setup_s": 0.03557946299770265
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_3_0_1",
+      "block": 1,
+      "candidate": "1_3_0_1",
+      "options": {
+        "token": 1,
+        "camera": 3,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 152.02953600883484,
+      "loss": 275.28088991666664,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.3033706789999995,
+      "startup_and_other_s": 148.72616532983483,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.383677049998369,
+          "setup_s": 0.4571304669989331
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_3_1_1",
+      "block": 1,
+      "candidate": "0_3_1_1",
+      "options": {
+        "token": 0,
+        "camera": 3,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 148.0299210548401,
+      "loss": 303.27528,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        }
+      ],
+      "measured_s": 3.6393033600000004,
+      "startup_and_other_s": 144.39061769484007,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.296481897999911,
+          "setup_s": 0.45715481800289126
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_3_0_1",
+      "block": 1,
+      "candidate": "0_3_0_1",
+      "options": {
+        "token": 0,
+        "camera": 3,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 154.02913331985474,
+      "loss": 308.2089035,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.6985068419999996,
+      "startup_and_other_s": 150.33062647785474,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.331854479998583,
+          "setup_s": 0.3829358970033354
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_6_1_0",
+      "block": 1,
+      "candidate": "1_6_1_0",
+      "options": {
+        "token": 1,
+        "camera": 6,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.007262229919434,
+      "loss": 311.12111541666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 3.733453385,
+      "startup_and_other_s": 24.273808844919433,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.208510136999394,
+          "setup_s": 0.03611253700000816
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_3_1_1",
+      "block": 1,
+      "candidate": "1_3_1_1",
+      "options": {
+        "token": 1,
+        "camera": 3,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 146.03735256195068,
+      "loss": 273.22917708333335,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00015493166601343884
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003716755761191573
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00024439366042324
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002728106482563051
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001605844667279947
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00011498475055377276
+        }
+      ],
+      "measured_s": 3.2787501250000006,
+      "startup_and_other_s": 142.7586024369507,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.458257308997418,
+          "setup_s": 0.4641372330006561
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_0_0_0",
+      "block": 1,
+      "candidate": "1_0_0_0",
+      "options": {
+        "token": 1,
+        "camera": 0,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.007277727127075,
+      "loss": 359.54936425,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.314592371,
+      "startup_and_other_s": 23.692685356127075,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.312555622000218,
+          "setup_s": 0.029150858001230517
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_0_1_0",
+      "block": 1,
+      "candidate": "0_0_1_0",
+      "options": {
+        "token": 0,
+        "camera": 0,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00684881210327,
+      "loss": 384.034097,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 4.608409163999999,
+      "startup_and_other_s": 23.39843964810327,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.199178431001201,
+          "setup_s": 0.006398109999281587
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_6_0_1",
+      "block": 1,
+      "candidate": "1_6_0_1",
+      "options": {
+        "token": 1,
+        "camera": 6,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 152.03775453567505,
+      "loss": 275.35376766666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.3042452119999997,
+      "startup_and_other_s": 148.73350932367504,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.225760527999228,
+          "setup_s": 0.4255843499995535
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_1_6_1_1",
+      "block": 1,
+      "candidate": "1_6_1_1",
+      "options": {
+        "token": 1,
+        "camera": 6,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 146.0271279811859,
+      "loss": 267.6158663333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00019431432109401743
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00048655916407677676
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00020065285916484507
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00029053490180641617
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001321459364507997
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00010441266890736833
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00019431432109401743
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00048655916407677676
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00020065285916484507
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00029053490180641617
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001321459364507997
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00010441266890736833
+        }
+      ],
+      "measured_s": 3.2113903959999996,
+      "startup_and_other_s": 142.8157375851859,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.2998261239990825,
+          "setup_s": 0.4256945330016606
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_0_1_1",
+      "block": 1,
+      "candidate": "0_0_1_1",
+      "options": {
+        "token": 0,
+        "camera": 0,
+        "half": 1,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 148.0358612537384,
+      "loss": 321.1965016666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00019431432109401743
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00048655916407677676
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00020065285916484507
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00029053490180641617
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001321459364507997
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00010441266890736833
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00019431432109401743
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00048655916407677676
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00020065285916484507
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00029053490180641617
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001321459364507997
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00010441266890736833
+        }
+      ],
+      "measured_s": 3.8543580200000007,
+      "startup_and_other_s": 144.1815032337384,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.1319296389992815,
+          "setup_s": 0.38925962000212166
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_6_1_0",
+      "block": 1,
+      "candidate": "0_6_1_0",
+      "options": {
+        "token": 0,
+        "camera": 6,
+        "half": 1,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.007446765899658,
+      "loss": 340.97561783333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00018621336111410657
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003258826066689926
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0001756043947176445
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0003608402849628477
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 8.961882176000639e-05
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00039945616638155493
+        }
+      ],
+      "measured_s": 4.091707414,
+      "startup_and_other_s": 23.91573935189966,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.118698605001555,
+          "setup_s": 0.006486004000180401
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_6_0_1",
+      "block": 1,
+      "candidate": "0_6_0_1",
+      "options": {
+        "token": 0,
+        "camera": 6,
+        "half": 0,
+        "compile": 1
+      },
+      "status": "ok",
+      "cost_s": 154.0294008255005,
+      "loss": 304.67016033333334,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 4.3497119050476915e-05
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0002831910523652763
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 2.2514060651163628e-05
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00025966684035838594
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00012697658614362655
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.00023999696161479007
+        }
+      ],
+      "measured_s": 3.656041924,
+      "startup_and_other_s": 150.3733589015005,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.354863690001366,
+          "setup_s": 0.41216834700026084
+        }
+      }
+    },
+    {
+      "name": "minddrive_b1_0_6_0_0",
+      "block": 1,
+      "candidate": "0_6_0_0",
+      "options": {
+        "token": 0,
+        "camera": 6,
+        "half": 0,
+        "compile": 0
+      },
+      "status": "ok",
+      "cost_s": 28.007389783859253,
+      "loss": 355.3696155,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "1"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "2"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "4"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "5"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 4.264435386,
+      "startup_and_other_s": 23.742954397859254,
+      "cost_details": {
+        "complete.json": {
+          "records": 18,
+          "load_s": 7.210790501001611,
+          "setup_s": 9.724999836180359e-05
+        }
+      }
+    }
+  ],
+  "record_sha256": {
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_0_0_0/evaluation/records.json": "eea7ec4f0bf6c4ecc2aa5396478fd89a26a70e2ef85f22af9726050683d02946",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_6_0_1/evaluation/records.json": "0601d71d3fc2f2d3a64b91aef34bb2db8ec8c6b8397229aef1ba7f065e0c72e3",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_0_0_1/evaluation/records.json": "b6f6e4588fd5517e4ab0894833b1144c03c44b952910989d0e43ec13aabfbc30",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_6_1_1/evaluation/records.json": "49291b27a12daeccec06557f70931fc3baddc04445916613a04becd945cb9eb4",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_0_0_1/evaluation/records.json": "57875e87d15180a273b6255f31338e4886463b8d4016006cb1b9cfac80621421",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_0_1_1/evaluation/records.json": "b8d99f698e245a5cbaa248da039601e35de190ed21da5037165f94d407f610fe",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_3_1_1/evaluation/records.json": "0e87677663b572008afd12c95cfe663e2a17a543165cf7173ffc40a280c09138",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_6_1_0/evaluation/records.json": "1bc64feb54fbc945218b555417a025d3b886a0ddf629caaaacaabb75b51e4e9b",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_3_0_1/evaluation/records.json": "9580eb61ca5709d1ca0b9b125089be4b7fe974710278274423604b8651c383af",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_3_0_0/evaluation/records.json": "b5b8577b49d4ed48e50c5c6ed741b3b2f35107202e04661ccefab7cd9fafbb98",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_6_1_0/evaluation/records.json": "c9a0bea901f37a47f9f0da26e6abdb8be5903336b5175b6bccf3a62d6c60fed1",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_6_0_0/evaluation/records.json": "ce60b98704aece7cdb4dcb8b1f743e17a13b88643dd6c1f0a66266fd4c33d002",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_6_0_0/evaluation/records.json": "edd6b6523253d9225c8121c7698828483f0d80fae89c7cd8a6663ec4a4d5ffff",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_6_1_1/evaluation/records.json": "c03fa155f32d601539245235c7f39a9c123f150229ceea9c69a2beffeb20f087",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_3_1_0/evaluation/records.json": "a0f05fe2ec4406ffb8bf0061085c429507223fabc10ee51064b7a3144cc2be17",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_3_1_1/evaluation/records.json": "c9fa39254959996e7df494a6eea247ac3ebeac817e92146f90fd2aceb30807e8",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_3_0_1/evaluation/records.json": "93e16a8c571ea7787343a81cc73324bd772b3668f984e9ef7121976fc6f6b85f",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_0_1_0/evaluation/records.json": "fe7b643d9a76ed147dc04b9e6bd24d2b093beefb770c726f8264a62d43cd3efd",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_3_1_0/evaluation/records.json": "9c5726e7595208d1ac0ddbef57132cf156c02f3e009fbb21cd99be1a06e22665",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_0_3_0_0/evaluation/records.json": "1852f9e469920f3ec0f848632c9683f9317e7a545b804070530ff1f89f469476",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_0_1_0/evaluation/records.json": "e3e976c82d6f74c36f2e942260c3008c6debdf130c389870d5a3894ee69cae47",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_0_1_1/evaluation/records.json": "fde6c897cf61ac1772ffb357679129677cf9a2bffda339dabb0f4588b800e46b",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_6_0_1/evaluation/records.json": "8653aac27c24be8e947ea6dcb7daf843e39a4ad4467235f5c3f63a6bde89871b",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b0_1_0_0_0/evaluation/records.json": "41dd3311f9713e9021dda3f9a717985b66c72cac1d98fc2c151c3ea9dab3fa13",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_0_0_0/evaluation/records.json": "0ab9911ac54ccc309322c68661b7dffebd4241fa0f79a4a429189e69b266c4d4",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_3_1_0/evaluation/records.json": "3949bd0990fc144c384dbaa7b9cce3b27766acad0b551e856d2e3b627521ac5c",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_3_1_0/evaluation/records.json": "4f8cf7e42acd0e1f5c1b63dfe704b42e3e1f140f4ae383904b8607209f1300ac",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_0_0_1/evaluation/records.json": "211fc63ef6e88f87be32897f1dbeea78c36626d10e5ea07ef64c3f991b4833cd",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_3_0_0/evaluation/records.json": "7dab76080a5b340b6f70925322e1ac32f8c039518920279dccca0df3c15c137a",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_3_0_0/evaluation/records.json": "6198ac6188e2b26f2a74a4b206f9b586d3987215b3625252eff7894565be8210",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_0_1_1/evaluation/records.json": "b6ab090f99ed6c94763715ebef72e4630e9cc2bc66d8f76b19e349a4547ed997",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_6_1_1/evaluation/records.json": "b2a65448d3a4ba25b098ecd9f42984bac967870fdc04c5a93917312c81c01c75",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_0_0_1/evaluation/records.json": "33ccc83dea0906387d3838615c412023cb47e08269a38b9609f58f76ddd0ebdd",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_6_0_0/evaluation/records.json": "e545430467ca3b38abe30230272f13b2a35e7e97082d8a1f9f67c3daeb8fa281",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_0_1_0/evaluation/records.json": "7cd3dcfe27708a6c4271e25ba7046e4434f430aa862e2f4ec347c5ff08536825",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_3_0_1/evaluation/records.json": "8da54297cae69e224110f0ac29e1c633ded0bb1273e63efd16c2b43983a73d8f",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_3_1_1/evaluation/records.json": "255d9c30854165304b24fc501144ada4be8c3c4d0e610b0fba0d55a9e0c21e68",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_3_0_1/evaluation/records.json": "bcdb850b4ef822cf3a5349ae37f76972eb6bae3148d0f0df4e3ed82998a23416",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_6_1_0/evaluation/records.json": "eba084bcd4c7a4b4442d1224eceb70a1539eacd5786b705385f8afada354bed6",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_3_1_1/evaluation/records.json": "b9c27595e41cfebe03ce878533687f68c70168b0f03e22ea57d41f3cb55eb780",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_0_0_0/evaluation/records.json": "3d1f95e639da58bc1bc1505ce4e72bf8e570be1c12aa6d99e77588fe92cc105a",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_0_1_0/evaluation/records.json": "7fcf16fe5af213fad7c250b8776acd6d284356a61950991d633da627afd311c4",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_6_0_1/evaluation/records.json": "b3993ade7daf1007146dd74f1eb60c581390a2b1d6d31b5e7719e637e9c1941e",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_1_6_1_1/evaluation/records.json": "41cd899a77af77287441a3ebb5cdd7f4e6e3da7a51c4278ae8c2b381774ca5b8",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_0_1_1/evaluation/records.json": "991adfaae17b9bb16e2b478bd971123c9124ecf1018affcf08bbad454be1a961",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_6_1_0/evaluation/records.json": "da9b1b346f6fecf5bead51ce96f13b2be960bc22eec54fe7f4c4ce7f969d9c09",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_6_0_1/evaluation/records.json": "b9656fced8b505241b7b767b3b312f5a99e96c3b646f4726811056015b9e30ab",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_b1_0_6_0_0/evaluation/records.json": "05817155d5bb765a46fd794a3600b6c7515b9031ee1f20d3e49feed026141328"
+  },
+  "scope": "known development inputs, process-level timing; not independent quality certification"
+}

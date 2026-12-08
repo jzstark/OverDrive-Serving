@@ -1,0 +1,4957 @@
+{
+  "status": "complete",
+  "searches": [
+    {
+      "method": "reuse",
+      "seed": 0,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ordinary",
+      "trace": [
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 81.03411355844156,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 92.83033442497253,
+          "process_s": 92.01612329483032,
+          "stages": {
+            "P": 120.80734693103449
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_00/ingest_first.json",
+          "observation_sha256": "b1c58a05fe8bd656ca6e908259b8b3f6b5241332d56b56372ec2e1eae6b60830",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8736.892059,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 110.138673,
+            "budgets": {
+              "400": {
+                "all": 0.17671423701149425,
+                "after_1s": 0.1896588644155844
+              },
+              "500": {
+                "all": 0.4936712987356322,
+                "after_1s": 0.5253717118181818
+              },
+              "1000": {
+                "all": 0.9514098574712644,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.072396964862429
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ordinary",
+          "repeat": 0,
+          "loss": 71.28792890909091,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 90.8325400352478,
+          "process_s": 90.01629304885864,
+          "stages": {
+            "P": 102.68957906896551
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_01/ordinary.json",
+          "observation_sha256": "edeb992f54cf801a5892c2e775231422aef829b61f6dce31274dec63b1d32ac1",
+          "summary": {
+            "rule": "ordinary",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8721.20632,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 100.300342,
+            "budgets": {
+              "400": {
+                "all": 0.27647409022988506,
+                "after_1s": 0.2871207109090909
+              },
+              "500": {
+                "all": 0.5983131706896552,
+                "after_1s": 0.6247830485714285
+              },
+              "1000": {
+                "all": 0.9603300705747126,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.072396964862429
+          },
+          "returncode": 0
+        },
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 93.28034515584416,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 90.84426808357239,
+          "process_s": 90.02587532997131,
+          "stages": {
+            "P": 121.01813837931034,
+            "A": 95.83215585714285,
+            "G": 112.79309194285713
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_02/fixed.json",
+          "observation_sha256": "4b19566ca21e92f8e1c6befa2c5df1958f71cb54f09b0e31374f3909ff08fd28",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8764.276692,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 141.894482,
+            "budgets": {
+              "400": {
+                "all": 0.06892929908045976,
+                "after_1s": 0.06719654844155844
+              },
+              "500": {
+                "all": 0.22984883931034483,
+                "after_1s": 0.23602771727272728
+              },
+              "1000": {
+                "all": 0.957955701954023,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 95.75227135064935,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 90.821852684021,
+          "process_s": 90.02574014663696,
+          "stages": {
+            "P": 128.92353944827587,
+            "A": 95.93775966666666,
+            "G": 110.62708920833333
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_03/every4.json",
+          "observation_sha256": "eed1359ac931408d70ae6c5fc8b83ae0cc840faa51bfb099e1c4f5ff2c8f376e",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8749.339729,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 138.989522,
+            "budgets": {
+              "400": {
+                "all": 0.03909287712643678,
+                "after_1s": 0.042477286493506496
+              },
+              "500": {
+                "all": 0.1195526472413793,
+                "after_1s": 0.12039936441558441
+              },
+              "1000": {
+                "all": 0.521851497816092,
+                "after_1s": 0.510009754025974
+              }
+            },
+            "mean_minADE_m": 1.3672781959176064
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.26489062337663,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 90.83707809448242,
+          "process_s": 90.02694535255432,
+          "stages": {
+            "P": 138.96747237931035,
+            "A": 96.02879688888889,
+            "G": 107.97990111111109
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_04/planned.json",
+          "observation_sha256": "628a710bacd151a2b0f6c84d6c23b0c408b20013141a420baf993bd150d861e2",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8662.530064,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 163.29194,
+            "budgets": {
+              "400": {
+                "all": 0.012720913103448276,
+                "after_1s": 0.007351093766233766
+              },
+              "500": {
+                "all": 0.035709418850574715,
+                "after_1s": 0.020338106753246755
+              },
+              "1000": {
+                "all": 0.1506519475862069,
+                "after_1s": 0.0852731716883117
+              }
+            },
+            "mean_minADE_m": 1.8786863684654236
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 456.16607332229614,
+      "confirmation": {
+        "loss": 68.99347962337663,
+        "qualified": true,
+        "exact": true,
+        "cost_s": 88.84531092643738,
+        "process_s": 88.01593160629272,
+        "stages": {
+          "P": 104.09113968965518
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/confirmation/ordinary.json",
+        "observation_sha256": "4db6daa15e0249373d04d471f2ea2908c38ce19e880d507c507cef07a6bcfe19",
+        "summary": {
+          "rule": "ordinary",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8711.662471,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 103.665054,
+          "budgets": {
+            "400": {
+              "all": 0.3014468320689655,
+              "after_1s": 0.31006520376623375
+            },
+            "500": {
+              "all": 0.6232859125287357,
+              "after_1s": 0.6477275414285715
+            },
+            "1000": {
+              "all": 0.9599509689655172,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {
+        "initial_predictions": {
+          "ordinary": 0.2996718826839816,
+          "fixed": 0.14784076456540515,
+          "every4": 0.07105828417748951,
+          "planned": 0.012435663613275694,
+          "ingest_first": 0.3004710398039645
+        },
+        "decisions": [
+          {
+            "key": "ingest_first",
+            "predicted_coverage": 0.3004710398039645,
+            "actual_coverage": 0.18965886441558444,
+            "qualified": true,
+            "ratios": {
+              "P": 1.251174375740794
+            }
+          },
+          {
+            "key": "ordinary",
+            "predicted_coverage": 0.22135198568677217,
+            "actual_coverage": 0.28712071090909097,
+            "qualified": true,
+            "ratios": {
+              "P": 1.1602117227354498
+            }
+          },
+          {
+            "key": "fixed",
+            "predicted_coverage": 0.12300018840583898,
+            "actual_coverage": 0.06719654844155842,
+            "qualified": true,
+            "ratios": {
+              "P": 1.2163921656877665,
+              "A": 1.0238162269571998,
+              "G": 1.0066927780214652
+            }
+          },
+          {
+            "key": "every4",
+            "predicted_coverage": 0.051270420886724885,
+            "actual_coverage": 0.04247728649350646,
+            "qualified": true,
+            "ratios": {
+              "P": 1.2303869563677488,
+              "A": 1.0246891733344006,
+              "G": 0.9987320964307883
+            }
+          },
+          {
+            "key": "planned",
+            "predicted_coverage": 0.008996593499659394,
+            "actual_coverage": 0.007351093766233663,
+            "qualified": true,
+            "ratios": {
+              "P": 1.2443817470477312,
+              "A": 1.0255621197116016,
+              "G": 1.0066927780214652
+            }
+          }
+        ]
+      }
+    },
+    {
+      "method": "joint",
+      "seed": 0,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ingest_first",
+      "trace": [
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 91.39105584415584,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 88.81749367713928,
+          "process_s": 88.0334210395813,
+          "stages": {
+            "P": 120.40962448275862,
+            "A": 92.77518092857143,
+            "G": 109.74527513809524
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_00/fixed.json",
+          "observation_sha256": "c9f49d186fec73b93ac3a0514e6af0d1756c3df13d0a918b8bb852127d559318",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8749.443281,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 141.393098,
+            "budgets": {
+              "400": {
+                "all": 0.0896105848275862,
+                "after_1s": 0.08608944155844156
+              },
+              "500": {
+                "all": 0.24935103034482758,
+                "after_1s": 0.2535883864935065
+              },
+              "1000": {
+                "all": 0.9595735816091954,
+                "after_1s": 0.9986677761038961
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 95.16041179220778,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 88.81179881095886,
+          "process_s": 88.01734447479248,
+          "stages": {
+            "P": 130.35796168965518,
+            "A": 92.64722980952381,
+            "G": 107.2987408154762
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_01/every4.json",
+          "observation_sha256": "80fd06012662393ff0c2a760cf44acc603bed35a63299eea86559f1d8d836bc2",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8737.455977,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 129.840129,
+            "budgets": {
+              "400": {
+                "all": 0.04977159195402299,
+                "after_1s": 0.04839588207792208
+              },
+              "500": {
+                "all": 0.13023136206896552,
+                "after_1s": 0.12631796
+              },
+              "1000": {
+                "all": 0.5325302126436782,
+                "after_1s": 0.5159283496103896
+              }
+            },
+            "mean_minADE_m": 1.3676649816334248
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 67.73184972727273,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 88.84813690185547,
+          "process_s": 88.02622199058533,
+          "stages": {
+            "P": 101.64476603448276
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_02/ingest_first.json",
+          "observation_sha256": "e965cad2b9026a387beda7324b54deed7f1eade3272ececd31fa98665e14ea8f",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8731.911018,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 123.791416,
+            "budgets": {
+              "400": {
+                "all": 0.31343608333333334,
+                "after_1s": 0.32268150272727275
+              },
+              "500": {
+                "all": 0.6352751637931034,
+                "after_1s": 0.6603438403896104
+              },
+              "1000": {
+                "all": 0.9610506711494253,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 1,
+          "loss": 68.59981842857144,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 88.81978106498718,
+          "process_s": 88.02536749839783,
+          "stages": {
+            "P": 102.89546117241379
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_03/ingest_first.json",
+          "observation_sha256": "500dcd3ebd98b60771d661ce2bc9dbec89565bfa781b278a6f1bc3cd11f52b31",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8713.247938,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 104.817756,
+            "budgets": {
+              "400": {
+                "all": 0.3051954618390805,
+                "after_1s": 0.3140018157142857
+              },
+              "500": {
+                "all": 0.6270345422988506,
+                "after_1s": 0.6516641533766234
+              },
+              "1000": {
+                "all": 0.9601445391954023,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.62199184415584,
+          "qualified": true,
+          "exact": true,
+          "cost_s": 90.80850481987,
+          "process_s": 90.0168628692627,
+          "stages": {
+            "P": 152.46579327586207,
+            "A": 98.36433933333333,
+            "G": 107.85474866666667
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_04/planned.json",
+          "observation_sha256": "060d49c9e0f8d003014f124cfcc40e50e81b2850ec1bf77468ae45bbae57669b",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8653.82336,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 152.425021,
+            "budgets": {
+              "400": {
+                "all": 0.006319318965517242,
+                "after_1s": 0.0037800815584415584
+              },
+              "500": {
+                "all": 0.02930782471264368,
+                "after_1s": 0.016767094545454546
+              },
+              "1000": {
+                "all": 0.14425035344827586,
+                "after_1s": 0.08170215948051948
+              }
+            },
+            "mean_minADE_m": 1.879358947277069
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 446.1057152748108,
+      "confirmation": {
+        "loss": 71.82570083116883,
+        "qualified": true,
+        "exact": false,
+        "cost_s": 92.84368896484375,
+        "process_s": 92.01842498779297,
+        "stages": {
+          "P": 99.42629796551724
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/confirmation/ingest_first.json",
+        "observation_sha256": "d696d24fab1ff22aef7481debf4f9f5da438d27f613e42e0601c1fd863b4a89a",
+        "summary": {
+          "rule": "ingest_first",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [
+            9
+          ],
+          "history_exact": true,
+          "equivalence_pass": false,
+          "numeric_pass": true,
+          "drain_ms": 8734.855129,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 111.596906,
+          "budgets": {
+            "400": {
+              "all": 0.26930770712643676,
+              "after_1s": 0.2817429916883117
+            },
+            "500": {
+              "all": 0.5911467875862069,
+              "after_1s": 0.6194053293506494
+            },
+            "1000": {
+              "all": 0.9586206301149425,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {
+        "selected": "ingest_first",
+        "trace": [
+          {
+            "key": "fixed",
+            "repeat": 0,
+            "reason": "reference",
+            "loss": 91.39105584415584,
+            "qualified": true,
+            "exact": true,
+            "cost_s": 88.81749367713928,
+            "process_s": 88.0334210395813,
+            "stages": {
+              "P": 120.40962448275862,
+              "A": 92.77518092857143,
+              "G": 109.74527513809524
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_00/fixed.json",
+            "observation_sha256": "c9f49d186fec73b93ac3a0514e6af0d1756c3df13d0a918b8bb852127d559318",
+            "summary": {
+              "rule": "fixed",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 15,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8749.443281,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 141.393098,
+              "budgets": {
+                "400": {
+                  "all": 0.0896105848275862,
+                  "after_1s": 0.08608944155844156
+                },
+                "500": {
+                  "all": 0.24935103034482758,
+                  "after_1s": 0.2535883864935065
+                },
+                "1000": {
+                  "all": 0.9595735816091954,
+                  "after_1s": 0.9986677761038961
+                }
+              },
+              "mean_minADE_m": 1.0179563303788504
+            },
+            "returncode": 0
+          },
+          {
+            "key": "every4",
+            "repeat": 0,
+            "reason": "joint_model",
+            "loss": 95.16041179220778,
+            "qualified": true,
+            "exact": true,
+            "cost_s": 88.81179881095886,
+            "process_s": 88.01734447479248,
+            "stages": {
+              "P": 130.35796168965518,
+              "A": 92.64722980952381,
+              "G": 107.2987408154762
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_01/every4.json",
+            "observation_sha256": "80fd06012662393ff0c2a760cf44acc603bed35a63299eea86559f1d8d836bc2",
+            "summary": {
+              "rule": "every4",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 8,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8737.455977,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 129.840129,
+              "budgets": {
+                "400": {
+                  "all": 0.04977159195402299,
+                  "after_1s": 0.04839588207792208
+                },
+                "500": {
+                  "all": 0.13023136206896552,
+                  "after_1s": 0.12631796
+                },
+                "1000": {
+                  "all": 0.5325302126436782,
+                  "after_1s": 0.5159283496103896
+                }
+              },
+              "mean_minADE_m": 1.3676649816334248
+            },
+            "returncode": 0
+          },
+          {
+            "key": "ingest_first",
+            "repeat": 0,
+            "reason": "joint_model",
+            "loss": 67.73184972727273,
+            "qualified": true,
+            "exact": true,
+            "cost_s": 88.84813690185547,
+            "process_s": 88.02622199058533,
+            "stages": {
+              "P": 101.64476603448276
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_02/ingest_first.json",
+            "observation_sha256": "e965cad2b9026a387beda7324b54deed7f1eade3272ececd31fa98665e14ea8f",
+            "summary": {
+              "rule": "ingest_first",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 29,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8731.911018,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 123.791416,
+              "budgets": {
+                "400": {
+                  "all": 0.31343608333333334,
+                  "after_1s": 0.32268150272727275
+                },
+                "500": {
+                  "all": 0.6352751637931034,
+                  "after_1s": 0.6603438403896104
+                },
+                "1000": {
+                  "all": 0.9610506711494253,
+                  "after_1s": 1.0
+                }
+              },
+              "mean_minADE_m": 1.0722078136328994
+            },
+            "returncode": 0
+          },
+          {
+            "key": "ingest_first",
+            "repeat": 1,
+            "reason": "close_candidate_repeat",
+            "loss": 68.59981842857144,
+            "qualified": true,
+            "exact": true,
+            "cost_s": 88.81978106498718,
+            "process_s": 88.02536749839783,
+            "stages": {
+              "P": 102.89546117241379
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_03/ingest_first.json",
+            "observation_sha256": "500dcd3ebd98b60771d661ce2bc9dbec89565bfa781b278a6f1bc3cd11f52b31",
+            "summary": {
+              "rule": "ingest_first",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 29,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8713.247938,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 104.817756,
+              "budgets": {
+                "400": {
+                  "all": 0.3051954618390805,
+                  "after_1s": 0.3140018157142857
+                },
+                "500": {
+                  "all": 0.6270345422988506,
+                  "after_1s": 0.6516641533766234
+                },
+                "1000": {
+                  "all": 0.9601445391954023,
+                  "after_1s": 1.0
+                }
+              },
+              "mean_minADE_m": 1.0722078136328994
+            },
+            "returncode": 0
+          },
+          {
+            "key": "planned",
+            "repeat": 0,
+            "reason": "joint_model",
+            "loss": 99.62199184415584,
+            "qualified": true,
+            "exact": true,
+            "cost_s": 90.80850481987,
+            "process_s": 90.0168628692627,
+            "stages": {
+              "P": 152.46579327586207,
+              "A": 98.36433933333333,
+              "G": 107.85474866666667
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_04/planned.json",
+            "observation_sha256": "060d49c9e0f8d003014f124cfcc40e50e81b2850ec1bf77468ae45bbae57669b",
+            "summary": {
+              "rule": "planned",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 2,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8653.82336,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 152.425021,
+              "budgets": {
+                "400": {
+                  "all": 0.006319318965517242,
+                  "after_1s": 0.0037800815584415584
+                },
+                "500": {
+                  "all": 0.02930782471264368,
+                  "after_1s": 0.016767094545454546
+                },
+                "1000": {
+                  "all": 0.14425035344827586,
+                  "after_1s": 0.08170215948051948
+                }
+              },
+              "mean_minADE_m": 1.879358947277069
+            },
+            "returncode": 0
+          }
+        ],
+        "cost_s": 446.1057152748108,
+        "distinct": 4,
+        "queries": 5
+      }
+    },
+    {
+      "method": "coordinate_forward",
+      "seed": 0,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ingest_first",
+      "trace": [
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 94.13505894805195,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.8215606212616,
+          "process_s": 90.01620841026306,
+          "stages": {
+            "P": 122.44369062068965,
+            "A": 101.9840465,
+            "G": 120.32098049999999
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_00/fixed.json",
+          "observation_sha256": "88fab35a7015992e204efb1fd43e931f72e84067742fe1f69483d63d1b9ee5fe",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8736.759478,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 106.791941,
+            "budgets": {
+              "400": {
+                "all": 0.06274657413793104,
+                "after_1s": 0.05864941051948052
+              },
+              "500": {
+                "all": 0.2191779724137931,
+                "after_1s": 0.2224095618181818
+              },
+              "1000": {
+                "all": 0.9542651979310345,
+                "after_1s": 0.9949289824675325
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 96.28152277922078,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.009175489818947367
+          },
+          "cost_s": 94.90073275566101,
+          "process_s": 94.01696157455444,
+          "stages": {
+            "P": 135.05161620689654,
+            "A": 96.1336600952381,
+            "G": 113.3177167797619
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_01/every4.json",
+          "observation_sha256": "b4538d798844dbee3813b7e57ecab8d7e650d980c6c2899a7bb3cf0a2d68ae4d",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8792.662347,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 157.10408,
+            "budgets": {
+              "400": {
+                "all": 0.03658307528735632,
+                "after_1s": 0.037184772207792205
+              },
+              "500": {
+                "all": 0.11704284540229885,
+                "after_1s": 0.11510685012987013
+              },
+              "1000": {
+                "all": 0.5193416959770115,
+                "after_1s": 0.5047172397402597
+              }
+            },
+            "mean_minADE_m": 1.3672781959176064
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ordinary",
+          "repeat": 0,
+          "loss": 80.68734274025974,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 91.26886653900146,
+          "process_s": 90.03492903709412,
+          "stages": {
+            "P": 131.32670179310344
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_02/ordinary.json",
+          "observation_sha256": "5409209e7d6d9d8bc96ab27b6e1501f0b55b042e5d776a518b3c7de31d7fa500",
+          "summary": {
+            "rule": "ordinary",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8733.378853,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 122.166975,
+            "budgets": {
+              "400": {
+                "all": 0.1810357479310345,
+                "after_1s": 0.1931265725974026
+              },
+              "500": {
+                "all": 0.4891006562068966,
+                "after_1s": 0.5194015384415585
+              },
+              "1000": {
+                "all": 0.9503272948275862,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 73.7030799090909,
+          "qualified": true,
+          "exact": false,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.84125971794128,
+          "process_s": 90.01588177680969,
+          "stages": {
+            "P": 105.24992775862069
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_03/ingest_first.json",
+          "observation_sha256": "c4800d12e5a1bbb776e8578b54eced8d0be5723df2a0fdb4d6ad7579ba87e7ba",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [
+              66
+            ],
+            "history_exact": true,
+            "equivalence_pass": false,
+            "numeric_pass": true,
+            "drain_ms": 8725.528667,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 98.062591,
+            "budgets": {
+              "400": {
+                "all": 0.255455308045977,
+                "after_1s": 0.2629692009090909
+              },
+              "500": {
+                "all": 0.5772943885057471,
+                "after_1s": 0.6006315385714286
+              },
+              "1000": {
+                "all": 0.9594978306896552,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.3054019090909,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": false,
+            "targets": 29,
+            "failures": {
+              "72": {
+                "mean_xy_m": 0.03135573270657437,
+                "max_xy_m": 0.09541969191578137,
+                "rotation_max_component": 0.00014654546976089478,
+                "text_equal": true,
+                "pass": false
+              }
+            },
+            "max_xy_m": 0.09541969191578137
+          },
+          "cost_s": 90.84337139129639,
+          "process_s": 90.02572226524353,
+          "stages": {
+            "P": 142.8825788275862,
+            "A": 101.42530481481481,
+            "G": 105.90466768518519
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_04/planned.json",
+          "observation_sha256": "f170f0e3b183c7243fecb8d161b2d0fbafcc587a73c611aad28c5d3063b297ee",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8646.302546,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 145.358142,
+            "budgets": {
+              "400": {
+                "all": 0.010559037471264368,
+                "after_1s": 0.006945980909090909
+              },
+              "500": {
+                "all": 0.033547543218390805,
+                "after_1s": 0.019932993896103895
+              },
+              "1000": {
+                "all": 0.148490071954023,
+                "after_1s": 0.08486805883116882
+              }
+            },
+            "mean_minADE_m": 1.8786863684654236
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 458.67579102516174,
+      "confirmation": {
+        "loss": 76.2568705064935,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.0
+        },
+        "cost_s": 92.84828042984009,
+        "process_s": 92.02473735809326,
+        "stages": {
+          "P": 113.06760931034482
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/confirmation/ingest_first.json",
+        "observation_sha256": "553f0e6141248fecb9c4a964e89430f166fd9888d5d65277df67854b1b6f4566",
+        "summary": {
+          "rule": "ingest_first",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8757.446809,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 128.86446,
+          "budgets": {
+            "400": {
+              "all": 0.22163889827586206,
+              "after_1s": 0.23743129493506493
+            },
+            "500": {
+              "all": 0.5434779787356322,
+              "after_1s": 0.5750936325974026
+            },
+            "1000": {
+              "all": 0.9566478314942529,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {}
+    },
+    {
+      "method": "smac",
+      "seed": 0,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ingest_first",
+      "trace": [
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 95.15799575324675,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.86261534690857,
+          "process_s": 90.0167031288147,
+          "stages": {
+            "P": 129.68601096551726,
+            "A": 98.80080428571428,
+            "G": 116.50789238095238
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_00/fixed.json",
+          "observation_sha256": "ad1b265371c8150ce7914fe808bf689de773ebe41bbff40a046242828aad2c18",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8780.652505,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 163.307784,
+            "budgets": {
+              "400": {
+                "all": 0.05352734471264368,
+                "after_1s": 0.04842004246753247
+              },
+              "500": {
+                "all": 0.2136943940229885,
+                "after_1s": 0.2164009942857143
+              },
+              "1000": {
+                "all": 0.9620240042528736,
+                "after_1s": 0.999149782987013
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ordinary",
+          "repeat": 0,
+          "loss": 71.95896975324676,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.8357880115509,
+          "process_s": 90.0158634185791,
+          "stages": {
+            "P": 102.62019679310345
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_01/ordinary.json",
+          "observation_sha256": "64e907f5370bf6704e63931e5dcb03151c6c6bf1188f3fab9f04a8a4d0ccaff4",
+          "summary": {
+            "rule": "ordinary",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8726.981836,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 108.619892,
+            "budgets": {
+              "400": {
+                "all": 0.27157974620689657,
+                "after_1s": 0.28041030246753246
+              },
+              "500": {
+                "all": 0.5934188266666667,
+                "after_1s": 0.6180726401298702
+              },
+              "1000": {
+                "all": 0.9588420149425287,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 98.60117407792208,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.85676288604736,
+          "process_s": 90.02905511856079,
+          "stages": {
+            "P": 94.50983648275862,
+            "A": 98.00336955555555,
+            "G": 101.16113444444447
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_02/planned.json",
+          "observation_sha256": "282121ebb3fe14387f0898602dfe762dbffd1fe81a7defcb876e8eb91f3a2217",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8590.135126,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 94.769959,
+            "budgets": {
+              "400": {
+                "all": 0.02390645793103448,
+                "after_1s": 0.01398825922077922
+              },
+              "500": {
+                "all": 0.04689496367816092,
+                "after_1s": 0.02697527220779221
+              },
+              "1000": {
+                "all": 0.1618374924137931,
+                "after_1s": 0.09191033714285714
+              }
+            },
+            "mean_minADE_m": 1.8786863684654236
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 71.6753135064935,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.8309543132782,
+          "process_s": 90.01666307449341,
+          "stages": {
+            "P": 100.98440175862069
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_03/ingest_first.json",
+          "observation_sha256": "502a9e76a5c93dd26d64d87174cb61d50dec5c7883d7b75ddf47a689cedf1543",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8716.127789,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 97.063294,
+            "budgets": {
+              "400": {
+                "all": 0.27328030402298853,
+                "after_1s": 0.28324686493506496
+              },
+              "500": {
+                "all": 0.5951193844827586,
+                "after_1s": 0.6209092025974026
+              },
+              "1000": {
+                "all": 0.9599882464367816,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 98.07899358441558,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.03455942435899256
+          },
+          "cost_s": 92.8494381904602,
+          "process_s": 92.01562762260437,
+          "stages": {
+            "P": 141.61737831034483,
+            "A": 97.77270066666667,
+            "G": 117.95916020833333
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_04/every4.json",
+          "observation_sha256": "c0c8b6f3d296213a16d51a4829454a3e054f222ec50c6e762aeb5e0934aeaa41",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8763.376409,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 149.715028,
+            "budgets": {
+              "400": {
+                "all": 0.019925441494252873,
+                "after_1s": 0.019210064155844156
+              },
+              "500": {
+                "all": 0.0966754456321839,
+                "after_1s": 0.09294058831168832
+              },
+              "1000": {
+                "all": 0.49897429620689654,
+                "after_1s": 0.4825509779220779
+              }
+            },
+            "mean_minADE_m": 1.3673792146146297
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 456.23555874824524,
+      "confirmation": {
+        "loss": 71.76651598701298,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.010942590286266662
+        },
+        "cost_s": 92.84539198875427,
+        "process_s": 92.01521682739258,
+        "stages": {
+          "P": 101.36653031034483
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/confirmation/ingest_first.json",
+        "observation_sha256": "d76a3fed0520533f0a6f9ca17300ed10c7925434076ec5780b2cb67bdde06b7f",
+        "summary": {
+          "rule": "ingest_first",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8708.385104,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 95.616871,
+          "budgets": {
+            "400": {
+              "all": 0.269788134137931,
+              "after_1s": 0.28233484012987015
+            },
+            "500": {
+              "all": 0.5916272145977012,
+              "after_1s": 0.6199971777922078
+            },
+            "1000": {
+              "all": 0.9577436056321839,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {
+        "attempts": 4
+      }
+    },
+    {
+      "method": "joint",
+      "seed": 1,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ingest_first",
+      "trace": [
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 95.26604181818182,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 92.88350248336792,
+          "process_s": 92.01761484146118,
+          "stages": {
+            "P": 136.18461589655172,
+            "A": 95.16009878571428,
+            "G": 118.12687048095238
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_00/fixed.json",
+          "observation_sha256": "4f343caf50b90bf9a277e2f57c843ce85bf17de134dbb6dfa9024aa6286f05bd",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8771.758007,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 159.2984,
+            "budgets": {
+              "400": {
+                "all": 0.04817345195402299,
+                "after_1s": 0.04733958181818182
+              },
+              "500": {
+                "all": 0.20512544218390805,
+                "after_1s": 0.21168793441558442
+              },
+              "1000": {
+                "all": 0.9514834909195402,
+                "after_1s": 0.9955171837662338
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 97.14458374025973,
+          "qualified": true,
+          "exact": false,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.02772389622690629
+          },
+          "cost_s": 94.93390369415283,
+          "process_s": 94.03385019302368,
+          "stages": {
+            "P": 136.39322220689655,
+            "A": 101.90152628571428,
+            "G": 118.89298996428573
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_01/every4.json",
+          "observation_sha256": "a66ddc48df61725718999be7232da5cf4aa1a8073cc1fd40cee78d605d959406",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [
+              21
+            ],
+            "history_exact": true,
+            "equivalence_pass": false,
+            "numeric_pass": true,
+            "drain_ms": 8791.774124,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 161.788428,
+            "budgets": {
+              "400": {
+                "all": 0.02742402574712644,
+                "after_1s": 0.028554162597402597
+              },
+              "500": {
+                "all": 0.10788379586206896,
+                "after_1s": 0.10647624051948051
+              },
+              "1000": {
+                "all": 0.5101826464367816,
+                "after_1s": 0.49608663012987014
+              }
+            },
+            "mean_minADE_m": 1.3656323067843914
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.69936877922078,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 95.24238348007202,
+          "process_s": 94.02097034454346,
+          "stages": {
+            "P": 149.49441444827588,
+            "A": 96.83441288888889,
+            "G": 104.24461161111111
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_02/planned.json",
+          "observation_sha256": "9a76e20f4510eeff91b7dc6f37b2937bfdaeefc9ee0f1ce048705e3da4f9401b",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8642.219473,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 148.252311,
+            "budgets": {
+              "400": {
+                "all": 0.008836024712643678,
+                "after_1s": 0.0030063122077922076
+              },
+              "500": {
+                "all": 0.031824530459770115,
+                "after_1s": 0.015993325194805195
+              },
+              "1000": {
+                "all": 0.1467670591954023,
+                "after_1s": 0.08092839012987013
+              }
+            },
+            "mean_minADE_m": 1.879358947277069
+          },
+          "returncode": 0
+        },
+        {
+          "key": "fixed",
+          "repeat": 1,
+          "loss": 92.66343993506494,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 94.9690454006195,
+          "process_s": 94.01628041267395,
+          "stages": {
+            "P": 118.59651289655173,
+            "A": 98.76020921428571,
+            "G": 120.18231591904762
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_03/fixed.json",
+          "observation_sha256": "b32c4d656a571c323f6cc649747592eb2800b55ed4a79fea2a5c709ce06ac038",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8770.558876,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 145.268662,
+            "budgets": {
+              "400": {
+                "all": 0.08225709781609196,
+                "after_1s": 0.07336560064935065
+              },
+              "500": {
+                "all": 0.243176638045977,
+                "after_1s": 0.2421967694805195
+              },
+              "1000": {
+                "all": 0.9630616688505748,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 74.96911675324675,
+          "qualified": true,
+          "exact": false,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.86074662208557,
+          "process_s": 90.02478766441345,
+          "stages": {
+            "P": 101.59134810344828
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_04/ingest_first.json",
+          "observation_sha256": "69ccd04a7d9040cce0c354cd7a97a41be14e1bfa7651b5ced178744490dc1a58",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [
+              75,
+              78
+            ],
+            "history_exact": true,
+            "equivalence_pass": false,
+            "numeric_pass": true,
+            "drain_ms": 8716.96647,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 92.053465,
+            "budgets": {
+              "400": {
+                "all": 0.24033265781609195,
+                "after_1s": 0.2503088324675325
+              },
+              "500": {
+                "all": 0.5621717382758621,
+                "after_1s": 0.5879711701298701
+              },
+              "1000": {
+                "all": 0.957109116321839,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0724643093758617
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 468.88958168029785,
+      "confirmation": {
+        "loss": 70.97566161038962,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.01163213770115886
+        },
+        "cost_s": 92.87470054626465,
+        "process_s": 92.01661443710327,
+        "stages": {
+          "P": 103.16813286206897
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/confirmation/ingest_first.json",
+        "observation_sha256": "353b79eb63c524a634f98e0a63d2681637679c8b60ee396ccfc2dbe86ae95e08",
+        "summary": {
+          "rule": "ingest_first",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8726.163198,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 97.411288,
+          "budgets": {
+            "400": {
+              "all": 0.2653401036781609,
+              "after_1s": 0.2902433838961039
+            },
+            "500": {
+              "all": 0.587025096091954,
+              "after_1s": 0.6279057215584416
+            },
+            "1000": {
+              "all": 0.9543635009195403,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0725863570797032
+        },
+        "returncode": 0
+      },
+      "extra": {
+        "selected": "ingest_first",
+        "trace": [
+          {
+            "key": "fixed",
+            "repeat": 0,
+            "reason": "reference",
+            "loss": 95.26604181818182,
+            "qualified": true,
+            "exact": true,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.0
+            },
+            "cost_s": 92.88350248336792,
+            "process_s": 92.01761484146118,
+            "stages": {
+              "P": 136.18461589655172,
+              "A": 95.16009878571428,
+              "G": 118.12687048095238
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_00/fixed.json",
+            "observation_sha256": "4f343caf50b90bf9a277e2f57c843ce85bf17de134dbb6dfa9024aa6286f05bd",
+            "summary": {
+              "rule": "fixed",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 15,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8771.758007,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 159.2984,
+              "budgets": {
+                "400": {
+                  "all": 0.04817345195402299,
+                  "after_1s": 0.04733958181818182
+                },
+                "500": {
+                  "all": 0.20512544218390805,
+                  "after_1s": 0.21168793441558442
+                },
+                "1000": {
+                  "all": 0.9514834909195402,
+                  "after_1s": 0.9955171837662338
+                }
+              },
+              "mean_minADE_m": 1.0179563303788504
+            },
+            "returncode": 0
+          },
+          {
+            "key": "every4",
+            "repeat": 0,
+            "reason": "joint_model",
+            "loss": 97.14458374025973,
+            "qualified": true,
+            "exact": false,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.02772389622690629
+            },
+            "cost_s": 94.93390369415283,
+            "process_s": 94.03385019302368,
+            "stages": {
+              "P": 136.39322220689655,
+              "A": 101.90152628571428,
+              "G": 118.89298996428573
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_01/every4.json",
+            "observation_sha256": "a66ddc48df61725718999be7232da5cf4aa1a8073cc1fd40cee78d605d959406",
+            "summary": {
+              "rule": "every4",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 8,
+              "dropped": [],
+              "differing_indices": [
+                21
+              ],
+              "history_exact": true,
+              "equivalence_pass": false,
+              "numeric_pass": true,
+              "drain_ms": 8791.774124,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 161.788428,
+              "budgets": {
+                "400": {
+                  "all": 0.02742402574712644,
+                  "after_1s": 0.028554162597402597
+                },
+                "500": {
+                  "all": 0.10788379586206896,
+                  "after_1s": 0.10647624051948051
+                },
+                "1000": {
+                  "all": 0.5101826464367816,
+                  "after_1s": 0.49608663012987014
+                }
+              },
+              "mean_minADE_m": 1.3656323067843914
+            },
+            "returncode": 0
+          },
+          {
+            "key": "planned",
+            "repeat": 0,
+            "reason": "joint_model",
+            "loss": 99.69936877922078,
+            "qualified": true,
+            "exact": true,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.0
+            },
+            "cost_s": 95.24238348007202,
+            "process_s": 94.02097034454346,
+            "stages": {
+              "P": 149.49441444827588,
+              "A": 96.83441288888889,
+              "G": 104.24461161111111
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_02/planned.json",
+            "observation_sha256": "9a76e20f4510eeff91b7dc6f37b2937bfdaeefc9ee0f1ce048705e3da4f9401b",
+            "summary": {
+              "rule": "planned",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 2,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8642.219473,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 148.252311,
+              "budgets": {
+                "400": {
+                  "all": 0.008836024712643678,
+                  "after_1s": 0.0030063122077922076
+                },
+                "500": {
+                  "all": 0.031824530459770115,
+                  "after_1s": 0.015993325194805195
+                },
+                "1000": {
+                  "all": 0.1467670591954023,
+                  "after_1s": 0.08092839012987013
+                }
+              },
+              "mean_minADE_m": 1.879358947277069
+            },
+            "returncode": 0
+          },
+          {
+            "key": "fixed",
+            "repeat": 1,
+            "reason": "close_candidate_repeat",
+            "loss": 92.66343993506494,
+            "qualified": true,
+            "exact": true,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.0
+            },
+            "cost_s": 94.9690454006195,
+            "process_s": 94.01628041267395,
+            "stages": {
+              "P": 118.59651289655173,
+              "A": 98.76020921428571,
+              "G": 120.18231591904762
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_03/fixed.json",
+            "observation_sha256": "b32c4d656a571c323f6cc649747592eb2800b55ed4a79fea2a5c709ce06ac038",
+            "summary": {
+              "rule": "fixed",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 15,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8770.558876,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 145.268662,
+              "budgets": {
+                "400": {
+                  "all": 0.08225709781609196,
+                  "after_1s": 0.07336560064935065
+                },
+                "500": {
+                  "all": 0.243176638045977,
+                  "after_1s": 0.2421967694805195
+                },
+                "1000": {
+                  "all": 0.9630616688505748,
+                  "after_1s": 1.0
+                }
+              },
+              "mean_minADE_m": 1.0179563303788504
+            },
+            "returncode": 0
+          },
+          {
+            "key": "ingest_first",
+            "repeat": 0,
+            "reason": "joint_model",
+            "loss": 74.96911675324675,
+            "qualified": true,
+            "exact": false,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.0
+            },
+            "cost_s": 90.86074662208557,
+            "process_s": 90.02478766441345,
+            "stages": {
+              "P": 101.59134810344828
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_04/ingest_first.json",
+            "observation_sha256": "69ccd04a7d9040cce0c354cd7a97a41be14e1bfa7651b5ced178744490dc1a58",
+            "summary": {
+              "rule": "ingest_first",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 29,
+              "dropped": [],
+              "differing_indices": [
+                75,
+                78
+              ],
+              "history_exact": true,
+              "equivalence_pass": false,
+              "numeric_pass": true,
+              "drain_ms": 8716.96647,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 92.053465,
+              "budgets": {
+                "400": {
+                  "all": 0.24033265781609195,
+                  "after_1s": 0.2503088324675325
+                },
+                "500": {
+                  "all": 0.5621717382758621,
+                  "after_1s": 0.5879711701298701
+                },
+                "1000": {
+                  "all": 0.957109116321839,
+                  "after_1s": 1.0
+                }
+              },
+              "mean_minADE_m": 1.0724643093758617
+            },
+            "returncode": 0
+          }
+        ],
+        "cost_s": 468.88958168029785,
+        "distinct": 4,
+        "queries": 5
+      }
+    },
+    {
+      "method": "coordinate_forward",
+      "seed": 1,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ordinary",
+      "trace": [
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 93.38667890909092,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 92.8382523059845,
+          "process_s": 92.0184600353241,
+          "stages": {
+            "P": 119.79916162068966,
+            "A": 98.75795271428571,
+            "G": 118.68441801904761
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_00/fixed.json",
+          "observation_sha256": "3f14139b5f9ecb502e0f79f86778bacb56633f90ecbe80981492b3227a541b88",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8733.048196,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 103.72025,
+            "budgets": {
+              "400": {
+                "all": 0.07376807321839081,
+                "after_1s": 0.06613321090909091
+              },
+              "500": {
+                "all": 0.23187297586206895,
+                "after_1s": 0.2317842048051948
+              },
+              "1000": {
+                "all": 0.9603689711494253,
+                "after_1s": 0.996819825064935
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 96.38513307792208,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 92.86983394622803,
+          "process_s": 92.02293372154236,
+          "stages": {
+            "P": 120.89746748275861,
+            "A": 101.34470680952381,
+            "G": 118.27208569047619
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_01/every4.json",
+          "observation_sha256": "6e2cfe0144a6dffc16c4e3e75c696831f632567d0ee3879704bfc13545bcfbc9",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8721.429184,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 94.708335,
+            "budgets": {
+              "400": {
+                "all": 0.0426933691954023,
+                "after_1s": 0.03614866922077922
+              },
+              "500": {
+                "all": 0.12315313931034483,
+                "after_1s": 0.11407074714285714
+              },
+              "1000": {
+                "all": 0.5254519898850575,
+                "after_1s": 0.5036811367532468
+              }
+            },
+            "mean_minADE_m": 1.3673792146146297
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.17839606493506,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 92.8521146774292,
+          "process_s": 92.03407835960388,
+          "stages": {
+            "P": 142.50535589655172,
+            "A": 95.83629777777777,
+            "G": 103.15793522222224
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_02/planned.json",
+          "observation_sha256": "aff834e890ac43d4d1bb5f1a0a411af6b3b6c6acb3a722b1a1d6d5329e26477c",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8649.552376,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 156.345372,
+            "budgets": {
+              "400": {
+                "all": 0.011920534942528736,
+                "after_1s": 0.008216039350649351
+              },
+              "500": {
+                "all": 0.034909040689655176,
+                "after_1s": 0.02120305233766234
+              },
+              "1000": {
+                "all": 0.14985156942528735,
+                "after_1s": 0.08613811727272727
+              }
+            },
+            "mean_minADE_m": 1.8786863684654236
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 69.74627423376623,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.032726088427211655
+          },
+          "cost_s": 92.85283064842224,
+          "process_s": 92.02493739128113,
+          "stages": {
+            "P": 97.72113606896552
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_03/ingest_first.json",
+          "observation_sha256": "3a7fc08741c95364bb03fd0e461c47a7d8ba6cabdc7a0fda8ed13f80a9014054",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8713.074019,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 95.590077,
+            "budgets": {
+              "400": {
+                "all": 0.28388667425287356,
+                "after_1s": 0.3025372576623377
+              },
+              "500": {
+                "all": 0.6057257547126437,
+                "after_1s": 0.6401995953246753
+              },
+              "1000": {
+                "all": 0.9548999795402299,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ordinary",
+          "repeat": 0,
+          "loss": 69.27977912987014,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.86758661270142,
+          "process_s": 90.01671743392944,
+          "stages": {
+            "P": 100.22333824137931
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_04/ordinary.json",
+          "observation_sha256": "ff18d59ba3be304ac137914ab794032a490d9f60828280e6e86dd497a595b209",
+          "summary": {
+            "rule": "ordinary",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8724.791552,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 99.051528,
+            "budgets": {
+              "400": {
+                "all": 0.2944185624137931,
+                "after_1s": 0.3072022087012987
+              },
+              "500": {
+                "all": 0.6162576428735632,
+                "after_1s": 0.6448645463636363
+              },
+              "1000": {
+                "all": 0.959779441724138,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 462.2806181907654,
+      "confirmation": {
+        "loss": 71.46565827272727,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.0
+        },
+        "cost_s": 90.84999918937683,
+        "process_s": 90.01479315757751,
+        "stages": {
+          "P": 104.69402327586207
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/confirmation/ordinary.json",
+        "observation_sha256": "07bc7641d1e47c4ca7bf0ff849a7577090f95d37b7931698c0a6bb8a8b24f04c",
+        "summary": {
+          "rule": "ordinary",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8721.568837,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 106.739427,
+          "budgets": {
+            "400": {
+              "all": 0.2761423557471264,
+              "after_1s": 0.2853434172727273
+            },
+            "500": {
+              "all": 0.5979814362068966,
+              "after_1s": 0.6230057549350649
+            },
+            "1000": {
+              "all": 0.9590071851724138,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {}
+    },
+    {
+      "method": "smac",
+      "seed": 1,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ordinary",
+      "trace": [
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 93.05703367532467,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.85694742202759,
+          "process_s": 90.01663589477539,
+          "stages": {
+            "P": 120.71656903448276,
+            "A": 96.20285721428571,
+            "G": 112.10793591904762
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_00/fixed.json",
+          "observation_sha256": "1b0398ddad8ea3bb9ad93a3808f16945c27cdb9f75d4c775988887e9ec9cb60b",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8765.403417,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 151.090647,
+            "budgets": {
+              "400": {
+                "all": 0.07270230367816093,
+                "after_1s": 0.06942966324675325
+              },
+              "500": {
+                "all": 0.23362184390804597,
+                "after_1s": 0.2382608320779221
+              },
+              "1000": {
+                "all": 0.9588967925287356,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ordinary",
+          "repeat": 0,
+          "loss": 69.16157837662338,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.82735586166382,
+          "process_s": 90.01513600349426,
+          "stages": {
+            "P": 104.92845534482758
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_01/ordinary.json",
+          "observation_sha256": "16598d1ac45729461eaf045916c0e6e6d9afee0c33695748e014f5db0b9c6b19",
+          "summary": {
+            "rule": "ordinary",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8734.619076,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 126.769879,
+            "budgets": {
+              "400": {
+                "all": 0.2989835801149425,
+                "after_1s": 0.3083842162337662
+              },
+              "500": {
+                "all": 0.6208226605747127,
+                "after_1s": 0.6460465538961039
+              },
+              "1000": {
+                "all": 0.9602315536781609,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0725863570797032
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.32972541558442,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 88.8506166934967,
+          "process_s": 88.0160505771637,
+          "stages": {
+            "P": 141.6491234137931,
+            "A": 92.58477807407408,
+            "G": 100.64582342592593
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_02/planned.json",
+          "observation_sha256": "24eedc9b31ca9e42fd0c4b3cfc24d839bd6df1cd2fe6276bdebb749f7fe62633",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8629.592517,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 137.22854,
+            "budgets": {
+              "400": {
+                "all": 0.011845334022988506,
+                "after_1s": 0.006702745844155845
+              },
+              "500": {
+                "all": 0.03483383977011494,
+                "after_1s": 0.01968975883116883
+              },
+              "1000": {
+                "all": 0.14977636850574713,
+                "after_1s": 0.08462482376623377
+              }
+            },
+            "mean_minADE_m": 1.8786863684654236
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 69.43512724675325,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.86070370674133,
+          "process_s": 90.02521419525146,
+          "stages": {
+            "P": 107.20818520689656
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_03/ingest_first.json",
+          "observation_sha256": "fb203839034a8030b6238dc34c57a52abecb24730e9eaf7e7fcc62eb65b7476d",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8722.625323,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 114.572549,
+            "budgets": {
+              "400": {
+                "all": 0.29285674264367817,
+                "after_1s": 0.3056487275324675
+              },
+              "500": {
+                "all": 0.6146958231034483,
+                "after_1s": 0.6433110651948052
+              },
+              "1000": {
+                "all": 0.9597618929885058,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0725863570797032
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 95.14520398701298,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 88.87060499191284,
+          "process_s": 88.02772569656372,
+          "stages": {
+            "P": 129.17007672413794,
+            "A": 92.57159142857142,
+            "G": 108.88007707142856
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_04/every4.json",
+          "observation_sha256": "aae5192ccf2c7c587aa8071e680c43aaa4cd531eaa66096651d037aca7f58747",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8749.446478,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 140.623941,
+            "budgets": {
+              "400": {
+                "all": 0.04909464022988506,
+                "after_1s": 0.04854796012987013
+              },
+              "500": {
+                "all": 0.1295544103448276,
+                "after_1s": 0.12647003805194806
+              },
+              "1000": {
+                "all": 0.5318532609195402,
+                "after_1s": 0.5160804276623376
+              }
+            },
+            "mean_minADE_m": 1.3672781959176064
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 450.2662286758423,
+      "confirmation": {
+        "loss": 68.7925705194805,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.0
+        },
+        "cost_s": 88.83245253562927,
+        "process_s": 88.01475739479065,
+        "stages": {
+          "P": 103.95727006896551
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/confirmation/ordinary.json",
+        "observation_sha256": "749c642350425677167bc37687389fd2e3997945fc7d13b27468b9a4409490ec",
+        "summary": {
+          "rule": "ordinary",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8730.278419,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 122.543677,
+          "budgets": {
+            "400": {
+              "all": 0.304040176091954,
+              "after_1s": 0.31207429480519483
+            },
+            "500": {
+              "all": 0.6258792565517242,
+              "after_1s": 0.6497366324675324
+            },
+            "1000": {
+              "all": 0.9612635317241379,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {
+        "attempts": 4
+      }
+    },
+    {
+      "method": "reuse",
+      "seed": 1,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ingest_first",
+      "trace": [
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 69.0304323896104,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 88.88693261146545,
+          "process_s": 88.03882813453674,
+          "stages": {
+            "P": 103.84786265517242
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_00/ingest_first.json",
+          "observation_sha256": "7ae74ff58b30138d323562bacee00c5b64683a5e8badfa7549f4ed076ebbb573",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8748.097674,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 139.874699,
+            "budgets": {
+              "400": {
+                "all": 0.30179743103448275,
+                "after_1s": 0.3096956761038961
+              },
+              "500": {
+                "all": 0.6236365114942529,
+                "after_1s": 0.6473580137662338
+              },
+              "1000": {
+                "all": 0.9607913229885058,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ordinary",
+          "repeat": 0,
+          "loss": 69.43972372727274,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 88.8296365737915,
+          "process_s": 88.01519346237183,
+          "stages": {
+            "P": 103.67095224137931
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_01/ordinary.json",
+          "observation_sha256": "f2973e9593fe49368363b7605d4b2f002026ffe83ebf8a90931fc8bcffccca41",
+          "summary": {
+            "rule": "ordinary",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8702.401837,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 94.630918,
+            "budgets": {
+              "400": {
+                "all": 0.30203961701149423,
+                "after_1s": 0.3056027627272727
+              },
+              "500": {
+                "all": 0.6238786974712643,
+                "after_1s": 0.6432651003896104
+              },
+              "1000": {
+                "all": 0.9663725266666666,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 91.28370124675325,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 88.84871411323547,
+          "process_s": 88.02457118034363,
+          "stages": {
+            "P": 118.83618658620689,
+            "A": 92.58537928571428,
+            "G": 109.86821144761905
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_02/fixed.json",
+          "observation_sha256": "641000e3c9aff2293345a132fecb53aa6a0847e538a090ef4729364d4c7d3a45",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8761.39285,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 153.650503,
+            "budgets": {
+              "400": {
+                "all": 0.09260678931034483,
+                "after_1s": 0.08716298753246753
+              },
+              "500": {
+                "all": 0.2535263295402299,
+                "after_1s": 0.25599415636363637
+              },
+              "1000": {
+                "all": 0.9605586633333333,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 95.75019987012988,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 88.84845566749573,
+          "process_s": 88.02445483207703,
+          "stages": {
+            "P": 134.86489337931033,
+            "A": 92.63212723809524,
+            "G": 108.11075088690477
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_03/every4.json",
+          "observation_sha256": "6e7d88ae50d3c92b08df51c5dd64972ac51edf86b276442990a643b3bc64a7d9",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8712.733795,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 103.464271,
+            "budgets": {
+              "400": {
+                "all": 0.042868546781609194,
+                "after_1s": 0.0424980012987013
+              },
+              "500": {
+                "all": 0.12332831689655173,
+                "after_1s": 0.12042007922077923
+              },
+              "1000": {
+                "all": 0.5256271674712644,
+                "after_1s": 0.5100304688311689
+              }
+            },
+            "mean_minADE_m": 1.3673792146146297
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.19401831168831,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.83237266540527,
+          "process_s": 90.01943826675415,
+          "stages": {
+            "P": 143.3475928275862,
+            "A": 92.52810844444444,
+            "G": 100.92901005555557
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_04/planned.json",
+          "observation_sha256": "d9a390cfe60fdd4ef7a7bdd58d26f1c39300c5d69486ba9570932383ef9301b3",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8635.712639,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 143.705497,
+            "budgets": {
+              "400": {
+                "all": 0.013087519655172413,
+                "after_1s": 0.008059816883116883
+              },
+              "500": {
+                "all": 0.03607602540229885,
+                "after_1s": 0.02104682987012987
+              },
+              "1000": {
+                "all": 0.15101855413793103,
+                "after_1s": 0.0859818948051948
+              }
+            },
+            "mean_minADE_m": 1.8786863684654236
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 446.24611163139343,
+      "confirmation": {
+        "loss": 69.62393954545453,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.0
+        },
+        "cost_s": 88.90411233901978,
+        "process_s": 88.02582693099976,
+        "stages": {
+          "P": 106.74562289655172
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/confirmation/ingest_first.json",
+        "observation_sha256": "aff6a5d454f276bf362d938af575dcd03e625922b1bec8ccbd44efeaf0905682",
+        "summary": {
+          "rule": "ingest_first",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8736.670973,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 127.803116,
+          "budgets": {
+            "400": {
+              "all": 0.29377701264367817,
+              "after_1s": 0.30376060454545456
+            },
+            "500": {
+              "all": 0.6156160931034482,
+              "after_1s": 0.6414229422077922
+            },
+            "1000": {
+              "all": 0.9594899194252874,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {
+        "initial_predictions": {
+          "ordinary": 0.30286458124098,
+          "fixed": 0.1470892996333522,
+          "every4": 0.07344853430303022,
+          "planned": 0.013177610366522447,
+          "ingest_first": 0.33477141808833916
+        },
+        "decisions": [
+          {
+            "key": "ingest_first",
+            "predicted_coverage": 0.33477141808833916,
+            "actual_coverage": 0.30969567610389603,
+            "qualified": true,
+            "ratios": {
+              "P": 1.187242658360504
+            }
+          },
+          {
+            "key": "ordinary",
+            "predicted_coverage": 0.2445608968403224,
+            "actual_coverage": 0.3056027627272726,
+            "qualified": true,
+            "ratios": {
+              "P": 1.134108231018543
+            }
+          },
+          {
+            "key": "fixed",
+            "predicted_coverage": 0.1262523207772684,
+            "actual_coverage": 0.08716298753246743,
+            "qualified": true,
+            "ratios": {
+              "P": 1.187242658360504,
+              "A": 0.9909744823351142,
+              "G": 0.9766884616683502
+            }
+          },
+          {
+            "key": "every4",
+            "predicted_coverage": 0.06133331605002583,
+            "actual_coverage": 0.04249800129870129,
+            "qualified": true,
+            "ratios": {
+              "P": 1.189598899139794,
+              "A": 0.9915935160347787,
+              "G": 0.9752263543807019
+            }
+          },
+          {
+            "key": "planned",
+            "predicted_coverage": 0.011089710363951769,
+            "actual_coverage": 0.008059816883116855,
+            "qualified": true,
+            "ratios": {
+              "P": 1.1919551399190842,
+              "A": 0.9922125497344433,
+              "G": 0.9766884616683502
+            }
+          }
+        ]
+      }
+    },
+    {
+      "method": "coordinate_forward",
+      "seed": 2,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ordinary",
+      "trace": [
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 92.31477744155843,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 88.83733868598938,
+          "process_s": 88.01739382743835,
+          "stages": {
+            "P": 120.46996637931035,
+            "A": 92.6581335,
+            "G": 109.76548809999998
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_00/fixed.json",
+          "observation_sha256": "014cc4c14d9ae2f65e0d097225b563dda94c352b59dc6635a5b264606f19c7cf",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8750.119571,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 141.835866,
+            "budgets": {
+              "400": {
+                "all": 0.08061172666666666,
+                "after_1s": 0.07685222558441558
+              },
+              "500": {
+                "all": 0.24153126689655172,
+                "after_1s": 0.24568339441558443
+              },
+              "1000": {
+                "all": 0.9595190971264368,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 94.63806197402597,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.87747240066528,
+          "process_s": 90.02394390106201,
+          "stages": {
+            "P": 117.40783762068965,
+            "A": 100.93405395238095,
+            "G": 115.41815604761906
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_01/every4.json",
+          "observation_sha256": "33e1ffcfa15ce5499b8a93be5bbaf58a8b1efb82264a2c2668f76c9013638b98",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8766.634766,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 144.813561,
+            "budgets": {
+              "400": {
+                "all": 0.051313674252873566,
+                "after_1s": 0.05361938025974026
+              },
+              "500": {
+                "all": 0.1317734443678161,
+                "after_1s": 0.13154145818181817
+              },
+              "1000": {
+                "all": 0.5340722949425287,
+                "after_1s": 0.5211518477922078
+              }
+            },
+            "mean_minADE_m": 1.3676649816334248
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.21283577922078,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.85988974571228,
+          "process_s": 90.0327582359314,
+          "stages": {
+            "P": 136.88232572413793,
+            "A": 95.40338337037036,
+            "G": 107.38462712962962
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_02/planned.json",
+          "observation_sha256": "e227cf3cb56ef0e7f8fa1988990cbf216cfc7691fac7c1451713e088616c8ddf",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8599.21362,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 105.529415,
+            "budgets": {
+              "400": {
+                "all": 0.011535603793103448,
+                "after_1s": 0.007871642207792207
+              },
+              "500": {
+                "all": 0.034524109540229886,
+                "after_1s": 0.020858655194805197
+              },
+              "1000": {
+                "all": 0.14946663827586207,
+                "after_1s": 0.08579372012987013
+              }
+            },
+            "mean_minADE_m": 1.8786863684654236
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 70.66447558441558,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.84685444831848,
+          "process_s": 90.01588249206543,
+          "stages": {
+            "P": 102.75566051724138
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_03/ingest_first.json",
+          "observation_sha256": "12f6c580b66e66b24130f60d257acb9194db7b9064ab5f0557ca0c35d32c0115",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8707.546884,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 90.481541,
+            "budgets": {
+              "400": {
+                "all": 0.2802776085057471,
+                "after_1s": 0.29335524415584413
+              },
+              "500": {
+                "all": 0.6021166889655173,
+                "after_1s": 0.6310175818181818
+              },
+              "1000": {
+                "all": 0.9592794433333334,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.072396964862429
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ordinary",
+          "repeat": 0,
+          "loss": 69.90978538961039,
+          "qualified": true,
+          "exact": false,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.86740589141846,
+          "process_s": 90.0169403553009,
+          "stages": {
+            "P": 100.88291241379311
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_04/ordinary.json",
+          "observation_sha256": "1763b79d0b2788240ca0833e661bb64549d2fe04883df33d8e7d06f137c85db0",
+          "summary": {
+            "rule": "ordinary",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [
+              33
+            ],
+            "history_exact": true,
+            "equivalence_pass": false,
+            "numeric_pass": true,
+            "drain_ms": 8757.909894,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 111.553882,
+            "budgets": {
+              "400": {
+                "all": 0.28684651528735633,
+                "after_1s": 0.3009021461038961
+              },
+              "500": {
+                "all": 0.6086855957471264,
+                "after_1s": 0.6385644837662338
+              },
+              "1000": {
+                "all": 0.958211943908046,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 452.2889611721039,
+      "confirmation": {
+        "loss": 77.25956166233766,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.0
+        },
+        "cost_s": 90.83427691459656,
+        "process_s": 90.01527833938599,
+        "stages": {
+          "P": 125.01291358620689
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/confirmation/ordinary.json",
+        "observation_sha256": "175d24df5a5848cb00221fd72a3364823e1552600cb086090cb546d44a44ffaf",
+        "summary": {
+          "rule": "ordinary",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8740.706186,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 125.702333,
+          "budgets": {
+            "400": {
+              "all": 0.20582887494252874,
+              "after_1s": 0.2274043833766234
+            },
+            "500": {
+              "all": 0.5113898171264368,
+              "after_1s": 0.5596615518181818
+            },
+            "1000": {
+              "all": 0.9585859149425288,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {}
+    },
+    {
+      "method": "smac",
+      "seed": 2,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ordinary",
+      "trace": [
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 92.36380625974026,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.86182141304016,
+          "process_s": 90.01915574073792,
+          "stages": {
+            "P": 115.28573906896551,
+            "A": 96.68001285714286,
+            "G": 116.0889406095238
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_00/fixed.json",
+          "observation_sha256": "362173de0363f4ab531986e4503fc23d07a7e87d1a5e180e0ac21e32552609a5",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8756.862779,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 135.505698,
+            "budgets": {
+              "400": {
+                "all": 0.0805684456321839,
+                "after_1s": 0.0763619374025974
+              },
+              "500": {
+                "all": 0.24148798586206896,
+                "after_1s": 0.24519310623376622
+              },
+              "1000": {
+                "all": 0.9632404048275862,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.018066758910815
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.4380375064935,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.83503222465515,
+          "process_s": 90.01912593841553,
+          "stages": {
+            "P": 140.97292272413793,
+            "A": 96.58616077777778,
+            "G": 105.21762272222223
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_01/planned.json",
+          "observation_sha256": "9d9f7f5d6d746031b880c448b53503c46fabc30edae5abd4e77f89266c491271",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8647.495441,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 151.277419,
+            "budgets": {
+              "400": {
+                "all": 0.009789057011494252,
+                "after_1s": 0.005619624935064935
+              },
+              "500": {
+                "all": 0.03277756275862069,
+                "after_1s": 0.018606637922077923
+              },
+              "1000": {
+                "all": 0.1477200914942529,
+                "after_1s": 0.08354170285714285
+              }
+            },
+            "mean_minADE_m": 1.8786863684654236
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ordinary",
+          "repeat": 0,
+          "loss": 72.04797609090909,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.01196653994055919
+          },
+          "cost_s": 90.86609983444214,
+          "process_s": 90.01625871658325,
+          "stages": {
+            "P": 102.1392561724138
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_02/ordinary.json",
+          "observation_sha256": "3bad191b264335b6cd1142624fcfb7e9e7c8efa769e2dc6ef35cca183e8d80f0",
+          "summary": {
+            "rule": "ordinary",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8726.866351,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 99.832584,
+            "budgets": {
+              "400": {
+                "all": 0.26237840425287356,
+                "after_1s": 0.2795202390909091
+              },
+              "500": {
+                "all": 0.5842174847126437,
+                "after_1s": 0.6171825767532467
+              },
+              "1000": {
+                "all": 0.9582669272413793,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0725863570797032
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 74.17346968831168,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 92.86089205741882,
+          "process_s": 92.01547574996948,
+          "stages": {
+            "P": 104.18332948275862
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_03/ingest_first.json",
+          "observation_sha256": "fa90a14577cc4e6621dcb8cba03589d43ddbe9ac862665617b4448dad0539b22",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8727.474871,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 106.572105,
+            "budgets": {
+              "400": {
+                "all": 0.2447513796551724,
+                "after_1s": 0.2582653031168831
+              },
+              "500": {
+                "all": 0.5665904601149425,
+                "after_1s": 0.5959276407792208
+              },
+              "1000": {
+                "all": 0.9605533765517241,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 96.6827186103896,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.8387200832367,
+          "process_s": 90.01670718193054,
+          "stages": {
+            "P": 132.46746344827585,
+            "A": 97.09392609523809,
+            "G": 113.2205686547619
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_04/every4.json",
+          "observation_sha256": "39d8f08f110971c97b31c20c9d75c83ee77b4d8cd478bf6e51f20219d55eaea3",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8773.038175,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 155.007779,
+            "budgets": {
+              "400": {
+                "all": 0.034620710229885054,
+                "after_1s": 0.033172813896103895
+              },
+              "500": {
+                "all": 0.11508048034482758,
+                "after_1s": 0.11109489181818182
+              },
+              "1000": {
+                "all": 0.5173793309195402,
+                "after_1s": 0.5007052814285714
+              }
+            },
+            "mean_minADE_m": 1.3672781959176064
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 456.26256561279297,
+      "confirmation": {
+        "loss": 70.66682414285714,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.0
+        },
+        "cost_s": 90.87796354293823,
+        "process_s": 90.01586890220642,
+        "stages": {
+          "P": 99.23938986206896
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/confirmation/ordinary.json",
+        "observation_sha256": "3b556a6ef9763ba4df85aa9968a2c54c557dc382242a3138357842a83ddcf5d6",
+        "summary": {
+          "rule": "ordinary",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8724.699935,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 105.219938,
+          "budgets": {
+            "400": {
+              "all": 0.2806876670114943,
+              "after_1s": 0.29333175857142857
+            },
+            "500": {
+              "all": 0.6025267474712643,
+              "after_1s": 0.6309940962337662
+            },
+            "1000": {
+              "all": 0.9599698889655173,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {
+        "attempts": 4
+      }
+    },
+    {
+      "method": "reuse",
+      "seed": 2,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ingest_first",
+      "trace": [
+        {
+          "key": "ordinary",
+          "repeat": 0,
+          "loss": 69.6670448051948,
+          "qualified": false,
+          "exact": false,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.8668110370636,
+          "process_s": 90.03417587280273,
+          "stages": {
+            "P": 97.83952131034482
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_00/ordinary.json",
+          "observation_sha256": "14e5e0a27d7bac6c66af0d3c1091e26cbf0863ed4d5c973bcf2d9590d3e0916c",
+          "summary": {
+            "rule": "ordinary",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [
+              15
+            ],
+            "history_exact": true,
+            "equivalence_pass": false,
+            "numeric_pass": false,
+            "drain_ms": 8709.527471,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 95.977579,
+            "budgets": {
+              "400": {
+                "all": 0.29251679091954025,
+                "after_1s": 0.30332955194805195
+              },
+              "500": {
+                "all": 0.6143558713793104,
+                "after_1s": 0.6409918896103897
+              },
+              "1000": {
+                "all": 0.9593853127586207,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0725454266729026
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 71.80037658441559,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 93.02322769165039,
+          "process_s": 92.01697301864624,
+          "stages": {
+            "P": 98.95523527586207
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_01/ingest_first.json",
+          "observation_sha256": "350b238be94350057b5fdb9df7e5e52be8fcbad59a1f36dfbbe95b298661de9b",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8713.950059,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 94.816185,
+            "budgets": {
+              "400": {
+                "all": 0.2760387474712644,
+                "after_1s": 0.2819962341558442
+              },
+              "500": {
+                "all": 0.5978778279310345,
+                "after_1s": 0.6196585718181818
+              },
+              "1000": {
+                "all": 0.9614738858620689,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.0722078136328994
+          },
+          "returncode": 0
+        },
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 94.09333881818182,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.85116386413574,
+          "process_s": 90.02162718772888,
+          "stages": {
+            "P": 123.2107666551724,
+            "A": 97.7334295,
+            "G": 117.45932616666667
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_02/fixed.json",
+          "observation_sha256": "42d72052fac113d2467a6e059cea74d6ec2592f04f52a1fe419c0dd2d61eeb71",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8784.495063,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 147.209941,
+            "budgets": {
+              "400": {
+                "all": 0.05996823540229885,
+                "after_1s": 0.05906661181818182
+              },
+              "500": {
+                "all": 0.21966950850574712,
+                "after_1s": 0.226521297012987
+              },
+              "1000": {
+                "all": 0.9575778347126437,
+                "after_1s": 0.9986235163636363
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 96.62607768831168,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 92.88602876663208,
+          "process_s": 92.02836012840271,
+          "stages": {
+            "P": 137.5310917586207,
+            "A": 95.88685057142857,
+            "G": 113.43609130357143
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_03/every4.json",
+          "observation_sha256": "8f25d9acc9daedc6bfc0180e958f53687413bc003feb280575e03dc8c913b8aa",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8754.040073,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 144.525133,
+            "budgets": {
+              "400": {
+                "all": 0.03330482632183908,
+                "after_1s": 0.03373922311688312
+              },
+              "500": {
+                "all": 0.11305610988505747,
+                "after_1s": 0.11086080324675325
+              },
+              "1000": {
+                "all": 0.5153549604597701,
+                "after_1s": 0.5004711928571428
+              }
+            },
+            "mean_minADE_m": 1.3676649816334248
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.37206083116882,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.85681509971619,
+          "process_s": 90.03477478027344,
+          "stages": {
+            "P": 141.43855679310346,
+            "A": 95.68163303703703,
+            "G": 100.23315446296296
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_04/planned.json",
+          "observation_sha256": "ede2e57b5b3fb34bed439750ad2f560b547d0148b4d009ccafc1c4d573867f1f",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8640.082662,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 146.746863,
+            "budgets": {
+              "400": {
+                "all": 0.010959012413793103,
+                "after_1s": 0.0062793916883116885
+              },
+              "500": {
+                "all": 0.03394751816091954,
+                "after_1s": 0.019266404675324676
+              },
+              "1000": {
+                "all": 0.14889004689655172,
+                "after_1s": 0.08420146961038961
+              }
+            },
+            "mean_minADE_m": 1.8786863684654236
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 458.484046459198,
+      "confirmation": {
+        "loss": 70.51179712987012,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.0
+        },
+        "cost_s": 90.86149168014526,
+        "process_s": 90.01445651054382,
+        "stages": {
+          "P": 101.37040213793104
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/confirmation/ingest_first.json",
+        "observation_sha256": "6dc6d3f7b8573803acc7b4ce10ec47b66dc16c0947488abbdec9102ae46767a3",
+        "summary": {
+          "rule": "ingest_first",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8734.368115,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 113.039922,
+          "budgets": {
+            "400": {
+              "all": 0.2831365551724138,
+              "after_1s": 0.2948820287012987
+            },
+            "500": {
+              "all": 0.6049756356321839,
+              "after_1s": 0.6325443663636363
+            },
+            "1000": {
+              "all": 0.9591715388505747,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {
+        "initial_predictions": {
+          "ordinary": 0.30506002712842717,
+          "fixed": 0.14813676639036322,
+          "every4": 0.07330853665367965,
+          "planned": 0.01251451930158734,
+          "ingest_first": 0.29459893616126465
+        },
+        "decisions": [
+          {
+            "key": "ordinary",
+            "predicted_coverage": 0.30506002712842717,
+            "actual_coverage": 0.3033295519480519,
+            "qualified": false,
+            "ratios": {
+              "P": 1.029522672809537
+            }
+          },
+          {
+            "key": "ingest_first",
+            "predicted_coverage": 0.2850697287299166,
+            "actual_coverage": 0.28199623415584407,
+            "qualified": true,
+            "ratios": {
+              "P": 1.012449092107131
+            }
+          },
+          {
+            "key": "fixed",
+            "predicted_coverage": 0.1462050483207647,
+            "actual_coverage": 0.05906661181818185,
+            "qualified": true,
+            "ratios": {
+              "P": 1.029522672809537,
+              "A": 1.0451242215889922,
+              "G": 1.050011020731429
+            }
+          },
+          {
+            "key": "every4",
+            "predicted_coverage": 0.06334766664897067,
+            "actual_coverage": 0.033739223116883155,
+            "qualified": true,
+            "ratios": {
+              "P": 1.1334941132089078,
+              "A": 1.0362869399280978,
+              "G": 1.031238325273173
+            }
+          },
+          {
+            "key": "planned",
+            "predicted_coverage": 0.009820440572759914,
+            "actual_coverage": 0.0062793916883117085,
+            "qualified": true,
+            "ratios": {
+              "P": 1.2374655536082786,
+              "A": 1.0274496582672035,
+              "G": 1.0124656298149168
+            }
+          }
+        ]
+      }
+    },
+    {
+      "method": "joint",
+      "seed": 2,
+      "source_best": "fixed",
+      "source_queries": 5,
+      "selected": "ingest_first",
+      "trace": [
+        {
+          "key": "fixed",
+          "repeat": 0,
+          "loss": 94.18369812987012,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.85753321647644,
+          "process_s": 90.02220129966736,
+          "stages": {
+            "P": 122.78225103448275,
+            "A": 97.81191607142857,
+            "G": 114.28546752857143
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_00/fixed.json",
+          "observation_sha256": "6a7671b9cd05fbf81e2074b552543433958305387d5d6802d28c91512d0f9e86",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8754.876732,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 139.169414,
+            "budgets": {
+              "400": {
+                "all": 0.06201881505747126,
+                "after_1s": 0.058163018701298703
+              },
+              "500": {
+                "all": 0.2229100216091954,
+                "after_1s": 0.22696217415584416
+              },
+              "1000": {
+                "all": 0.9599842831034483,
+                "after_1s": 0.9999679866233766
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "every4",
+          "repeat": 0,
+          "loss": 96.11960922077922,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.85081744194031,
+          "process_s": 90.02588963508606,
+          "stages": {
+            "P": 128.99553406896553,
+            "A": 99.52096714285715,
+            "G": 112.14908898214286
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_01/every4.json",
+          "observation_sha256": "8ab16544d23067f89ed2dcdb9f35158483ae4a2c8bd5250e5b6fc32f29df55ec",
+          "summary": {
+            "rule": "every4",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 8,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8753.70821,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 141.164297,
+            "budgets": {
+              "400": {
+                "all": 0.039108149885057474,
+                "after_1s": 0.03880390779220779
+              },
+              "500": {
+                "all": 0.11956792,
+                "after_1s": 0.11672598571428572
+              },
+              "1000": {
+                "all": 0.5218667705747126,
+                "after_1s": 0.5063363753246753
+              }
+            },
+            "mean_minADE_m": 1.3672781959176064
+          },
+          "returncode": 0
+        },
+        {
+          "key": "planned",
+          "repeat": 0,
+          "loss": 99.37515074025974,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.85736298561096,
+          "process_s": 90.02308249473572,
+          "stages": {
+            "P": 143.32352696551723,
+            "A": 97.52816385185186,
+            "G": 106.22625714814815
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_02/planned.json",
+          "observation_sha256": "8df974bee0fcbdeca741f5a3ccd4643cfc7268986d483bd67f14134fbe5b7f54",
+          "summary": {
+            "rule": "planned",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 2,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8626.54041,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 132.49461,
+            "budgets": {
+              "400": {
+                "all": 0.008063107011494253,
+                "after_1s": 0.0062484925974025975
+              },
+              "500": {
+                "all": 0.03105161275862069,
+                "after_1s": 0.019235505584415585
+              },
+              "1000": {
+                "all": 0.14599414149425288,
+                "after_1s": 0.08417057051948051
+              }
+            },
+            "mean_minADE_m": 1.879358947277069
+          },
+          "returncode": 0
+        },
+        {
+          "key": "fixed",
+          "repeat": 1,
+          "loss": 94.76926259740259,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.82688760757446,
+          "process_s": 90.01631569862366,
+          "stages": {
+            "P": 122.02284555172413,
+            "A": 99.44819135714286,
+            "G": 114.44290964285713
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_03/fixed.json",
+          "observation_sha256": "4040e5677e458879b5cbdebe6e666c99110f37567642306ba5fc73aca69e0b0a",
+          "summary": {
+            "rule": "fixed",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 15,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8767.467028,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 154.08456,
+            "budgets": {
+              "400": {
+                "all": 0.05907574195402299,
+                "after_1s": 0.052307374025974025
+              },
+              "500": {
+                "all": 0.21816199068965517,
+                "after_1s": 0.21906716155844155
+              },
+              "1000": {
+                "all": 0.9581291137931034,
+                "after_1s": 0.9979286187012987
+              }
+            },
+            "mean_minADE_m": 1.0179563303788504
+          },
+          "returncode": 0
+        },
+        {
+          "key": "ingest_first",
+          "repeat": 0,
+          "loss": 69.35259518181817,
+          "qualified": true,
+          "exact": true,
+          "protocol": "v2",
+          "reference_repeatability": {
+            "passed": true,
+            "targets": 29,
+            "failures": {},
+            "max_xy_m": 0.0
+          },
+          "cost_s": 90.86370873451233,
+          "process_s": 90.01652455329895,
+          "stages": {
+            "P": 98.85970413793103
+          },
+          "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_04/ingest_first.json",
+          "observation_sha256": "b3c6e704a2fe5d4be4cb0cff3558cf2199073c574ea61a77fa1a27c300052ab7",
+          "summary": {
+            "rule": "ingest_first",
+            "stride": 3,
+            "period_ms": 300.0,
+            "offered": 29,
+            "accepted": 29,
+            "outputs": 29,
+            "dropped": [],
+            "differing_indices": [],
+            "history_exact": true,
+            "equivalence_pass": true,
+            "numeric_pass": true,
+            "drain_ms": 8730.351129,
+            "observation_ms": 8700.0,
+            "final_start_age_ms": 102.981249,
+            "budgets": {
+              "400": {
+                "all": 0.29308862942528735,
+                "after_1s": 0.30647404818181817
+              },
+              "500": {
+                "all": 0.6149277098850575,
+                "after_1s": 0.6441363858441559
+              },
+              "1000": {
+                "all": 0.959467716321839,
+                "after_1s": 1.0
+              }
+            },
+            "mean_minADE_m": 1.072396964862429
+          },
+          "returncode": 0
+        }
+      ],
+      "query_s": 454.2563099861145,
+      "confirmation": {
+        "loss": 69.33989171428571,
+        "qualified": true,
+        "exact": true,
+        "protocol": "v2",
+        "reference_repeatability": {
+          "passed": true,
+          "targets": 29,
+          "failures": {},
+          "max_xy_m": 0.0
+        },
+        "cost_s": 90.8704981803894,
+        "process_s": 90.02406120300293,
+        "stages": {
+          "P": 100.20678737931034
+        },
+        "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/confirmation/ingest_first.json",
+        "observation_sha256": "f36a1e86453f3ace7fbdd075089238ae22bd411841efe91dbfbecd968c486e2a",
+        "summary": {
+          "rule": "ingest_first",
+          "stride": 3,
+          "period_ms": 300.0,
+          "offered": 29,
+          "accepted": 29,
+          "outputs": 29,
+          "dropped": [],
+          "differing_indices": [],
+          "history_exact": true,
+          "equivalence_pass": true,
+          "numeric_pass": true,
+          "drain_ms": 8731.544434,
+          "observation_ms": 8700.0,
+          "final_start_age_ms": 116.037368,
+          "budgets": {
+            "400": {
+              "all": 0.2927568908045977,
+              "after_1s": 0.3066010828571429
+            },
+            "500": {
+              "all": 0.6145959712643678,
+              "after_1s": 0.6442634205194805
+            },
+            "1000": {
+              "all": 0.9598012552873563,
+              "after_1s": 1.0
+            }
+          },
+          "mean_minADE_m": 1.0722078136328994
+        },
+        "returncode": 0
+      },
+      "extra": {
+        "selected": "ingest_first",
+        "trace": [
+          {
+            "key": "fixed",
+            "repeat": 0,
+            "reason": "reference",
+            "loss": 94.18369812987012,
+            "qualified": true,
+            "exact": true,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.0
+            },
+            "cost_s": 90.85753321647644,
+            "process_s": 90.02220129966736,
+            "stages": {
+              "P": 122.78225103448275,
+              "A": 97.81191607142857,
+              "G": 114.28546752857143
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_00/fixed.json",
+            "observation_sha256": "6a7671b9cd05fbf81e2074b552543433958305387d5d6802d28c91512d0f9e86",
+            "summary": {
+              "rule": "fixed",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 15,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8754.876732,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 139.169414,
+              "budgets": {
+                "400": {
+                  "all": 0.06201881505747126,
+                  "after_1s": 0.058163018701298703
+                },
+                "500": {
+                  "all": 0.2229100216091954,
+                  "after_1s": 0.22696217415584416
+                },
+                "1000": {
+                  "all": 0.9599842831034483,
+                  "after_1s": 0.9999679866233766
+                }
+              },
+              "mean_minADE_m": 1.0179563303788504
+            },
+            "returncode": 0
+          },
+          {
+            "key": "every4",
+            "repeat": 0,
+            "reason": "joint_model",
+            "loss": 96.11960922077922,
+            "qualified": true,
+            "exact": true,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.0
+            },
+            "cost_s": 90.85081744194031,
+            "process_s": 90.02588963508606,
+            "stages": {
+              "P": 128.99553406896553,
+              "A": 99.52096714285715,
+              "G": 112.14908898214286
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_01/every4.json",
+            "observation_sha256": "8ab16544d23067f89ed2dcdb9f35158483ae4a2c8bd5250e5b6fc32f29df55ec",
+            "summary": {
+              "rule": "every4",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 8,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8753.70821,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 141.164297,
+              "budgets": {
+                "400": {
+                  "all": 0.039108149885057474,
+                  "after_1s": 0.03880390779220779
+                },
+                "500": {
+                  "all": 0.11956792,
+                  "after_1s": 0.11672598571428572
+                },
+                "1000": {
+                  "all": 0.5218667705747126,
+                  "after_1s": 0.5063363753246753
+                }
+              },
+              "mean_minADE_m": 1.3672781959176064
+            },
+            "returncode": 0
+          },
+          {
+            "key": "planned",
+            "repeat": 0,
+            "reason": "joint_model",
+            "loss": 99.37515074025974,
+            "qualified": true,
+            "exact": true,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.0
+            },
+            "cost_s": 90.85736298561096,
+            "process_s": 90.02308249473572,
+            "stages": {
+              "P": 143.32352696551723,
+              "A": 97.52816385185186,
+              "G": 106.22625714814815
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_02/planned.json",
+            "observation_sha256": "8df974bee0fcbdeca741f5a3ccd4643cfc7268986d483bd67f14134fbe5b7f54",
+            "summary": {
+              "rule": "planned",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 2,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8626.54041,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 132.49461,
+              "budgets": {
+                "400": {
+                  "all": 0.008063107011494253,
+                  "after_1s": 0.0062484925974025975
+                },
+                "500": {
+                  "all": 0.03105161275862069,
+                  "after_1s": 0.019235505584415585
+                },
+                "1000": {
+                  "all": 0.14599414149425288,
+                  "after_1s": 0.08417057051948051
+                }
+              },
+              "mean_minADE_m": 1.879358947277069
+            },
+            "returncode": 0
+          },
+          {
+            "key": "fixed",
+            "repeat": 1,
+            "reason": "close_candidate_repeat",
+            "loss": 94.76926259740259,
+            "qualified": true,
+            "exact": true,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.0
+            },
+            "cost_s": 90.82688760757446,
+            "process_s": 90.01631569862366,
+            "stages": {
+              "P": 122.02284555172413,
+              "A": 99.44819135714286,
+              "G": 114.44290964285713
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_03/fixed.json",
+            "observation_sha256": "4040e5677e458879b5cbdebe6e666c99110f37567642306ba5fc73aca69e0b0a",
+            "summary": {
+              "rule": "fixed",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 15,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8767.467028,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 154.08456,
+              "budgets": {
+                "400": {
+                  "all": 0.05907574195402299,
+                  "after_1s": 0.052307374025974025
+                },
+                "500": {
+                  "all": 0.21816199068965517,
+                  "after_1s": 0.21906716155844155
+                },
+                "1000": {
+                  "all": 0.9581291137931034,
+                  "after_1s": 0.9979286187012987
+                }
+              },
+              "mean_minADE_m": 1.0179563303788504
+            },
+            "returncode": 0
+          },
+          {
+            "key": "ingest_first",
+            "repeat": 0,
+            "reason": "joint_model",
+            "loss": 69.35259518181817,
+            "qualified": true,
+            "exact": true,
+            "protocol": "v2",
+            "reference_repeatability": {
+              "passed": true,
+              "targets": 29,
+              "failures": {},
+              "max_xy_m": 0.0
+            },
+            "cost_s": 90.86370873451233,
+            "process_s": 90.01652455329895,
+            "stages": {
+              "P": 98.85970413793103
+            },
+            "observation": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_04/ingest_first.json",
+            "observation_sha256": "b3c6e704a2fe5d4be4cb0cff3558cf2199073c574ea61a77fa1a27c300052ab7",
+            "summary": {
+              "rule": "ingest_first",
+              "stride": 3,
+              "period_ms": 300.0,
+              "offered": 29,
+              "accepted": 29,
+              "outputs": 29,
+              "dropped": [],
+              "differing_indices": [],
+              "history_exact": true,
+              "equivalence_pass": true,
+              "numeric_pass": true,
+              "drain_ms": 8730.351129,
+              "observation_ms": 8700.0,
+              "final_start_age_ms": 102.981249,
+              "budgets": {
+                "400": {
+                  "all": 0.29308862942528735,
+                  "after_1s": 0.30647404818181817
+                },
+                "500": {
+                  "all": 0.6149277098850575,
+                  "after_1s": 0.6441363858441559
+                },
+                "1000": {
+                  "all": 0.959467716321839,
+                  "after_1s": 1.0
+                }
+              },
+              "mean_minADE_m": 1.072396964862429
+            },
+            "returncode": 0
+          }
+        ],
+        "cost_s": 454.2563099861145,
+        "distinct": 4,
+        "queries": 5
+      }
+    }
+  ],
+  "error": null,
+  "wall_s": 6841.80889582634,
+  "preflight_s": 185.35130953788757
+}

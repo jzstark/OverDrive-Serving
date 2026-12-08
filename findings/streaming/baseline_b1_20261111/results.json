@@ -1,0 +1,211 @@
+{
+  "status": "stopped",
+  "runs": [
+    {
+      "block": 0,
+      "variant": "upstream_serial",
+      "qualified": true,
+      "reference_repeatable": true,
+      "summary": {
+        "rule": "upstream_serial",
+        "offered": 89,
+        "accepted": 89,
+        "outputs": 89,
+        "dropped": [],
+        "differing_indices": [
+          44
+        ],
+        "history_exact": true,
+        "equivalence_pass": false,
+        "numeric_pass": true,
+        "drain_ms": 27770.846848,
+        "observation_ms": 17800.0,
+        "final_start_age_ms": 9957.376902,
+        "budgets": {
+          "400": {
+            "all": 0.004750181797752809,
+            "after_1s": 0.0
+          },
+          "500": {
+            "all": 0.012659509325842696,
+            "after_1s": 0.0
+          },
+          "1000": {
+            "all": 0.08484724382022472,
+            "after_1s": 0.04915045857142857
+          }
+        },
+        "mean_minADE_m": 0.9099307043498821
+      },
+      "prepare_ms": 94.18758653932585,
+      "model_ms": 217.43436733707864,
+      "process_s": 158.02657008171082,
+      "observation": "/home/stark/Code/OverDrive/runs/streaming/baseline_b1_20261111/0_upstream_serial/upstream_serial.json",
+      "observation_sha256": "f3b8a66c35ab879977625e7078d9d9d4bc0fd66e2e887c8304ccbf24c6d34da1"
+    },
+    {
+      "block": 0,
+      "variant": "repaired_serial",
+      "qualified": true,
+      "reference_repeatable": false,
+      "summary": {
+        "rule": "repaired_serial",
+        "offered": 89,
+        "accepted": 89,
+        "outputs": 89,
+        "dropped": [],
+        "differing_indices": [],
+        "history_exact": true,
+        "equivalence_pass": true,
+        "numeric_pass": true,
+        "drain_ms": 28386.029963,
+        "observation_ms": 17800.0,
+        "final_start_age_ms": 10590.656482,
+        "budgets": {
+          "400": {
+            "all": 0.004958167471910112,
+            "after_1s": 0.0
+          },
+          "500": {
+            "all": 0.011972591685393259,
+            "after_1s": 0.0
+          },
+          "1000": {
+            "all": 0.0786718354494382,
+            "after_1s": 0.04238710059523809
+          }
+        },
+        "mean_minADE_m": 0.8984366548195314
+      },
+      "prepare_ms": 98.1295155730337,
+      "model_ms": 220.61969491011237,
+      "process_s": 166.0372507572174,
+      "observation": "/home/stark/Code/OverDrive/runs/streaming/baseline_b1_20261111/0_repaired_serial/repaired_serial.json",
+      "observation_sha256": "381f052157d2dc22e567b28e93ecf70cf232fe5d5d6c463615316411062d3bf9"
+    },
+    {
+      "block": 0,
+      "variant": "repaired_pipe",
+      "qualified": true,
+      "reference_repeatable": true,
+      "summary": {
+        "rule": "repaired_pipe",
+        "offered": 89,
+        "accepted": 89,
+        "outputs": 89,
+        "dropped": [],
+        "differing_indices": [],
+        "history_exact": true,
+        "equivalence_pass": true,
+        "numeric_pass": true,
+        "drain_ms": 19853.367656,
+        "observation_ms": 17800.0,
+        "final_start_age_ms": 2053.906827,
+        "budgets": {
+          "400": {
+            "all": 0.0,
+            "after_1s": 0.0
+          },
+          "500": {
+            "all": 0.006671371348314607,
+            "after_1s": 0.0
+          },
+          "1000": {
+            "all": 0.20351456719101124,
+            "after_1s": 0.18061600607142858
+          }
+        },
+        "mean_minADE_m": 0.8983705256427272
+      },
+      "prepare_ms": 102.41018213483146,
+      "model_ms": 220.3125599213483,
+      "process_s": 156.02349066734314,
+      "observation": "/home/stark/Code/OverDrive/runs/streaming/baseline_b1_20261111/0_repaired_pipe/repaired_pipe.json",
+      "observation_sha256": "f500c8e2016221e9432984488765668dcd1a743d663308ef35d90f670aed29b8"
+    },
+    {
+      "block": 0,
+      "variant": "every2",
+      "qualified": true,
+      "reference_repeatable": true,
+      "summary": {
+        "rule": "every2",
+        "offered": 89,
+        "accepted": 89,
+        "outputs": 45,
+        "dropped": [],
+        "differing_indices": [],
+        "history_exact": true,
+        "equivalence_pass": true,
+        "numeric_pass": true,
+        "drain_ms": 17904.196582,
+        "observation_ms": 17800.0,
+        "final_start_age_ms": 103.99937,
+        "budgets": {
+          "400": {
+            "all": 0.1760970029775281,
+            "after_1s": 0.18288664273809524
+          },
+          "500": {
+            "all": 0.42328801421348317,
+            "after_1s": 0.43288664273809524
+          },
+          "1000": {
+            "all": 0.9788629291573033,
+            "after_1s": 1.0
+          }
+        },
+        "mean_minADE_m": 0.9173280013932122
+      },
+      "prepare_ms": 107.31217765168539,
+      "model_ms": 158.4837300786517,
+      "process_s": 148.0343894958496,
+      "observation": "/home/stark/Code/OverDrive/runs/streaming/baseline_b1_20261111/0_every2/every2.json",
+      "observation_sha256": "34678c7dedd3eda610912dcb965f9331aec8b8cd0a0b6a7c58630d34a9a7fc03"
+    },
+    {
+      "block": 0,
+      "variant": "ingest_first",
+      "qualified": false,
+      "reference_repeatable": true,
+      "summary": {
+        "rule": "ingest_first",
+        "offered": 89,
+        "accepted": 89,
+        "outputs": 70,
+        "dropped": [],
+        "differing_indices": [
+          90
+        ],
+        "history_exact": true,
+        "equivalence_pass": false,
+        "numeric_pass": false,
+        "drain_ms": 17941.916665,
+        "observation_ms": 17800.0,
+        "final_start_age_ms": 142.771921,
+        "budgets": {
+          "400": {
+            "all": 0.08359185151685393,
+            "after_1s": 0.08591827880952381
+          },
+          "500": {
+            "all": 0.4375570731460674,
+            "after_1s": 0.4513063527380952
+          },
+          "1000": {
+            "all": 0.9793663940449439,
+            "after_1s": 1.0
+          }
+        },
+        "mean_minADE_m": 0.925087508559227
+      },
+      "prepare_ms": 102.70431895505618,
+      "model_ms": 199.65626723595506,
+      "process_s": 152.0268292427063,
+      "observation": "/home/stark/Code/OverDrive/runs/streaming/baseline_b1_20261111/0_ingest_first/ingest_first.json",
+      "observation_sha256": "7141900f5efd854d2f291c40a81a995828292353d04ddb5b95b9565ebd275ba0"
+    }
+  ],
+  "wall_s": 786.5154513879679,
+  "error": "RuntimeError('0_ingest_first: candidate execution gate failed; B1 stopped')"
+}

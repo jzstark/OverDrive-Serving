@@ -1,0 +1,154 @@
+\documentclass[letterpaper,twocolumn,10pt]{article}
+\usepackage{usenix2019_v3}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{xurl,fvextra}
+\hypersetup{hidelinks,pdftitle={Appendix: OverDrive Proofs and Reproduction}}
+\DefineVerbatimEnvironment{cmd}{Verbatim}{fontsize=\footnotesize,breaklines=true,breakanywhere=true,breaksymbolleft={}}
+\newtheorem{theorem}{Theorem}
+\newtheorem*{lemma}{Lemma}
+\DeclareTextFontCommand{\rulefont}{\normalfont\scshape}
+\newcommand{\file}[1]{\path{#1}}
+\newcommand{\Fut}{\mathit{Fut}}
+\title{Appendix: OverDrive Proofs and Reproduction}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\noindent The first section gives the assumptions, statements and proofs of the rule properties. The remaining sections explain how to exercise the software, reproduce the measurements behind the evaluation and interpret the results. All paths and commands start at the root of the companion repository.
+\paragraph{Start here.} For a fresh installation, follow the \href{https://github.com/jzstark/OverDrive-Serving/blob/main/REPRODUCING.md}{repository setup guide (\file{REPRODUCING.md})}. The CPU walkthrough reproduces the tables and plots from archived measurements. The GPU walkthrough sets up the model environments for collecting new timings.
+
+\input{stage-rewrites}
+
+\section{Getting started}
+\paragraph{Contents and equipment.}
+\file{overdrive/overdrive/} implements the analyzer, optimizer, qualifier, planner and runtime. \file{overdrive/examples/} holds five program bindings and specifications. \file{scripts/streaming/} contains the measurement workers and search controllers used in individual campaigns. \file{evidence/}, \file{findings/streaming/} and selected \file{runs/streaming/} records contain the observations. The package and historical controllers are both provided because the experiments used several controller versions. The archived runs used a Linux host with one RTX 4090 (24 GiB), separate model environments and exclusive access to the GPU. The CPU path needs Python 3.10+ and pytest; plots also need NumPy, Matplotlib, Poppler and TeX's \texttt{pdfcrop}.
+
+\paragraph{First five minutes.}
+Unpack the repository, enter its root and run:
+\begin{cmd}
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e ./overdrive pytest
+overdrive --help
+make check
+make replay
+\end{cmd}
+The tests exercise the normal optimize/qualify path with a small deterministic backend, exercise the runtime, and perturb facts in the five real descriptions. Replay reads measurements and re-executes rule and analysis code on the CPU. To inspect one question, run \texttt{python artifact/replay.py q3}, substituting \texttt{motivation} or \texttt{q1} through \texttt{q5}. For the evaluation figures run \texttt{make plots} after installing NumPy and Matplotlib. PDFs appear under \file{figures/}. Rebuild this document with \texttt{make appendix}.
+
+\paragraph{Fresh measurements.}
+Follow \file{artifact/HARDWARE.md} in order for upstream revisions, checkpoint and input preparation, engine environments and exact commands. Start with one paired single-frame experiment; then move to the streaming and multi-hour search campaigns. The archive provides image IDs, experiment splits, model identities and results. Evaluators obtain the actual checkpoint weights, camera data and CARLA assets from the upstream projects. Some historical launchers also expect prepared captures, task manifests or initialized compile caches; the guide identifies those inputs next to each command. A changed input split, backend or cache state defines a new measurement block. Record that identity with its results.
+
+\section{Motivation: age and batching}
+\begin{enumerate}
+\item Run native MindDrive in synchronous CARLA 0.9.15 at 20 Hz with traffic seed 0. For each of six Bench2Drive routes run the same policy with the plan delayed by 0, 200, 500 or 1000 ms, moving it to the current frame and resampling the remaining trajectory. Compare the official driving score within the same route.
+\item For batching, replay 33 Impromptu inputs at periods of 500 and 1500 ms. Wait for 1, 2, 4 or 8 consecutive inputs; run the batch and timestamp publication. Preserve each frame's source timestamp when crediting fresh time. Compare against synchronous batch one at the same age budget.
+\item Run \texttt{python artifact/replay.py motivation}. The six-route mean score changes from 78.91 at zero delay to 60.40 at 500 ms. At $T=500$ ms and a four-second budget, batches of one and four cover 22.0\% and 68.2\% of time. At $T=1500$ ms those same batch sizes cover 97.2\% and 33.1\%. Figures 2 and 3 visualize these measurements.
+\item Figure 4 pairs timing with fidelity in SafeAuto. Toggle NF4 with KV reuse on and off, holding the other settings fixed. Freeze the two fastest candidates with all reuse; replay each on the same uniform sample of 299 of 337 groups and compare with native. FP4 changes 49 groups; FP16 changes none. Count each of the 200 random full-space queries by its actual outcome: 77 yield measurements, 88 are rejected, 32 time out and 3 have infrastructure failures. The 299-group sample, Q4's initial 360-group population and its later 107-group census belong to separate experiments.
+\end{enumerate}
+
+\section{Q1: single-frame and stream performance}
+\begin{enumerate}
+\item Run the released program synchronously, then the selected implementation synchronously, on the same inputs. For frame streams, overlap preparation of the next input with the current call and divide the drain time by the number of inputs. SimLingo has direct and description modes. SafeAuto consumes a video clip and three questions per request. Figure 12 includes a separate FlashDrive expert baseline for Alpamayo.
+\item On Alpamayo, search the full-window versus current-image preparation setting. Warm the history on three windows. With the released FlashDrive weights, sampler and numerical settings fixed, time the two paths in both orders on 89 targets. Compare the prepared tensors, outputs and final live history. The primary timed block includes development frames. A separately selected clip checks the frozen implementation on additional inputs.
+\item On Impromptu, replay the 171 distinct images from five scenes twice per engine in fresh processes. Use the same weights, prompt, six-point parser and at most 256 output tokens. Warm each engine on an image outside the 171. Preserve the FP8, 63-token template and tuned speculation settings selected by OverDrive. Compare with tuned vLLM and the official TensorRT-LLM 1.2.1 multimodal PyTorch entry. Compare each parsed trajectory with HF's on the same image. An event is missing output or mean distance across the six points above 0.5 m.
+\item Run \texttt{python artifact/replay.py q1}. In Fig. 12, FlashDrive changes from 316.6 to 264.0 ms; all 89 outputs match in each order. From prepared Impromptu input to parsed trajectory, tuned vLLM takes 849 versus 499 ms, and TensorRT-LLM takes 1268 versus 521 ms in its paired experiment. The latter data also yield 1385 versus 640 ms from raw JPEG. These ratios use paired means within each experiment. Figure 12's Impromptu bars come from the separate original-release comparison.
+\end{enumerate}
+
+\section{Q2: generality of the rules}
+\begin{enumerate}
+\item Run \texttt{python artifact/replay.py q2}. Each of the five descriptions passes through the same analysis. Inspect retained stages and instantiate the declared tool catalogs. The SafeAuto, MindDrive and Impromptu catalog checks reproduce 40, 24 and 20 configurations. SimLingo's split backend separately exposes 96 configurations.
+\item Execute \texttt{python -m pytest -q scripts/streaming/test\_frame\_program.py}. These tests change the actual descriptions and rerun the rules. Moving pixels to question scope removes request-wide vision reuse. Marking vision's effect list incomplete also removes reuse. Making full logits observable prevents deletion. Adding a history alias written by Alpamayo's generator prevents skipping that generator.
+\item Inspect the single-frame variant path in Fig. 13. For the independent SimLingo check, run every legal setting in a fresh process against original outputs on eight development frames. All 96 match. To inspect the Agent case, compare the ordinary feedback and first-divergence feedback in Fig. 8. Search proposes configurations; the separate Agent proposes source changes and the evaluator checks the resulting program. Preserve the saved edit and its output to replay this example, since a new Agent request may produce different source.
+\end{enumerate}
+
+\section{Q3: fresh trajectories and full-history agreement}
+\begin{enumerate}
+\item Replay the same ordered capture under full processing, latest-frame processing, periodic generation and ingestion-first. Use the original build as an additional baseline. For each selected frame compare the output with a full-history execution of the \emph{same} build and input order. Record the generated count, retained state, source time and publication time.
+\item For a result sourced at $s_i$ and published at $p_i$, the vehicle holds it until $p_{i+1}$. Its contribution at budget $B$ is the duration of $[p_i,p_{i+1})\cap(-\infty,s_i+B]\cap W$, where $W$ is the observation window. Divide the summed durations by $|W|$. Clip the last interval at the end of $W$. This weights wall-clock time, including periods of backlog.
+\item Run \texttt{python artifact/replay.py q3}. On MindDrive, compare 100, 150 and 200 ms periods using each period's matching full-history reference. Figure 14 trims the first second on MindDrive. At 150 ms, ingestion-first covers 55.1\% and 63.1\% at $B=300$ ms and agrees on 50/50 and 54/54 published targets. At 100 ms the mandatory update itself exceeds the period.
+\item On Alpamayo replay the 89-target, 5 Hz stream in two starts. Figure 14 uses its full observation window. At $B=400$ ms every-second-frame generation reproduces 45/45 published targets in each start. At $B=500$ ms ingestion-first increases coverage further; on its own published targets its maximum waypoint deviation is 2.03 cm. Keep the denominator for each plan with its fidelity result.
+\end{enumerate}
+
+\section{Q4: search quality, search cost and period transfer}
+\begin{enumerate}
+\item Generate the tagged SafeAuto domain from the executable tool options: the legacy constructor and a separate constructor with three possible precisions in each of 32 layers and 3072 outer settings. Count both families before applying constraints. Greedy, random and SMAC start from this same declaration. Only OverDrive derives its own reduction and spends queries on layer sensitivity.
+\item Give each method at most 200 queries and 14 hours per run. Use the 32 development inputs in the main search; charge build, warm-up, failed queries, and profiling to the proposing method. For each proposal record its cost, development result and best passing latency so far. Plot these records in query order. The initial SMAC curve ends after 49 queries; its separately restarted continuation supplies the 200-query final comparison. One later greedy run stops after 152.
+\item Freeze the selected configurations. Re-time them in three independent blocks and take the median. On the follow-up census, count a clip group once if any of its required checks fails. Join timing blocks and census records by configuration identity. Select the fastest eligible candidate separately at each fidelity budget. The initial search's qualification used a separate 360-group population and a sampled upper bound.
+\item Run \texttt{python artifact/replay.py q4}. The declared space has $5.69\times10^{18}$ configurations. At the end of the initial development run OverDrive reaches 1088 ms in 9.19 h; at the independent timing boundary it reaches 1074 ms. In cold start 2 the independent comparison is 1136 versus 1604 ms for SMAC with two events each on 107 inputs. Across all frozen follow-up candidates:
+\begin{center}
+\begin{tabular}{lrr}
+\toprule Budget & OverDrive & Fastest baseline\\
+\midrule 1\% & 1178 (1) & 1657 (1)\\
+2.5\% & 1136 (2) & 1604 (2)\\
+5\% & 1057 (5) & 1604 (2)\\ \bottomrule
+\end{tabular}
+\end{center}
+Cells give latency in milliseconds and the event count out of 107 groups. The 1\% delivery includes an additional OverDrive search. The 107 groups are the entire frozen follow-up population.
+\item Separately change Alpamayo's period from 200 to 300 ms. Start the baselines from the best old plan; OverDrive additionally uses its earlier stage profile. Count paid target-condition measurements, including failures, up to the first plan that passes the execution check and publishes all 29 targets. Take the median across three runs. The medians are 92.8 s for OverDrive, 181.7 s for SMAC and 361.4 s for revisiting greedy. This endpoint precedes final coverage confirmation.
+\end{enumerate}
+
+\section{Q5: offline cost and online overhead}
+\begin{enumerate}
+\item For small configuration sets, add search wall time and independent confirmation time for each start. For Alpamayo the measured offline task in Fig. 17 is replanning at a new period. Report the full-space SafeAuto campaign separately. The small-set range extends from 1.22 minutes on SimLingo up to 18.87 minutes on MindDrive.
+\item For each stream, pair serial and pipelined runs of the same selected implementation. For frame $i>0$, subtract $\max(\text{prepare-end}_i,\text{publish}_{i-1})$ from model-start$_i$. Average within each run, subtract the serial mean from the pipelined mean, then take the median across paired starts. Use timestamps from the same monotonic clock.
+\item Run \texttt{python artifact/replay.py q5}. Medians are 10.5, 57.7, 110.9 and 417.5 microseconds per frame for Impromptu, SimLingo, MindDrive and Alpamayo, respectively. Alpamayo has one paired start. SafeAuto's clip-based question-answering evaluation has no separate frame-dispatch measurement.
+\end{enumerate}
+\section{Running the hardware path}
+The following are the entry points for collecting fresh observations. Use a new output directory and keep the raw records. \file{artifact/HARDWARE.md} includes the installation commands, upstream checkout revisions, model-view construction and measured package versions.
+
+\paragraph{Impromptu from public JPEGs (Q1 and batching).}
+Obtain the nuScenes images listed in \file{evidence/impromptu_manifest.json} and the separate warm-up image. Use the Qwen2.5-VL-3B-Instruct processor and the released \file{3B_AD_finetune} Impromptu weights. Set \texttt{NUSCENES\_ROOT}, \texttt{OVERDRIVE\_QWEN\_PROCESSOR}, \texttt{OVERDRIVE\_IMPROMPTU\_MODEL} and \texttt{OVERDRIVE\_PREP\_PYTHON} to the image root, processor, model view and LlamaFactory interpreter. Set shell variables \texttt{VLLM\_PY} and \texttt{TRT\_PY} to the vLLM 0.10.0 and TensorRT-LLM 1.2.1 executables. Each process receives the same manifest.
+\begin{cmd}
+python3 artifact/verify_images.py "$NUSCENES_ROOT"
+export PYTHONPATH="$PWD/overdrive:$PWD"
+export TLLM_WORKER_USE_SINGLE_PROCESS=1
+s=scripts/streaming
+out=outputs/impromptu
+mkdir -p "$out"
+"$VLLM_PY" "$s/impromptu_trt_single.py" overdrive "$out/overdrive0"
+"$TRT_PY"  "$s/impromptu_trt_single.py" trt   "$out/trt0"
+"$TRT_PY"  "$s/impromptu_trt_single.py" trt   "$out/trt1"
+"$VLLM_PY" "$s/impromptu_trt_single.py" overdrive "$out/overdrive1"
+python3 "$s/analyze_impromptu_trt_single.py" \
+  "$out" "$out/summary.json" overdrive0 trt0 trt1 overdrive1
+"$VLLM_PY" "$s/batching_freshness_worker.py" --out outputs/batching
+\end{cmd}
+The engine summary reports both latency boundaries. The batch sweep uses the registered 33-frame subset and reports coverage by batch size, period and budget.
+
+\paragraph{Alpamayo expert comparison (Q1).}
+Check out FlashDrive revision \texttt{26265174}, install via its UV lock, and populate its checkpoint cache. Use its Python executable as \texttt{FD\_PY}. In the commands below, \texttt{s=scripts/streaming}. The first two calls retrieve the primary and replication clips. The search compares the original and sliced preparation; the paired runs time its chosen setting.
+\begin{cmd}
+"$FD_PY" "$s/alpamayo_single_frame_clip.py" --primary
+"$FD_PY" "$s/alpamayo_single_frame_clip.py"
+"$FD_PY" "$s/alpamayo_single_frame_search.py" preflight
+python3 "$s/alpamayo_single_frame_search.py" search
+for order in 0 1; do
+  for engine in released repaired; do
+    "$FD_PY" "$s/alpamayo_single_frame_pair.py" "$order" "$engine"
+    "$FD_PY" "$s/alpamayo_single_frame_pair.py" \
+      "$order" "$engine" --second-clip
+  done
+  "$FD_PY" "$s/alpamayo_single_frame_pair.py" \
+    "$order" released --full-benchmark
+done
+python3 "$s/alpamayo_single_frame_search.py" delivery
+python3 "$s/analyze_alpamayo_single_frame.py"
+\end{cmd}
+The analyzer emits one result per build, segment and order. The \texttt{delivery} command also exercises the packaged optimizer and serves the artifact it produces.
+
+\paragraph{Rule coverage, streaming and dispatch (Q2, Q3, Q5).}
+With the prepared SimLingo Town05 capture, run \file{runs/streaming/simlingo_split_20261205/gate.py}, followed by \texttt{search.py 0} and \texttt{search.py 1} in that directory. For MindDrive, use the 200-tick capture driver \file{run_minddrive_precision_screen.sh} in \texttt{service\_capture} mode. Mount the prepared tensors, released model and stateful binding in the MindDrive container. Invoke \file{minddrive_history_service_worker.py} with each of the four combinations of \texttt{--build native|qualified} and \texttt{--start 0|1}, in separate output directories. For Alpamayo run \file{history_confirmation_worker.py} in both orders with the primary \file{raw.pt}. These workers record the source and publication timeline as well as output differences. For dispatch, retain timestamps from a matched optimized serial run in addition to the pipelined one.
+
+\paragraph{Full-space optimization (Q4).}
+Use SafeAuto-BDDX, its fine-tuned Video-LLaVA checkpoint and the archived development/certification split. Generate the common domain on the CPU. Build the graph/quantization worker in the SafeAuto environment, verify native self-replay and measure the layer interventions. The commands below show the continuation from that prepared worker and G2 profile. Set \texttt{G2} and \texttt{WORKER} to their directories. \texttt{SAFE\_PY} and \texttt{CONTROL\_PY} are the SafeAuto and SMAC 2.3.1 environments' Python executables.
+\begin{cmd}
+python3 "$s/g0_full_space.py" --out outputs/g0
+python3 "$s/g3_search_campaign.py" prepare --out outputs/g3 \
+  --g2 "$G2" --worker "$WORKER" --worker-python "$SAFE_PY" \
+  --controller-python "$CONTROL_PY"
+python3 "$s/g3_search_campaign.py" run --out outputs/g3
+\end{cmd}
+Time the frozen choices with \file{h_followup_confirmation.py}; evaluate them on the 107 distinct groups with \file{h4_census_campaign.py}. Compare the resulting records by candidate identity as in Q4. The historical continuation requires a prepared worker tree and matching predecessor receipts. The portable replay reconstructs the published selection from the distributed records without those machine-specific inputs.
+
+\end{document}
+

@@ -1,0 +1,144 @@
+{
+  "dataset_revision": "39414de6f0ab867238ad6a0299fcd18b26081b42",
+  "salt": "overdrive-alpamayo-quality-v1-20261027",
+  "source_hashes": {
+    "clip_index.parquet": "79576388cb0d15503533d12a4b4d79d7abc80db02fee4fe60114ee474c74a6b6",
+    "metadata/data_collection.parquet": "9624750cadabf8028264cc1404e75e81777654be9def06b00e35c9f834b173d5",
+    "metadata/feature_presence.parquet": "a9946feb269124e3a7cbfe22d97669585735134f634c2ca97332e7abc4314790"
+  },
+  "required_features": [
+    "egomotion",
+    "camera_cross_left_120fov",
+    "camera_cross_right_120fov",
+    "camera_front_tele_30fov",
+    "camera_front_wide_120fov"
+  ],
+  "excluded_prior_clip": "87147a1b-3eef-4c25-94d2-ec7718a49a7a",
+  "excluded_prior_chunk": 499,
+  "development": [
+    {
+      "clip_id": "888196c0-4a08-4097-a7d1-de94bfe84fa9",
+      "chunk": 615,
+      "stratum": "Germany/night",
+      "rank": "0003350568fda8fb70cde9401042589cadaa74c450bf2c7f3f647d9691519cc9"
+    },
+    {
+      "clip_id": "e807dad0-2092-48ec-955b-6a0cf5ae9392",
+      "chunk": 2987,
+      "stratum": "Latvia/day",
+      "rank": "006005809a485e61e2bd7d618cfed2efbde1f5fc3d6aed4dc836b123f4e17841"
+    },
+    {
+      "clip_id": "1501637a-89fc-443d-bfd7-a7c225338e30",
+      "chunk": 2832,
+      "stratum": "Austria/day",
+      "rank": "000f465c3605829e1404e13476431cd453f3a83a26696ad62d2345d28f61571c"
+    },
+    {
+      "clip_id": "22c6c223-175a-4f57-be4e-55d64260af5f",
+      "chunk": 1873,
+      "stratum": "Spain/day",
+      "rank": "000c7f133ca99f73505c73a7d3b95ab273711f72591ee36c1f8a185ea61d4ee0"
+    },
+    {
+      "clip_id": "81ffda92-6bbe-4466-bb44-bea47692cbe6",
+      "chunk": 940,
+      "stratum": "United States/night",
+      "rank": "000051580025ad8998907f16062417819942faf25859a37279f8511e5e50ae53"
+    },
+    {
+      "clip_id": "655b4ba4-7a4f-420c-a710-490466bba6d0",
+      "chunk": 3060,
+      "stratum": "Belgium/day",
+      "rank": "001e67a4502263252127f7c6bb02b4dfdb00b08a84a040f529c20a52366f0702"
+    },
+    {
+      "clip_id": "1049fa02-a832-4f22-b399-5f57a74554dc",
+      "chunk": 850,
+      "stratum": "Slovakia/day",
+      "rank": "000837b194947733d7500cf2471d2dc5e65fd810fda639913ed0e3cbf283fc16"
+    },
+    {
+      "clip_id": "fca703dc-78c5-4bba-906c-363a458b2a6d",
+      "chunk": 812,
+      "stratum": "Netherlands/night",
+      "rank": "000019852cdfdf563c32a5260fdd77d8a44fdb9aa668e45cea43060777f7fdc2"
+    },
+    {
+      "clip_id": "502cd9d6-3aa5-4681-9622-01ad1bb3a649",
+      "chunk": 1256,
+      "stratum": "Bulgaria/day",
+      "rank": "0001df2f49d302592c134c476ba1deccc4f3c19aeb65a4bca86c0652d2687f8b"
+    },
+    {
+      "clip_id": "eaf0a295-bee8-4d6c-95e0-e52e5a9cc444",
+      "chunk": 1381,
+      "stratum": "France/night",
+      "rank": "00136417834de20a87e7aeaca8dc73d437cb8d63e6a102f95b600636ac47766b"
+    }
+  ],
+  "confirmation": [
+    {
+      "clip_id": "41ab5735-1c54-462b-bf53-21e09682dfe9",
+      "chunk": 2101,
+      "stratum": "Germany/night",
+      "rank": "000a025f500e101067620fe9387d6b8111844e7d7c8aa62193cb20ad8790815c"
+    },
+    {
+      "clip_id": "b88e841a-f407-4168-80a0-277d1bc2ddbc",
+      "chunk": 2512,
+      "stratum": "Latvia/day",
+      "rank": "0084b91359bea954a75fbd82bc6b5226ffbc3af47805629c72b432738e3113e3"
+    },
+    {
+      "clip_id": "da632f6a-564e-4351-8803-b373af5fd972",
+      "chunk": 1166,
+      "stratum": "Austria/day",
+      "rank": "0011a1f552857a4e4179c33df086f6d5f2ed574bbb973d1f2bee31ae8b348fcd"
+    },
+    {
+      "clip_id": "e3a8a52c-eb88-42ad-bc02-696961f143b8",
+      "chunk": 158,
+      "stratum": "Spain/day",
+      "rank": "00165660f5fb440861938057e0016dcf80a5990b827158b6e5be17dc8bd376b6"
+    },
+    {
+      "clip_id": "7b0200e8-9e63-437d-a34d-d204b0b355e5",
+      "chunk": 488,
+      "stratum": "United States/night",
+      "rank": "0000e76e6c577f7654a1ff9e0ca92aebf2ab0823dfb1686da40598f4ac8d4f67"
+    },
+    {
+      "clip_id": "86118f59-a639-4572-b396-c6a0e311829e",
+      "chunk": 1235,
+      "stratum": "Belgium/day",
+      "rank": "004894b1a06927683a8a5d7a9bc590d00addd4df2670bc4d618d4e746b64066a"
+    },
+    {
+      "clip_id": "404329d4-d88b-4465-b695-e73ba1f191a9",
+      "chunk": 1450,
+      "stratum": "Slovakia/day",
+      "rank": "001130ac2a6da67c4b5b503b1f76ee597c05a3c80d4b760035e7b7bfc78cabdf"
+    },
+    {
+      "clip_id": "91bdca98-f56b-4ff6-b414-55c22a94dfd0",
+      "chunk": 2600,
+      "stratum": "Netherlands/night",
+      "rank": "0069c623bcbf96e0be687277bb7bb6f544a84267fedcc9bd10f6268b586839dc"
+    },
+    {
+      "clip_id": "7d163b59-3e2e-4877-9771-a5ad7040dd5a",
+      "chunk": 931,
+      "stratum": "Bulgaria/day",
+      "rank": "01228619a1ea6296b5129a87802e9ac60c443e7e4ea096ec33e1ae22033fd85f"
+    },
+    {
+      "clip_id": "f0653e49-c910-45f6-8fec-fd553eb1f6c6",
+      "chunk": 1113,
+      "stratum": "France/night",
+      "rank": "002fff5053b5be18c3ccb41d69cb2802133b0e9ca3e58974bd990274f28e8c54"
+    }
+  ],
+  "independent_from_local_selection_only": true,
+  "limitations": "No road/session identifiers here; not proven spatially or training-independent. Country/day-night strata are not hazard-event strata. Confirmation images remain unopened."
+}

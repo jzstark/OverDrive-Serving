@@ -1,0 +1,89 @@
+{
+  "cost_model": "one shared native run plus K candidate runs; scale old 456-target full-process costs linearly; estimate only, new backend and target lengths can differ",
+  "cost_source": "/home/stark/Code/OverDrive/runs/streaming/safeauto_mixed_census_20261112_v2_final/progress.json",
+  "cost_source_sha256": "00c063a8f641311b4aa84e7f604bf80659c491e9aedca7865729030800f40566",
+  "plans": [
+    {
+      "alpha": 0.01,
+      "beta_per_candidate": 0.05,
+      "candidates": 1,
+      "historical_linear_wall_estimate_s": 1647.0783671451761,
+      "n_if_zero_events": 189,
+      "notes": "fixed-size zero-event planning only; observed failures may prevent acceptance",
+      "upper_count_if_zero": 3
+    },
+    {
+      "alpha": 0.025,
+      "beta_per_candidate": 0.05,
+      "candidates": 1,
+      "historical_linear_wall_estimate_s": 810.4671330396898,
+      "n_if_zero_events": 93,
+      "notes": "fixed-size zero-event planning only; observed failures may prevent acceptance",
+      "upper_count_if_zero": 9
+    },
+    {
+      "alpha": 0.05,
+      "beta_per_candidate": 0.05,
+      "candidates": 1,
+      "historical_linear_wall_estimate_s": 453.16441847380503,
+      "n_if_zero_events": 52,
+      "notes": "fixed-size zero-event planning only; observed failures may prevent acceptance",
+      "upper_count_if_zero": 18
+    },
+    {
+      "alpha": 0.01,
+      "beta_per_candidate": 0.0125,
+      "candidates": 4,
+      "historical_linear_wall_estimate_s": 4304.533629341663,
+      "n_if_zero_events": 239,
+      "notes": "fixed-size zero-event planning only; observed failures may prevent acceptance",
+      "upper_count_if_zero": 3
+    },
+    {
+      "alpha": 0.025,
+      "beta_per_candidate": 0.0125,
+      "candidates": 4,
+      "historical_linear_wall_estimate_s": 2287.3463218677457,
+      "n_if_zero_events": 127,
+      "notes": "fixed-size zero-event planning only; observed failures may prevent acceptance",
+      "upper_count_if_zero": 9
+    },
+    {
+      "alpha": 0.05,
+      "beta_per_candidate": 0.0125,
+      "candidates": 4,
+      "historical_linear_wall_estimate_s": 1314.773870049964,
+      "n_if_zero_events": 73,
+      "notes": "fixed-size zero-event planning only; observed failures may prevent acceptance",
+      "upper_count_if_zero": 18
+    },
+    {
+      "alpha": 0.01,
+      "beta_per_candidate": 0.004166666666666667,
+      "candidates": 12,
+      "historical_linear_wall_estimate_s": 11470.31135572595,
+      "n_if_zero_events": 268,
+      "notes": "fixed-size zero-event planning only; observed failures may prevent acceptance",
+      "upper_count_if_zero": 3
+    },
+    {
+      "alpha": 0.025,
+      "beta_per_candidate": 0.004166666666666667,
+      "candidates": 12,
+      "historical_linear_wall_estimate_s": 6419.950385667509,
+      "n_if_zero_events": 150,
+      "notes": "fixed-size zero-event planning only; observed failures may prevent acceptance",
+      "upper_count_if_zero": 9
+    },
+    {
+      "alpha": 0.05,
+      "beta_per_candidate": 0.004166666666666667,
+      "candidates": 12,
+      "historical_linear_wall_estimate_s": 3766.3708929249387,
+      "n_if_zero_events": 88,
+      "notes": "fixed-size zero-event planning only; observed failures may prevent acceptance",
+      "upper_count_if_zero": 18
+    }
+  ],
+  "population": 360
+}

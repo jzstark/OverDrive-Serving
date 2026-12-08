@@ -1,0 +1,8141 @@
+{
+  "catalog": {
+    "workload": "safeauto",
+    "axes": {
+      "feature": [
+        0,
+        1
+      ],
+      "prefix": [
+        0,
+        1
+      ],
+      "precision": [
+        "fp16",
+        "nf4",
+        "fp4"
+      ],
+      "scales": [
+        0,
+        1
+      ],
+      "graph": [
+        0,
+        1
+      ]
+    },
+    "stages": {
+      "feature": [
+        "vision"
+      ],
+      "prefix": [
+        "prefill"
+      ],
+      "precision": [
+        "prefill",
+        "decode"
+      ],
+      "scales": [
+        "decode"
+      ],
+      "graph": [
+        "decode"
+      ]
+    },
+    "raw_count": 48,
+    "reference": "0_0_fp16_0_0",
+    "candidates": [
+      {
+        "key": "0_0_fp16_0_0",
+        "values": [
+          0,
+          0,
+          "fp16",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "fp16",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_0_fp16_0_1",
+        "values": [
+          0,
+          0,
+          "fp16",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "fp16",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "0_0_nf4_0_0",
+        "values": [
+          0,
+          0,
+          "nf4",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "nf4",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_0_nf4_0_1",
+        "values": [
+          0,
+          0,
+          "nf4",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "nf4",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "0_0_nf4_1_0",
+        "values": [
+          0,
+          0,
+          "nf4",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "nf4",
+          "scales": 1,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_0_nf4_1_1",
+        "values": [
+          0,
+          0,
+          "nf4",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "nf4",
+          "scales": 1,
+          "graph": 1
+        }
+      },
+      {
+        "key": "0_0_fp4_0_0",
+        "values": [
+          0,
+          0,
+          "fp4",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "fp4",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_0_fp4_0_1",
+        "values": [
+          0,
+          0,
+          "fp4",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "fp4",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "0_0_fp4_1_0",
+        "values": [
+          0,
+          0,
+          "fp4",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "fp4",
+          "scales": 1,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_0_fp4_1_1",
+        "values": [
+          0,
+          0,
+          "fp4",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "fp4",
+          "scales": 1,
+          "graph": 1
+        }
+      },
+      {
+        "key": "0_1_fp16_0_0",
+        "values": [
+          0,
+          1,
+          "fp16",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "fp16",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_1_fp16_0_1",
+        "values": [
+          0,
+          1,
+          "fp16",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "fp16",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "0_1_nf4_0_0",
+        "values": [
+          0,
+          1,
+          "nf4",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "nf4",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_1_nf4_0_1",
+        "values": [
+          0,
+          1,
+          "nf4",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "nf4",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "0_1_nf4_1_0",
+        "values": [
+          0,
+          1,
+          "nf4",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "nf4",
+          "scales": 1,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_1_nf4_1_1",
+        "values": [
+          0,
+          1,
+          "nf4",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "nf4",
+          "scales": 1,
+          "graph": 1
+        }
+      },
+      {
+        "key": "0_1_fp4_0_0",
+        "values": [
+          0,
+          1,
+          "fp4",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "fp4",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_1_fp4_0_1",
+        "values": [
+          0,
+          1,
+          "fp4",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "fp4",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "0_1_fp4_1_0",
+        "values": [
+          0,
+          1,
+          "fp4",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "fp4",
+          "scales": 1,
+          "graph": 0
+        }
+      },
+      {
+        "key": "0_1_fp4_1_1",
+        "values": [
+          0,
+          1,
+          "fp4",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "fp4",
+          "scales": 1,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_0_fp16_0_0",
+        "values": [
+          1,
+          0,
+          "fp16",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "fp16",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_0_fp16_0_1",
+        "values": [
+          1,
+          0,
+          "fp16",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "fp16",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_0_nf4_0_0",
+        "values": [
+          1,
+          0,
+          "nf4",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "nf4",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_0_nf4_0_1",
+        "values": [
+          1,
+          0,
+          "nf4",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "nf4",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_0_nf4_1_0",
+        "values": [
+          1,
+          0,
+          "nf4",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "nf4",
+          "scales": 1,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_0_nf4_1_1",
+        "values": [
+          1,
+          0,
+          "nf4",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "nf4",
+          "scales": 1,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_0_fp4_0_0",
+        "values": [
+          1,
+          0,
+          "fp4",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "fp4",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_0_fp4_0_1",
+        "values": [
+          1,
+          0,
+          "fp4",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "fp4",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_0_fp4_1_0",
+        "values": [
+          1,
+          0,
+          "fp4",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "fp4",
+          "scales": 1,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_0_fp4_1_1",
+        "values": [
+          1,
+          0,
+          "fp4",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "fp4",
+          "scales": 1,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_1_fp16_0_0",
+        "values": [
+          1,
+          1,
+          "fp16",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "fp16",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_1_fp16_0_1",
+        "values": [
+          1,
+          1,
+          "fp16",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "fp16",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_1_nf4_0_0",
+        "values": [
+          1,
+          1,
+          "nf4",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "nf4",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_1_nf4_0_1",
+        "values": [
+          1,
+          1,
+          "nf4",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "nf4",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_1_nf4_1_0",
+        "values": [
+          1,
+          1,
+          "nf4",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "nf4",
+          "scales": 1,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_1_nf4_1_1",
+        "values": [
+          1,
+          1,
+          "nf4",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "nf4",
+          "scales": 1,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_1_fp4_0_0",
+        "values": [
+          1,
+          1,
+          "fp4",
+          0,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "fp4",
+          "scales": 0,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_1_fp4_0_1",
+        "values": [
+          1,
+          1,
+          "fp4",
+          0,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "fp4",
+          "scales": 0,
+          "graph": 1
+        }
+      },
+      {
+        "key": "1_1_fp4_1_0",
+        "values": [
+          1,
+          1,
+          "fp4",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "fp4",
+          "scales": 1,
+          "graph": 0
+        }
+      },
+      {
+        "key": "1_1_fp4_1_1",
+        "values": [
+          1,
+          1,
+          "fp4",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "fp4",
+          "scales": 1,
+          "graph": 1
+        }
+      }
+    ],
+    "rejected": [
+      {
+        "key": "0_0_fp16_1_0",
+        "values": [
+          0,
+          0,
+          "fp16",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "fp16",
+          "scales": 1,
+          "graph": 0
+        },
+        "reason": "scale precompute requires quantized weights"
+      },
+      {
+        "key": "0_0_fp16_1_1",
+        "values": [
+          0,
+          0,
+          "fp16",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 0,
+          "precision": "fp16",
+          "scales": 1,
+          "graph": 1
+        },
+        "reason": "scale precompute requires quantized weights"
+      },
+      {
+        "key": "0_1_fp16_1_0",
+        "values": [
+          0,
+          1,
+          "fp16",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "fp16",
+          "scales": 1,
+          "graph": 0
+        },
+        "reason": "scale precompute requires quantized weights"
+      },
+      {
+        "key": "0_1_fp16_1_1",
+        "values": [
+          0,
+          1,
+          "fp16",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 0,
+          "prefix": 1,
+          "precision": "fp16",
+          "scales": 1,
+          "graph": 1
+        },
+        "reason": "scale precompute requires quantized weights"
+      },
+      {
+        "key": "1_0_fp16_1_0",
+        "values": [
+          1,
+          0,
+          "fp16",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "fp16",
+          "scales": 1,
+          "graph": 0
+        },
+        "reason": "scale precompute requires quantized weights"
+      },
+      {
+        "key": "1_0_fp16_1_1",
+        "values": [
+          1,
+          0,
+          "fp16",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 0,
+          "precision": "fp16",
+          "scales": 1,
+          "graph": 1
+        },
+        "reason": "scale precompute requires quantized weights"
+      },
+      {
+        "key": "1_1_fp16_1_0",
+        "values": [
+          1,
+          1,
+          "fp16",
+          1,
+          0
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "fp16",
+          "scales": 1,
+          "graph": 0
+        },
+        "reason": "scale precompute requires quantized weights"
+      },
+      {
+        "key": "1_1_fp16_1_1",
+        "values": [
+          1,
+          1,
+          "fp16",
+          1,
+          1
+        ],
+        "options": {
+          "feature": 1,
+          "prefix": 1,
+          "precision": "fp16",
+          "scales": 1,
+          "graph": 1
+        },
+        "reason": "scale precompute requires quantized weights"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "safeauto_b0_0_0_fp16_0_0",
+      "block": 0,
+      "candidate": "0_0_fp16_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 30.005759239196777,
+      "loss": 1828.5237375,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 10.971142425,
+      "startup_and_other_s": 19.034616814196777,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 17101459968,
+          "load_s": 7.681618301001436
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_nf4_1_1",
+      "block": 0,
+      "candidate": "1_1_nf4_1_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.005316972732544,
+      "loss": 872.6486256666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 5.235891754,
+      "startup_and_other_s": 20.769425218732543,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.32079906800027
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_fp4_1_0",
+      "block": 0,
+      "candidate": "1_1_fp4_1_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.00637698173523,
+      "loss": 910.2994798333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 5.4617968789999995,
+      "startup_and_other_s": 16.54458010273523,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.179816467998535
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_nf4_1_1",
+      "block": 0,
+      "candidate": "0_1_nf4_1_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.00713610649109,
+      "loss": 985.3234371666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 5.9119406230000004,
+      "startup_and_other_s": 20.09519548349109,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.02315862999967
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_fp16_0_1",
+      "block": 0,
+      "candidate": "1_0_fp16_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 36.00806975364685,
+      "loss": 1682.7327588333333,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 10.096396552999998,
+      "startup_and_other_s": 25.911673200646852,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18364029952,
+          "load_s": 7.939002155000708
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_0_nf4_0_0",
+      "block": 0,
+      "candidate": "0_0_nf4_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 30.007366180419922,
+      "loss": 1697.1043483333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 10.18262609,
+      "startup_and_other_s": 19.824740090419922,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 7.955534101000012
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_nf4_0_1",
+      "block": 0,
+      "candidate": "1_0_nf4_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.007712602615356,
+      "loss": 1420.899404,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 8.525396424,
+      "startup_and_other_s": 23.482316178615356,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.104588284999409
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_fp4_0_1",
+      "block": 0,
+      "candidate": "1_0_fp4_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.025150775909424,
+      "loss": 1413.8937005,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 8.483362202999999,
+      "startup_and_other_s": 23.541788572909425,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.226818977000221
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_nf4_0_0",
+      "block": 0,
+      "candidate": "1_1_nf4_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.0059597492218,
+      "loss": 1040.5399333333332,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 6.2432396,
+      "startup_and_other_s": 15.762720149221803,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.036684496999442
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_0_fp16_0_1",
+      "block": 0,
+      "candidate": "0_0_fp16_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 36.01720881462097,
+      "loss": 1799.2921556666665,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 10.795752933999998,
+      "startup_and_other_s": 25.221455880620972,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18312572928,
+          "load_s": 8.037225600000966
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_0_fp4_0_1",
+      "block": 0,
+      "candidate": "0_0_fp4_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 34.0089066028595,
+      "loss": 1527.0022143333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 9.162013285999999,
+      "startup_and_other_s": 24.8468933168595,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.163042228001359
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_0_fp4_0_0",
+      "block": 0,
+      "candidate": "0_0_fp4_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 30.007476568222046,
+      "loss": 1672.6666165,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 10.035999699,
+      "startup_and_other_s": 19.971476869222045,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.119718812999054
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_fp4_1_0",
+      "block": 0,
+      "candidate": "1_0_fp4_1_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.006936073303223,
+      "loss": 1455.2317663333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 8.731390598,
+      "startup_and_other_s": 19.275545475303222,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.228090152000732
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_nf4_1_0",
+      "block": 0,
+      "candidate": "1_1_nf4_1_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.006254196166992,
+      "loss": 914.5827121666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 5.4874962730000005,
+      "startup_and_other_s": 16.51875792316699,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.231868717000907
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_nf4_0_0",
+      "block": 0,
+      "candidate": "1_0_nf4_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.006778955459595,
+      "loss": 1590.7730786666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 9.544638472,
+      "startup_and_other_s": 18.462140483459592,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.07517865599948
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_fp4_1_1",
+      "block": 0,
+      "candidate": "0_1_fp4_1_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.00687074661255,
+      "loss": 981.6092311666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 5.8896553869999995,
+      "startup_and_other_s": 20.11721535961255,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.185939345999941
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_fp4_0_1",
+      "block": 0,
+      "candidate": "0_1_fp4_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 28.006659746170044,
+      "loss": 1001.2134801666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 6.007280881,
+      "startup_and_other_s": 21.999378865170044,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.031554241999402
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_fp4_0_0",
+      "block": 0,
+      "candidate": "1_0_fp4_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.006852865219116,
+      "loss": 1572.6502575,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 9.435901545,
+      "startup_and_other_s": 18.570951320219116,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.024998947999848
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_nf4_0_1",
+      "block": 0,
+      "candidate": "1_1_nf4_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.006523370742798,
+      "loss": 887.0794806666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 5.322476883999999,
+      "startup_and_other_s": 20.684046486742798,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.03882369799976
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_nf4_1_0",
+      "block": 0,
+      "candidate": "1_0_nf4_1_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 26.006545782089233,
+      "loss": 1437.1269168333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 8.622761501000001,
+      "startup_and_other_s": 17.383784281089234,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.04653709899867
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_nf4_1_0",
+      "block": 0,
+      "candidate": "0_1_nf4_1_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.00604271888733,
+      "loss": 1032.2630136666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 6.193578082,
+      "startup_and_other_s": 15.812464636887329,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.05616375200043
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_0_nf4_0_1",
+      "block": 0,
+      "candidate": "0_0_nf4_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 34.00807046890259,
+      "loss": 1515.9905165,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 9.095943099,
+      "startup_and_other_s": 24.91212736990259,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.125126348000776
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_fp4_1_0",
+      "block": 0,
+      "candidate": "0_1_fp4_1_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.013263463974,
+      "loss": 1000.5130981666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 6.003078589,
+      "startup_and_other_s": 16.010184874973998,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.343867928999316
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_0_fp4_1_0",
+      "block": 0,
+      "candidate": "0_0_fp4_1_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00723886489868,
+      "loss": 1539.2214221666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 9.235328533,
+      "startup_and_other_s": 18.77191033189868,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.171430796001005
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_0_nf4_1_0",
+      "block": 0,
+      "candidate": "0_0_nf4_1_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.0073459148407,
+      "loss": 1555.7116246666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 9.334269748,
+      "startup_and_other_s": 18.673076166840698,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.213802705999115
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_fp16_0_1",
+      "block": 0,
+      "candidate": "0_1_fp16_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 30.015804052352905,
+      "loss": 1280.8556915,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 7.685134149,
+      "startup_and_other_s": 22.330669903352906,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18358271488,
+          "load_s": 7.907733972000642
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_fp16_0_0",
+      "block": 0,
+      "candidate": "1_0_fp16_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 30.015724182128906,
+      "loss": 1747.4406863333334,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 10.484644118,
+      "startup_and_other_s": 19.531080064128908,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 17151988224,
+          "load_s": 7.745030050999048
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_nf4_0_1",
+      "block": 0,
+      "candidate": "0_1_nf4_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 28.022014141082764,
+      "loss": 1006.2398535,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 6.037439121,
+      "startup_and_other_s": 21.984575020082765,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.135419064999951
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_fp4_0_0",
+      "block": 0,
+      "candidate": "0_1_fp4_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 24.006261348724365,
+      "loss": 1153.539676,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 6.921238056,
+      "startup_and_other_s": 17.085023292724365,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.024801710000247
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_fp16_0_1",
+      "block": 0,
+      "candidate": "1_1_fp16_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 30.015899181365967,
+      "loss": 1161.286108,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 6.967716648000001,
+      "startup_and_other_s": 23.048182533365967,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18408799744,
+          "load_s": 7.764428251000936
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_fp4_0_1",
+      "block": 0,
+      "candidate": "1_1_fp4_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.006975173950195,
+      "loss": 881.1489685,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 5.286893811,
+      "startup_and_other_s": 20.720081362950197,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.14464659100122
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_fp4_1_1",
+      "block": 0,
+      "candidate": "1_1_fp4_1_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.006864547729492,
+      "loss": 857.3628986666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 5.1441773920000005,
+      "startup_and_other_s": 20.862687155729493,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.093296721001025
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_fp4_0_0",
+      "block": 0,
+      "candidate": "1_1_fp4_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.006855726242065,
+      "loss": 1039.688717,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 6.238132302,
+      "startup_and_other_s": 15.768723424242065,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.06483512900013
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_fp16_0_0",
+      "block": 0,
+      "candidate": "0_1_fp16_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 26.0069420337677,
+      "loss": 1321.3126701666667,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 7.927876021,
+      "startup_and_other_s": 18.0790660127677,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 17996930048,
+          "load_s": 7.783018291998815
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_0_nf4_1_1",
+      "block": 0,
+      "candidate": "0_0_nf4_1_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.010565996170044,
+      "loss": 1506.1615153333332,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 9.036969092,
+      "startup_and_other_s": 22.973596904170044,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.119404451999799
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_1_nf4_0_0",
+      "block": 0,
+      "candidate": "0_1_nf4_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 24.013718843460083,
+      "loss": 1163.8616608333334,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 6.983169965,
+      "startup_and_other_s": 17.03054887846008,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.113234927999656
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_0_0_fp4_1_1",
+      "block": 0,
+      "candidate": "0_0_fp4_1_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.00804138183594,
+      "loss": 1499.9233125,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 8.999539875,
+      "startup_and_other_s": 23.008501506835938,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.070482377001099
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_fp4_1_1",
+      "block": 0,
+      "candidate": "1_0_fp4_1_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.007803201675415,
+      "loss": 1384.1812481666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 8.305087489000002,
+      "startup_and_other_s": 23.702715712675413,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.150554576001014
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_1_fp16_0_0",
+      "block": 0,
+      "candidate": "1_1_fp16_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 24.006392002105713,
+      "loss": 1209.6048546666666,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 7.257629128,
+      "startup_and_other_s": 16.748762874105715,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18047458304,
+          "load_s": 7.761839568000141
+        }
+      }
+    },
+    {
+      "name": "safeauto_b0_1_0_nf4_1_1",
+      "block": 0,
+      "candidate": "1_0_nf4_1_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.0074462890625,
+      "loss": 1394.8473073333334,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 8.369083844,
+      "startup_and_other_s": 23.638362445062498,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.034422416998495
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_fp16_0_0",
+      "block": 1,
+      "candidate": "0_0_fp16_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 30.0157790184021,
+      "loss": 1844.002944,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 11.064017664000001,
+      "startup_and_other_s": 18.951761354402098,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 17101459968,
+          "load_s": 7.689006309001343
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_fp4_0_1",
+      "block": 1,
+      "candidate": "1_0_fp4_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.00769925117493,
+      "loss": 1399.6242481666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 8.397745489,
+      "startup_and_other_s": 23.609953762174925,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.271656320999682
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_fp4_0_1",
+      "block": 1,
+      "candidate": "1_1_fp4_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.006587505340576,
+      "loss": 876.1755255,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 5.257053153,
+      "startup_and_other_s": 20.749534352340575,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.139543451999998
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_nf4_1_1",
+      "block": 1,
+      "candidate": "0_1_nf4_1_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.00714421272278,
+      "loss": 977.2510718333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 5.863506430999999,
+      "startup_and_other_s": 20.14363778172278,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.089030258001003
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_nf4_0_0",
+      "block": 1,
+      "candidate": "0_1_nf4_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 24.006137371063232,
+      "loss": 1160.8085896666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 6.964851537999999,
+      "startup_and_other_s": 17.041285833063235,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.191949758998817
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_fp16_0_1",
+      "block": 1,
+      "candidate": "1_1_fp16_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 30.007305145263672,
+      "loss": 1177.5293363333333,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 7.065176018,
+      "startup_and_other_s": 22.942129127263673,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18408799744,
+          "load_s": 7.776996874999895
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_nf4_0_1",
+      "block": 1,
+      "candidate": "1_0_nf4_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.007930755615234,
+      "loss": 1417.5950983333332,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 8.50557059,
+      "startup_and_other_s": 23.502360165615237,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.06213634499909
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_nf4_0_0",
+      "block": 1,
+      "candidate": "1_1_nf4_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.006240844726562,
+      "loss": 1069.8677993333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 6.419206796,
+      "startup_and_other_s": 15.587034048726562,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.032001921999836
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_fp4_1_0",
+      "block": 1,
+      "candidate": "1_1_fp4_1_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.006048917770386,
+      "loss": 917.8429266666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 5.50705756,
+      "startup_and_other_s": 16.498991357770386,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.088713746999929
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_nf4_0_1",
+      "block": 1,
+      "candidate": "1_1_nf4_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.013522148132324,
+      "loss": 897.1570751666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 5.382942450999999,
+      "startup_and_other_s": 20.630579697132326,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.15714239999943
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_nf4_0_1",
+      "block": 1,
+      "candidate": "0_1_nf4_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 28.006922006607056,
+      "loss": 1005.1771878333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 6.0310631269999995,
+      "startup_and_other_s": 21.975858879607056,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.420912453999335
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_nf4_1_0",
+      "block": 1,
+      "candidate": "1_1_nf4_1_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.005871057510376,
+      "loss": 922.6414591666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 5.535848755000001,
+      "startup_and_other_s": 16.470022302510376,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.145784760001334
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_fp4_1_0",
+      "block": 1,
+      "candidate": "1_0_fp4_1_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 26.00664186477661,
+      "loss": 1443.81554,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 8.66289324,
+      "startup_and_other_s": 17.34374862477661,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.1684794039993
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_fp4_0_0",
+      "block": 1,
+      "candidate": "1_0_fp4_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.0058114528656,
+      "loss": 1583.2188965,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 9.499313379000002,
+      "startup_and_other_s": 18.5064980738656,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.230914878999101
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_nf4_1_1",
+      "block": 1,
+      "candidate": "1_0_nf4_1_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.007715702056885,
+      "loss": 1385.0726816666665,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 8.31043609,
+      "startup_and_other_s": 23.697279612056885,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.031758400999024
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_fp4_0_1",
+      "block": 1,
+      "candidate": "0_0_fp4_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 34.007752418518066,
+      "loss": 1524.9264553333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 9.149558732000001,
+      "startup_and_other_s": 24.858193686518064,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.043786618000013
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_nf4_0_0",
+      "block": 1,
+      "candidate": "1_0_nf4_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00724959373474,
+      "loss": 1591.6336941666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 9.549802165000001,
+      "startup_and_other_s": 18.45744742873474,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.085381470000357
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_fp4_1_0",
+      "block": 1,
+      "candidate": "0_0_fp4_1_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.00667905807495,
+      "loss": 1546.5963006666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 9.279577804,
+      "startup_and_other_s": 18.727101254074952,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.210572799998772
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_fp16_0_1",
+      "block": 1,
+      "candidate": "0_0_fp16_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 36.008559703826904,
+      "loss": 1800.6141546666668,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 10.803684928,
+      "startup_and_other_s": 25.204874775826905,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18312572928,
+          "load_s": 7.864034378000724
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_fp16_0_1",
+      "block": 1,
+      "candidate": "0_1_fp16_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 30.007007122039795,
+      "loss": 1276.4492786666667,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 7.6586956719999995,
+      "startup_and_other_s": 22.348311450039795,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18358271488,
+          "load_s": 7.726899212000717
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_nf4_0_0",
+      "block": 1,
+      "candidate": "0_0_nf4_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 30.024352312088013,
+      "loss": 1685.5642501666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 10.113385501,
+      "startup_and_other_s": 19.910966811088013,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.070666701998562
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_fp4_0_1",
+      "block": 1,
+      "candidate": "0_1_fp4_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 28.006768703460693,
+      "loss": 997.5324543333334,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 5.9851947260000005,
+      "startup_and_other_s": 22.021573977460694,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.150204331001078
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_nf4_0_1",
+      "block": 1,
+      "candidate": "0_0_nf4_0_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 34.008243560791016,
+      "loss": 1526.7701343333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 9.160620805999999,
+      "startup_and_other_s": 24.84762275479102,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.06324472400047
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_fp4_1_1",
+      "block": 1,
+      "candidate": "0_0_fp4_1_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.007352113723755,
+      "loss": 1503.4458808333334,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 9.020675285,
+      "startup_and_other_s": 22.986676828723756,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.234945575000893
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_fp4_1_1",
+      "block": 1,
+      "candidate": "1_0_fp4_1_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.01675081253052,
+      "loss": 1390.0111631666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 8.340066979,
+      "startup_and_other_s": 23.676683833530518,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.15672981500029
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_fp4_0_0",
+      "block": 1,
+      "candidate": "1_1_fp4_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.005757808685303,
+      "loss": 1034.1751046666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 6.205050628,
+      "startup_and_other_s": 15.800707180685302,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.363886888000707
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_fp16_0_0",
+      "block": 1,
+      "candidate": "1_1_fp16_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 24.00613260269165,
+      "loss": 1210.2820435,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 7.261692261,
+      "startup_and_other_s": 16.74444034169165,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18047458304,
+          "load_s": 7.7043889529995795
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_nf4_1_1",
+      "block": 1,
+      "candidate": "0_0_nf4_1_1",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 32.007668256759644,
+      "loss": 1500.2043401666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 9.001226041000002,
+      "startup_and_other_s": 23.00644221575964,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.268379470999207
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_nf4_1_0",
+      "block": 1,
+      "candidate": "0_1_nf4_1_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.007529973983765,
+      "loss": 1018.36037,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 6.11016222,
+      "startup_and_other_s": 15.897367753983765,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.143460130000676
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_fp16_0_0",
+      "block": 1,
+      "candidate": "0_1_fp16_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 26.007956743240356,
+      "loss": 1323.6058488333333,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 7.9416350929999995,
+      "startup_and_other_s": 18.066321650240358,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 17996930048,
+          "load_s": 7.845611623000877
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_fp4_1_0",
+      "block": 1,
+      "candidate": "0_1_fp4_1_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 22.005717277526855,
+      "loss": 1026.9956536666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 6.1619739220000005,
+      "startup_and_other_s": 15.843743355526854,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.106309847000375
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_nf4_1_1",
+      "block": 1,
+      "candidate": "1_1_nf4_1_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.012792348861694,
+      "loss": 860.6270525,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 5.163762315,
+      "startup_and_other_s": 20.849030033861695,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.212753455998609
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_nf4_1_0",
+      "block": 1,
+      "candidate": "1_0_nf4_1_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.007362127304077,
+      "loss": 1453.8967841666667,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 8.723380705,
+      "startup_and_other_s": 19.283981422304077,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.152951333999226
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_nf4_1_0",
+      "block": 1,
+      "candidate": "0_0_nf4_1_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "nf4",
+        "scales": 1,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 28.013987064361572,
+      "loss": 1564.0768523333334,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.019999999999999574
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 9.384461114000002,
+      "startup_and_other_s": 18.629525950361568,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.133582958000261
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_fp16_0_0",
+      "block": 1,
+      "candidate": "1_0_fp16_0_0",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 30.007264614105225,
+      "loss": 1730.9857871666666,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 10.385914722999999,
+      "startup_and_other_s": 19.621349891105226,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 17151988224,
+          "load_s": 7.762879224999779
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_1_fp4_1_1",
+      "block": 1,
+      "candidate": "1_1_fp4_1_1",
+      "options": {
+        "feature": 1,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.00665807723999,
+      "loss": 862.995598,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 5.177973588,
+      "startup_and_other_s": 20.82868448923999,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on",
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.106687856999997
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_0_fp4_0_0",
+      "block": 1,
+      "candidate": "0_0_fp4_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 0,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 30.007301330566406,
+      "loss": 1692.4974408333333,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 10.154984645,
+      "startup_and_other_s": 19.852316685566407,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {},
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.13341191499967
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_1_0_fp16_0_1",
+      "block": 1,
+      "candidate": "1_0_fp16_0_1",
+      "options": {
+        "feature": 1,
+        "prefix": 0,
+        "precision": "fp16",
+        "scales": 0,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 36.00904679298401,
+      "loss": 1695.2821735,
+      "exact": true,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        }
+      ],
+      "measured_s": 10.171693041,
+      "startup_and_other_s": 25.83735375198401,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "feature_reuse": "on"
+          },
+          "peak_cuda_bytes": 18364029952,
+          "load_s": 7.937807446000079
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_fp4_1_1",
+      "block": 1,
+      "candidate": "0_1_fp4_1_1",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 1,
+        "graph": 1
+      },
+      "status": "ok",
+      "cost_s": 26.0067937374115,
+      "loss": 987.8707955,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 5.927224773,
+      "startup_and_other_s": 20.0795689644115,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.115658040000199
+        }
+      }
+    },
+    {
+      "name": "safeauto_b1_0_1_fp4_0_0",
+      "block": 1,
+      "candidate": "0_1_fp4_0_0",
+      "options": {
+        "feature": 0,
+        "prefix": 1,
+        "precision": "fp4",
+        "scales": 0,
+        "graph": 0
+      },
+      "status": "ok",
+      "cost_s": 24.0156352519989,
+      "loss": 1153.5017911666666,
+      "exact": false,
+      "bounded": true,
+      "checks": [
+        {
+          "request": [
+            0,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            0,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            0,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        },
+        {
+          "request": [
+            1,
+            "0"
+          ],
+          "exact": true,
+          "bounded": true,
+          "delta": 0.0
+        },
+        {
+          "request": [
+            1,
+            "3"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.2900000000000027
+        },
+        {
+          "request": [
+            1,
+            "6"
+          ],
+          "exact": false,
+          "bounded": true,
+          "delta": 0.0600000000000005
+        }
+      ],
+      "measured_s": 6.921010747,
+      "startup_and_other_s": 17.0946245049989,
+      "cost_details": {
+        "complete.json": {
+          "measured": 6,
+          "sample_ids": [
+            "0",
+            "3",
+            "6"
+          ],
+          "options": {
+            "prefix_kv": "on"
+          },
+          "peak_cuda_bytes": 18396616704,
+          "load_s": 8.073679623001226
+        }
+      }
+    }
+  ],
+  "record_sha256": {
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_fp16_0_0/records.json": "aff0af92775528de77ee7028c387d2b183422b3befd91eda8e83a513884f0622",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_nf4_1_1/records.json": "958242de68116b1f62734a4ed6cd13f30590962b5f43a44584bbc1382f4f9ebf",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_fp4_1_0/records.json": "72f7c9ceed85aada908082e2de10375a34c55bc6acec531d209321e38f0d2619",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_nf4_1_1/records.json": "df971a492c924a4831d99cb83e8858db9069c1baf6c8df220c284b477ca2068c",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_fp16_0_1/records.json": "c83ef1080e65edd2298d74973e4d6b9324bb97bd35cc7bdddfa8871eb94dc8c2",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_nf4_0_0/records.json": "1e04e55263dd15eadd3be3e6675f442fee958a46c2d5d2e898fc618aedfacf0b",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_nf4_0_1/records.json": "4f3038029874e7816e6a6bdf8972a50d4218309090bf12834f5f8d8123a9403a",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_fp4_0_1/records.json": "174a0bd123b384be332747fb8daaea74691384488016e70cd5a46f010fb2657c",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_nf4_0_0/records.json": "7a9191620441eb41b77869e698f9ccd672a3f360634cdd60c9f9e68041bdff20",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_fp16_0_1/records.json": "6078ff43a0adc6f307112227446ee22c88bb2ff2676376de1d404efaee8dffea",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_fp4_0_1/records.json": "16efb76b94c2921f33a4022cb2bf37c55df66463ad74834794692c33fc977e3c",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_fp4_0_0/records.json": "ecb79ed5e791594586fd92156d4a3a1f6a83210ad9e9af2c958b18fd04e641ee",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_fp4_1_0/records.json": "74d087fd915edef12691b77f94a1b7b35e5ac1f11b4e89c5f05e63bf8317929f",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_nf4_1_0/records.json": "f35f92f339ba539436df82dc5a13795c3cd0c8f167a3e5543cfef214afe599df",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_nf4_0_0/records.json": "7d038bbf435fbde13c3aeaf54c3f9eb74bd1b39bb2b23dd983f8bad7c1e197cb",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_fp4_1_1/records.json": "1b88ceb4112881fb4b517b923a3ed71d06c0072f96be6db4098a829a4af5acd8",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_fp4_0_1/records.json": "966dbd3a64ea8e96d203ce0acaa3549fae20617c8a2bacc9ec36c639ace2a256",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_fp4_0_0/records.json": "2d0388b852663a545816a2f18a9b686c4755a29aa4aa55e8d75136bc2e1e494a",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_nf4_0_1/records.json": "342fd6b15513d193032eabd78b744a5abb52decbcb5b645cebc7981762f4fafd",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_nf4_1_0/records.json": "c01dd856d808eef424bb2c3d1fcd9b1833bab38ec22cd3dadc2a8f7314c7afcd",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_nf4_1_0/records.json": "353387a8e709e3d23f479fdb9e615535027bfe22fe04a9f4d0db8cc1a112849b",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_nf4_0_1/records.json": "49b08ac811d6840262607a0bc93976a91cf47763af2f2279de9c9293452315b1",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_fp4_1_0/records.json": "b01e7eed6c30bf874a9f1cc00dfe15aa068506a7eeb727b5ee94cbc97c527a72",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_fp4_1_0/records.json": "ef5f9c19ee3c458c8477c92febe48abf11e0e13984ab5998521dd9dbc76ef45e",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_nf4_1_0/records.json": "aff1cce1dacd9a85215b83a00df39d32d2accda60ec97007a7cbf57bfff051ff",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_fp16_0_1/records.json": "927a175a583512c90800ab5c3255fbd0a4efe59d1c31224194abab033ee52830",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_fp16_0_0/records.json": "97dcd04ba1a842dac5ba8eb8861e18b677b6d805168327d53516f3e2990cbe90",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_nf4_0_1/records.json": "62512653157955bf914418bd287f1ff5b0e70d9a8889b5a6b7e79e628c0ceae4",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_fp4_0_0/records.json": "1713404af51d17a28767d5fb8c20a3f3438563851b3b73ebe98a0811d0dc1ce3",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_fp16_0_1/records.json": "e546c36ed0c2dbf614b2e32cb680cb90ad99cbd50bb8ae91ec40ada7d1d41823",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_fp4_0_1/records.json": "9ae28d39a4c03fc7725e2f398757b085e940d14ce51425ebf0cb338e1966de6d",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_fp4_1_1/records.json": "f3f709f123bf4ab599db17f573d89a9e67003eb4c5847adf57a7ff462fe3a968",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_fp4_0_0/records.json": "7bceae260a982ffa3c2b2356c98e0c540933b06244e6811dcb1e169a87e8e58a",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_fp16_0_0/records.json": "b0dbbc282788df5e00b355eb1e0f0fbbc4f854a3eb376f881f7f06df2ba592c3",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_nf4_1_1/records.json": "97dee3505208831cb02ae77fcb3d5abe8bc6ee1eb220e1661b9dfacaef6bde4d",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_1_nf4_0_0/records.json": "b0b57c808e8ee776c22f56eaa637734ffd6c981d5bf498da143a907410b824e7",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_0_0_fp4_1_1/records.json": "6a899c73dbd17881b4abc43efe03a100fb0d4a1c6a6ab9ceeff3813edb636816",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_fp4_1_1/records.json": "9e3063debecb4e38f21e0b56639d4dd8bbf3385d9843e4d8ad384342b01b246e",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_1_fp16_0_0/records.json": "abb42c352600b294e9d5a018d44886d08146b0a4df5e482d3212d3a7b4a20adf",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b0_1_0_nf4_1_1/records.json": "261175e07c053412dff3f92c8bfa1c7432c15d0fa000691ed14f5cd448d040bc",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_fp16_0_0/records.json": "4c85ecd9320720f9ef01880fc7be0c3dbd55e6d890efb76840f948a518e3a3d2",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_fp4_0_1/records.json": "70230897fdd1a5617c94da9f4423db39defe324036366874c81279b58a7084d9",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_fp4_0_1/records.json": "678a63ac8b92bee3e42d14eb1adb1b9513036e7dfb5bca3c901998c07fcae4c7",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_nf4_1_1/records.json": "a5cfd08a7e2fb3fbfd5e47710d890195c2e1f404f53b3b94355ecb0a5de121f9",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_nf4_0_0/records.json": "4eef06dc73f8e0dcbd8b042c7485a0bd957f0d4be644e37c43b15fcef452d57f",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_fp16_0_1/records.json": "accb1407941eb7b58012a06a7014f321ea27310de8ca5be276efc5ce59b6c29a",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_nf4_0_1/records.json": "310f75c2c3a64c9296ef4b165a99a70641e53411a8c5ddb6a8d2af683d20a364",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_nf4_0_0/records.json": "222b25137a3aaf2550d1142743ba4138157f34ffd8bdb086495f071544f6ac4a",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_fp4_1_0/records.json": "e9332de33d3b81dcb3dfb3b574417f1289e1cfc04f149ad38ecd297fad69323e",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_nf4_0_1/records.json": "1ec3a9b5bf35eef1da2f42c8a85e9e19e629e45af8c175981c3a192e12ac39ba",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_nf4_0_1/records.json": "6452346181585a517843463fb87383b4fcf739fa02dd22e57e2020163683b8c8",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_nf4_1_0/records.json": "4745097e20dc5f5ffdef54c1895dfc81ebeae53b5c3f7b0207e70705c162880a",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_fp4_1_0/records.json": "7bcb77430940b11f58fbfe6d7a71ad8e13adc89eb7e9b040c73daf79ae1c35e6",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_fp4_0_0/records.json": "fbb7c1a442c3396464614f5ac1094de830ebfc08e1dfe63a74b36067f4718dcc",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_nf4_1_1/records.json": "0224e82e1d8d44f3e5e53910ee6dbc38dad8365d9ecd5ae0d2e34ce01a079854",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_fp4_0_1/records.json": "6aaf6fe154769d21e08f34d71a9cb2f39bcf0f204203e552d0940cabba436922",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_nf4_0_0/records.json": "16c0a37b331968eac0b183ca4b4d88ad88f22019d3c6a5f94d70b0237fcb1f5e",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_fp4_1_0/records.json": "67389dc4ba25f09e4daac2749352f36b3e9c2d4d430952607ae7465b9d62eda7",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_fp16_0_1/records.json": "18bcea8389fb8b008ba4e9a890e71312b8ac6ad85d146d2e6496816bf49f8bc6",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_fp16_0_1/records.json": "8180ad9ccb74788d4056b4ecd8f99005665475e859ee7954126ae717e5c83198",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_nf4_0_0/records.json": "f6ec88e5cde3338119d68de09811d9f7a5bb4ae27117c483c40bdee841230fe8",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_fp4_0_1/records.json": "0f344b05fd46ab84f0e7ee1b208a1fd5cd8d2965f2d6880161d949fba06e9a1b",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_nf4_0_1/records.json": "908f19ea667dc13236c76910c55b93b2b05b780ddd63c7cf82be3b2cbc4caa0d",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_fp4_1_1/records.json": "69ff1d48b8dd42c17dc83ee09d69bd51382c3cb50195a7c07ee7bd3e01a6427b",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_fp4_1_1/records.json": "7680191b3cf78ab0a6fe019d27e4c831c62661b88ca5d7004e560bd0722ef72c",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_fp4_0_0/records.json": "f24241136cb9ccc808dcab8bca2ae826179f000fb498c26301d2043940b97b4b",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_fp16_0_0/records.json": "a2c6661fff07784352586f7b46a2f6760ab2cc5eee02cb7ff968b3c6c7a896cc",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_nf4_1_1/records.json": "a06012fc9eaf3ad0ee77dba17096a6db85eddd1e15d1c3a63265bf76260dfb9e",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_nf4_1_0/records.json": "5f5b6ac3015cd19de26b6acec3c746de861db93414acc7a1bf976a48de622c0c",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_fp16_0_0/records.json": "9c2133403f400019d7af60ed4b7dedbef9af02e4c43a3e79032645606628b153",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_fp4_1_0/records.json": "9bfbc2c52b18d9d4a92c5a2920aab817cd260f9bf23d049a5b328f90a9308ab8",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_nf4_1_1/records.json": "65315a740c3a13ac59e8b5bd8070792baa81597bb45ea0c5bc817064ab6579e8",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_nf4_1_0/records.json": "4732bbdd406c26faa6f530b58c194d045b631fa6dc3bbdd70821add9a09ae907",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_nf4_1_0/records.json": "0d458ecd8a6ee862acd6b8bade914ea64be1e5ff0bac31f1baa5326a62871821",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_fp16_0_0/records.json": "c3494c027c69eea4b85cab60be273a970ac56a58d2948bbb6f41b23662c40ab3",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_1_fp4_1_1/records.json": "aed5753c250e22952ac63dcaec85be4237cfb99e34ca2aa12b4024c7f5b0c10f",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_0_fp4_0_0/records.json": "7831e994bdfa9a6978f5c98d8d3338ec0fa53d939e285200b6e6009fe3336ebd",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_1_0_fp16_0_1/records.json": "08902ec88250c5d081c220f57557c62c7aeee8f1f357c9d1fa871f0b3a01256f",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_fp4_1_1/records.json": "766aeab45481438ff88c6e5b41fc807b2b60123940492c72812c4d76c6aed46b",
+    "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/safeauto_b1_0_1_fp4_0_0/records.json": "32febeea7010c30ae69726bdb6df493a593961e70e3e846763f56f3a82631525"
+  },
+  "scope": "known development inputs, process-level timing; not independent quality certification"
+}

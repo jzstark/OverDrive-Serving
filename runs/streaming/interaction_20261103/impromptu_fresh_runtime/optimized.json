@@ -1,0 +1,21 @@
+{
+  "backend": "vllm",
+  "frames_path": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/impromptu_fresh_runtime/frames.json",
+  "inputs_dir": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/impromptu_new_inputs",
+  "fresh_stream": true,
+  "model_view": "/home/stark/overdrive_data/golden/impromptu_mini_v1/model_view",
+  "max_new_tokens": 256,
+  "max_num_seqs": 1,
+  "max_model_len": 4096,
+  "gpu_memory_utilization": 0.8,
+  "enforce_eager": false,
+  "enable_prefix_caching": true,
+  "speculative_config": {
+    "method": "ngram",
+    "num_speculative_tokens": 4,
+    "prompt_lookup_min": 2,
+    "prompt_lookup_max": 4
+  },
+  "quantization": "fp8",
+  "template": "/home/stark/Code/OverDrive/runs/streaming/impromptu_decode_tools_20261101_v3/template.json"
+}

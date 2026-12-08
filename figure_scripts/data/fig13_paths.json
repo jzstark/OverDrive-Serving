@@ -1,0 +1,61 @@
+{
+  "series": {
+    "SimLingo · GPU-ready direct call": {
+      "labels": [
+        "Original",
+        "Rewrites + graph",
+        "KV"
+      ],
+      "ms": [
+        98.61868175000001,
+        61.906304750000004,
+        45.43473825
+      ]
+    },
+    "MindDrive · complete frame call": {
+      "labels": [
+        "Original",
+        "Token once",
+        "Parallel prep",
+        "FP16",
+        "Compile"
+      ],
+      "ms": [
+        370.59035425,
+        343.3788245,
+        313.1217905,
+        298.58953199999996,
+        248.8448195
+      ]
+    },
+    "Impromptu · warmed vLLM request": {
+      "labels": [
+        "Original",
+        "N-gram",
+        "Template",
+        "FP8"
+      ],
+      "ms": [
+        1157.3241598333334,
+        962.6869147638889,
+        574.297890375,
+        402.01264555555554
+      ]
+    },
+    "SafeAuto · FP16 delivery path": {
+      "labels": [
+        "Original",
+        "Visual",
+        "KV",
+        "Graph"
+      ],
+      "ms": [
+        1836.26334075,
+        1739.2132367499999,
+        1209.9434490833332,
+        1169.4077221666666
+      ]
+    }
+  },
+  "fp4_branch_ms": 860.1792483333334
+}

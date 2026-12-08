@@ -1,0 +1,81 @@
+
+MOTIVATION
+   0 ms   6 routes   mean driving score 78.91
+ 200 ms   6 routes   mean driving score 71.02
+ 500 ms   6 routes   mean driving score 60.40
+1000 ms   6 routes   mean driving score 50.84
+T=500 ms   batch 1   B=4s coverage 22.0%
+T=500 ms   batch 2   B=4s coverage 25.8%
+T=500 ms   batch 4   B=4s coverage 68.2%
+T=500 ms   batch 8   B=4s coverage 34.6%
+T=1500 ms   batch 1   B=4s coverage 97.2%
+T=1500 ms   batch 2   B=4s coverage 74.0%
+T=1500 ms   batch 4   B=4s coverage 33.1%
+T=1500 ms   batch 8   B=4s coverage 13.5%
+SafeAuto fp4: 49/299 sampled groups; upper count 60/337
+SafeAuto fp16: 0/299 sampled groups; upper count 1/337
+
+Q1
+SimLingo direct         120.8 ->    67.9 ms  stream 50.3 ms/input
+SimLingo descr.         437.3 ->   263.0 ms  stream 249.5 ms/input
+MindDrive               400.2 ->   270.4 ms  stream 195.4 ms/input
+Impromptu              1409.4 ->   752.6 ms  stream 616.7 ms/input
+SafeAuto               1823.7 ->  1057.4 ms  clip requests
+Alpamayo FlashDrive     316.6 ->   264.0 ms  stream 201.2 ms/input
+FlashDrive / selected: 1.20x
+OverDrive: 520.7 ms prepared, 639.9 ms JPEG, 342 requests
+trt: 1268.0 ms prepared, 1385.2 ms JPEG, 342 requests
+TRT ratio 2.44x; tuned vLLM ratio 1.70x
+
+Q2
+alpamayo   kept=['commit', 'ingest', 'prepare', 'vision']   candidate catalog=1/1
+impromptu  kept=[]   candidate catalog=20/24
+minddrive  kept=['perception', 'prepare', 'text', 'token_setup']   candidate catalog=24/24
+safeauto   kept=['prepare']   candidate catalog=40/48
+simlingo   kept=[]   candidate catalog=1/1
+SimLingo split tool space: {'configurations': 96, 'failures': 0, 'exact_on_8_frames': 96, 'original_call_ms': 97.91779372608289, 'fastest_call_ms': 45.122662326321006}
+
+Q3
+MindDrive start 0 ingest_first  coverage=55.1% exact=50/50
+MindDrive start 0 latest        coverage=37.2% exact=11/62
+MindDrive start 0 ordinary      coverage=2.3% exact=67/67
+MindDrive start 1 ingest_first  coverage=63.1% exact=54/54
+MindDrive start 1 latest        coverage=40.3% exact=13/63
+MindDrive start 1 ordinary      coverage=3.5% exact=67/67
+Alpamayo start 0 every2: +11.1 pp vs latest; own 45 targets, max 0.00 cm
+Alpamayo start 0 ingest_first: +15.0 pp vs latest; own 74 targets, max 0.62 cm
+Alpamayo start 1 every2: +13.2 pp vs latest; own 45 targets, max 0.00 cm
+Alpamayo start 1 ingest_first: +23.5 pp vs latest; own 75 targets, max 2.03 cm
+
+Q4
+Raw domain: 5692478020153159680
+overdrive: 200 queries, 9.19 h, best dev 1088.2 ms
+coordinate_forward: 200 queries, 10.13 h, best dev 1689.7 ms
+random: 200 queries, 8.62 h, best dev 1817.7 ms
+smac: 49 queries, 1.78 h, best dev 1707.1 ms
+h1_smac_restart: 1656.9 ms   1/107
+h2_2026111601_overdrive: 1057.4 ms   5/107
+h2_2026111601_coordinate_forward: 1695.6 ms   4/107
+h2_2026111601_smac: 1699.8 ms   1/107
+h2_2026111602_overdrive: 1136.1 ms   2/107
+h2_2026111602_smac: 1603.9 ms   2/107
+h4_strict_001: 1140.7 ms   2/107
+h4_strict_0025: 1178.0 ms   1/107
+1.0% OverDrive: 1178.0 ms (1/107)
+1.0% baseline: 1656.9 ms (1/107)
+2.5% OverDrive: 1136.1 ms (2/107)
+2.5% baseline: 1603.9 ms (2/107)
+5.0% OverDrive: 1057.4 ms (5/107)
+5.0% baseline: 1603.9 ms (2/107)
+Transfer, median seconds: {'reuse': 92.8, 'joint': 454.3, 'coordinate_forward': 361.4, 'smac': 181.7}
+
+Q5
+SafeAuto: offline 4.10--4.37 min
+Impromptu: offline 15.07--15.24 min
+MindDrive: offline 16.80--18.87 min
+Alpamayo: offline 8.92--9.16 min
+SimLingo: offline 1.22--1.24 min
+SimLingo: online 57.7 us/frame (5 paired starts)
+MindDrive: online 110.9 us/frame (5 paired starts)
+Impromptu: online 10.5 us/frame (5 paired starts)
+Alpamayo: online 417.5 us/frame (1 paired starts)

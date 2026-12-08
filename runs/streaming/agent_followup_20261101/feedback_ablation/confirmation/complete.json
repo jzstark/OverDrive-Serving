@@ -1,0 +1,54 @@
+{
+  "results": [
+    {
+      "label": "native",
+      "exact": true,
+      "first_difference": null,
+      "mean_ms": 1867.07830325,
+      "rounds": [
+        1864.5755195,
+        1869.581087
+      ],
+      "baseline_ms": 1867.07830325,
+      "execution": {
+        "returncode": 0,
+        "timed_out": false,
+        "wall_s": 28.48522871499881
+      }
+    },
+    {
+      "label": "ordinary",
+      "exact": true,
+      "first_difference": null,
+      "mean_ms": 1871.3189715,
+      "rounds": [
+        1877.9332425,
+        1864.7047005
+      ],
+      "baseline_ms": 1867.07830325,
+      "execution": {
+        "returncode": 0,
+        "timed_out": false,
+        "wall_s": 28.85241735703312
+      }
+    },
+    {
+      "label": "overdrive",
+      "exact": true,
+      "first_difference": null,
+      "mean_ms": 1801.360030375,
+      "rounds": [
+        1842.81633375,
+        1759.903727
+      ],
+      "baseline_ms": 1867.07830325,
+      "execution": {
+        "returncode": 0,
+        "timed_out": false,
+        "wall_s": 28.19612281396985
+      }
+    }
+  ],
+  "all_exact": true,
+  "scope": "independent pilot confirmation; no new candidate selection"
+}

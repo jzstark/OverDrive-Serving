@@ -1,0 +1,15 @@
+# G1: unprofiled mixed precision delivery wiring
+
+Registered before GPU execution, 2026-11-13. Claim: the layerwise precision domain binds to a real delivery implementation with scale precomputation and static/Graph decode; profiling hooks are absent from delivery timing. This is a wiring pilot, not a formal search comparison.
+
+Inputs: existing development targets 0, 3 and 6; complete three-question requests, two measured repeats per process. Twelve configurations run in two independent process blocks; block 1 reverses non-native order. Each block starts with native FP16 without reuse. The remaining configurations use request-local visual reuse and prefix KV: FP16 eager scale off/on and Graph scale on; uniform NF4 eager scale off and Graph scale on; frozen 9 FP16 / 9 NF4 / 14 FP4 mixture with eager/static/Graph crossed with scale off/on. The mixture previously failed the population quality test; its role here is backend wiring.
+
+Graph uses fixed capacity 2048 and warm-all. Valid-length Graph remains in the supported CLI domain but is not tested here. Every measured request must have zero new captures. Scale precomputation must return seven quantized projections per non-FP16 layer, and zero for all-FP16. The all-FP16 scale option is an explicit no-op.
+
+Report native pairing, same-precision eager scale-off pairing, and scale pairing within the same execution mode. Preserve all output tokens/answers, pixel hashes and RNG states. The unchanged numeric contract requires identical pixels/RNG, identical first two question tokens, and parsed Speed/Course maximum deviation at most 0.5. Report exact equality separately. A candidate's numerical or quality failure is counted, not used to widen the gate. Native self replay failure, malformed/incomplete output, unexpected measured capture, worker failure, insufficient disk reserve or time limit stops the queue and records why.
+
+Budget: at most 3,600 seconds campaign wall time, including failures, process startup, warmup and analysis; process timeout 240 seconds. Maintain 25 GiB free disk. A persistent user systemd service runs the frozen source. Check GPU exclusivity before every process. No full weight or cache copies. Reuse the completed census's fully hashed model identity after rechecking recorded size/mtime/real paths; freeze all Python sources and verify input hashes now.
+
+CPU preparation attempt without a frozen marker is preserved at `runs/streaming/g1_delivery_20261113`; corrected frozen execution package is `runs/streaming/g1_delivery_20261113_v2`. Preparation encountered an identity inventory entry lacking an optional real-path field; that CPU-only preparation error consumed no GPU time. Seven new synthetic tests pass (ten including existing delivery tests).
+
+Before launch, the LM weights/config hashes were recomputed; vision tower files use the completed census hash inventory with current size, mtime and resolved-path checks. v1 remains an unrun preparation snapshot. v2 also freezes the successful offline-library environment and unconditional worker-group cleanup.

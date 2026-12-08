@@ -1,0 +1,17 @@
+{
+  "source_sha256": {
+    "scripts/streaming/baseline_impromptu_prepare.py": "3a4f75da234cf16a8be3aa459838f999f6d1ab87c61e68fee32dabe81ba0a33e",
+    "findings/streaming/impromptu_trt_single_20261204/protocol.md": "6b9ec6dceddab7e28a93868babc9d97c4a357209cdb4e80d60e12337ccfec630",
+    "runs/streaming/interaction_20261103/impromptu_new_inputs/manifest.json": "0040d638849d8717c0ac390d2f76f4743428eb36af0d10618cc82e1f4bb86724",
+    "runs/streaming/interaction_20261103/impromptu_expanded/hf/records.json": "850e16e1d53ef873ecc84edfb04ca02d1bfe9f40bbb5085db18fd5f4c9009f16",
+    "overdrive/examples/impromptu/format_tokens.json": "9ee79eb9483dc0a103fc7ece60d0f38f2f12780235d286d022be595c4daf0e4b",
+    "overdrive/examples/impromptu/impromptu.py": "cbdc821a7c9a1c19e6f5801390f0b5d5d7bb2f76bd2e599634d68245dca4482c",
+    "overdrive/overdrive/backends/vllm.py": "87a507b53a5babc01ec3005e0f9506a36e9d3987c328203575df10ef9aa541e1",
+    "/home/stark/overdrive_data/golden/impromptu_mini_v1/model_view/model-00002-of-00002.safetensors": "63ffa61f324f181a2bd4c0045f82893eb95e0ababc64ea6edbbd15f2b106f9a2",
+    "/home/stark/overdrive_data/golden/impromptu_mini_v1/model_view/model-00001-of-00002.safetensors": "063af7f80a3eb298868b2b1af623b3f46f377ad9c776b5b7e99e314c41c81d73"
+  },
+  "worker_sha256": {
+    "overdrive0": "16746f12d1f0fa0c4820744f84e8f8faae2c652ab40a03f6954fa6edc97e38ad",
+    "subsequent": "8ff6e6b8a354a61e824d9146b95160eba99a02e29ba890fc6ff837ef79fc193c"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "blocks": {
+    "overdrive0": {
+      "n": 171,
+      "mean_ms": 633.380217128655,
+      "median_ms": 693.411184,
+      "p95_ms": 773.3243640000001,
+      "prepare_mean_ms": 118.20972570175438,
+      "ready_to_trajectory_mean_ms": 515.1704914269005,
+      "parse_failures": 0,
+      "deviations": 0,
+      "mean_error_label_m": 0.4297298349643479,
+      "rows_sha256": "1a9a4c333a63965feef1bb601f59c2e5b99ae0b5ddf526d53e9d335def4b04a2",
+      "identity": {
+        "config": {
+          "precision": "fp8",
+          "template": 1,
+          "spec": 4,
+          "window": "2_4"
+        },
+        "build": {
+          "vllm": "0.10.0",
+          "torch": "2.7.1+cu126"
+        },
+        "installed": {
+          "methods": {
+            "Fp8LinearMethod": 306,
+            "UnquantizedEmbeddingMethod": 1,
+            "Fp8KVCacheMethod": 36
+          },
+          "dtypes": {
+            "torch.bfloat16": 338,
+            "torch.float8_e4m3fn": 306,
+            "torch.float32": 306
+          }
+        }
+      }
+    },
+    "trt0r1": {
+      "n": 171,
+      "mean_ms": 1386.2600756608188,
+      "median_ms": 1401.605904,
+      "p95_ms": 1467.4251324999998,
+      "prepare_mean_ms": 117.27852667251462,
+      "ready_to_trajectory_mean_ms": 1268.981548988304,
+      "parse_failures": 0,
+      "deviations": 0,
+      "mean_error_label_m": 0.43150755022662796,
+      "rows_sha256": "eca52c1863fc2b726a171ab0607d5fbd44c0e7478e5deb59221dbf5e6dc37f11",
+      "identity": {
+        "version": "1.2.1",
+        "model": "/home/stark/overdrive_data/golden/impromptu_mini_v1/model_view",
+        "max_tokens": 256,
+        "temperature": 0
+      }
+    },
+    "trt1": {
+      "n": 171,
+      "mean_ms": 1384.2046975730993,
+      "median_ms": 1406.410285,
+      "p95_ms": 1461.6586300000001,
+      "prepare_mean_ms": 117.22486042690059,
+      "ready_to_trajectory_mean_ms": 1266.9798371461989,
+      "parse_failures": 0,
+      "deviations": 0,
+      "mean_error_label_m": 0.43150755022662796,
+      "rows_sha256": "8767b11643c0b707fc12fe1f235904f71d8ed0d75d02bdce5f1e68caf6cfbdd7",
+      "identity": {
+        "version": "1.2.1",
+        "model": "/home/stark/overdrive_data/golden/impromptu_mini_v1/model_view",
+        "max_tokens": 256,
+        "temperature": 0
+      }
+    },
+    "overdrive1": {
+      "n": 171,
+      "mean_ms": 646.5049794853801,
+      "median_ms": 711.445836,
+      "p95_ms": 788.1839884999999,
+      "prepare_mean_ms": 120.29884573099415,
+      "ready_to_trajectory_mean_ms": 526.206133754386,
+      "parse_failures": 0,
+      "deviations": 0,
+      "mean_error_label_m": 0.4297298349643479,
+      "rows_sha256": "e7e8afbc26cc0589a37a3fbd79f59ea9d5c7169a64ccdc0cbc2808d60f60a1d2",
+      "identity": {
+        "config": {
+          "precision": "fp8",
+          "template": 1,
+          "spec": 4,
+          "window": "2_4"
+        },
+        "build": {
+          "vllm": "0.10.0",
+          "torch": "2.7.1+cu126"
+        },
+        "installed": {
+          "methods": {
+            "Fp8LinearMethod": 306,
+            "UnquantizedEmbeddingMethod": 1,
+            "Fp8KVCacheMethod": 36
+          },
+          "dtypes": {
+            "torch.bfloat16": 338,
+            "torch.float8_e4m3fn": 306,
+            "torch.float32": 306
+          }
+        }
+      }
+    }
+  },
+  "arms": {
+    "overdrive": {
+      "n": 342,
+      "mean_ms": 639.9425983070175,
+      "median_ms": 700.2690680000001,
+      "p95_ms": 780.6958736500002,
+      "prepare_mean_ms": 119.25428571637427,
+      "ready_to_trajectory_mean_ms": 520.6883125906432,
+      "parse_failures": 0,
+      "deviations": 0,
+      "mean_error_label_m": 0.4297298349643479,
+      "by_scene": {
+        "scene-0061": {
+          "n": 66,
+          "mean_ms": 743.6390484242424,
+          "median_ms": 755.6073855,
+          "p95_ms": 804.0441807499999,
+          "prepare_mean_ms": 137.14837221212122,
+          "ready_to_trajectory_mean_ms": 606.4906762121212,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.44699743054213015
+        },
+        "scene-0655": {
+          "n": 70,
+          "mean_ms": 736.1760931285714,
+          "median_ms": 739.5859845,
+          "p95_ms": 773.35503755,
+          "prepare_mean_ms": 128.19373385714286,
+          "ready_to_trajectory_mean_ms": 607.9823592714285,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.8518903262646895
+        },
+        "scene-0757": {
+          "n": 70,
+          "mean_ms": 600.6304593,
+          "median_ms": 587.6156085,
+          "p95_ms": 755.8031068500001,
+          "prepare_mean_ms": 153.4886053,
+          "ready_to_trajectory_mean_ms": 447.141854,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.18155127622180223
+        },
+        "scene-1094": {
+          "n": 68,
+          "mean_ms": 678.8964586617647,
+          "median_ms": 688.1382315000001,
+          "p95_ms": 767.11048925,
+          "prepare_mean_ms": 92.54866823529412,
+          "ready_to_trajectory_mean_ms": 586.3477904264706,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.5877923409932364
+        },
+        "scene-1100": {
+          "n": 68,
+          "mean_ms": 441.7466700882353,
+          "median_ms": 419.5164095,
+          "p95_ms": 590.9269709499999,
+          "prepare_mean_ms": 84.14852894117647,
+          "ready_to_trajectory_mean_ms": 357.5981411470588,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.0758085555945867
+        }
+      },
+      "repeat_paths_equal": 171,
+      "distinct_images_deviating_in_either_pass": 0
+    },
+    "trt": {
+      "n": 342,
+      "mean_ms": 1385.232386616959,
+      "median_ms": 1404.5674,
+      "p95_ms": 1465.6959227500001,
+      "prepare_mean_ms": 117.2516935497076,
+      "ready_to_trajectory_mean_ms": 1267.9806930672514,
+      "parse_failures": 0,
+      "deviations": 0,
+      "mean_error_label_m": 0.43150755022662796,
+      "by_scene": {
+        "scene-0061": {
+          "n": 66,
+          "mean_ms": 1429.5446997878787,
+          "median_ms": 1428.8307245,
+          "p95_ms": 1464.3226000000002,
+          "prepare_mean_ms": 135.16265966666666,
+          "ready_to_trajectory_mean_ms": 1294.3820401212122,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.459710755128878
+        },
+        "scene-0655": {
+          "n": 70,
+          "mean_ms": 1449.6196759571428,
+          "median_ms": 1452.570352,
+          "p95_ms": 1486.5226994500001,
+          "prepare_mean_ms": 125.90938314285714,
+          "ready_to_trajectory_mean_ms": 1323.7102928142858,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.8435926960291421
+        },
+        "scene-0757": {
+          "n": 70,
+          "mean_ms": 1390.1285089142857,
+          "median_ms": 1398.7334105,
+          "p95_ms": 1454.93434045,
+          "prepare_mean_ms": 151.1236329,
+          "ready_to_trajectory_mean_ms": 1239.0048760142856,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.17495239526356102
+        },
+        "scene-1094": {
+          "n": 68,
+          "mean_ms": 1382.6562106470587,
+          "median_ms": 1382.4374205,
+          "p95_ms": 1437.90704255,
+          "prepare_mean_ms": 90.96758922058824,
+          "ready_to_trajectory_mean_ms": 1291.6886214264705,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.6042408374282444
+        },
+        "scene-1100": {
+          "n": 68,
+          "mean_ms": 1273.4783937058824,
+          "median_ms": 1259.668272,
+          "p95_ms": 1367.9104122,
+          "prepare_mean_ms": 82.3711245,
+          "ready_to_trajectory_mean_ms": 1191.1072692058824,
+          "parse_failures": 0,
+          "deviations": 0,
+          "mean_error_label_m": 0.07129616181457317
+        }
+      },
+      "repeat_paths_equal": 171,
+      "distinct_images_deviating_in_either_pass": 0
+    }
+  },
+  "speedup_ratio_of_means": 2.1646197491487866,
+  "images_overdrive_faster": 171
+}

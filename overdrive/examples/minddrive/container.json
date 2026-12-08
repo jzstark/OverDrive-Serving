@@ -1,0 +1,68 @@
+{
+ "image": "sha256:aca1f8a96784eebe30d25f767bcafcb64bee6d1f83e3f209b8672cc99b9fc159",
+ "mounts": [
+  [
+   "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_closed_loop/upstream",
+   "/opt/MindDrive"
+  ],
+  [
+   "/home/stark/Code/overdrive_upstream/MindDrive/ckpts",
+   "/opt/MindDrive/ckpts"
+  ],
+  [
+   "/home/stark/Code/overdrive_upstream/MindDrive/Bench2DriveZoo/ckpts",
+   "/opt/MindDrive/Bench2DriveZoo/ckpts"
+  ],
+  [
+   "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/native/upstream/team_code",
+   "/opt/MindDrive/Bench2DriveZoo/team_code"
+  ],
+  [
+   "/home/stark/Code/overdrive_upstream/Bench2Drive",
+   "/opt/Bench2Drive"
+  ],
+  [
+   "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/extensions/mmcv/_ext.cpython-38-x86_64-linux-gnu.so",
+   "/opt/MindDrive/mmcv/_ext.cpython-38-x86_64-linux-gnu.so"
+  ],
+  [
+   "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/extensions/mmcv/ops/roiaware_pool3d/roiaware_pool3d_ext.cpython-38-x86_64-linux-gnu.so",
+   "/opt/MindDrive/mmcv/ops/roiaware_pool3d/roiaware_pool3d_ext.cpython-38-x86_64-linux-gnu.so"
+  ],
+  [
+   "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/extensions/mmcv/ops/iou3d_det/iou3d_cuda.cpython-38-x86_64-linux-gnu.so",
+   "/opt/MindDrive/mmcv/ops/iou3d_det/iou3d_cuda.cpython-38-x86_64-linux-gnu.so"
+  ],
+  [
+   "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/inputs",
+   "/inputs"
+  ],
+  [
+   "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/inputs/requests.json",
+   "/requests.json"
+  ],
+  [
+   "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_closed_loop/binding",
+   "/work"
+  ],
+  [
+   "/media/stark/Database",
+   "/media/stark/Database"
+  ]
+ ],
+ "env": {
+  "PATH": "/opt/conda/envs/md/bin:/usr/bin:/bin",
+  "HOME": "/tmp",
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "XDG_CACHE_HOME": "/tmp/cache",
+  "HF_HOME": "/tmp/hf",
+  "TRANSFORMERS_OFFLINE": "1",
+  "HF_HUB_OFFLINE": "1",
+  "TOKENIZERS_PARALLELISM": "false",
+  "TORCHINDUCTOR_CACHE_DIR": "/tmp/inductor",
+  "TRITON_CACHE_DIR": "/tmp/triton",
+  "TORCH_HOME": "/tmp/torch",
+  "MPLCONFIGDIR": "/tmp/mpl",
+  "PYTHONPATH": "/work:/opt/MindDrive:/opt/Bench2Drive/leaderboard:/opt/Bench2Drive/scenario_runner:/opt/carla_pythonapi:/evaluator"
+ }
+}

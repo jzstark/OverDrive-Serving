@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "method": "reuse",
+      "first": {
+        "cost_s": 92.83033442497253
+      }
+    },
+    {
+      "method": "joint",
+      "first": {
+        "cost_s": 266.4774293899536
+      }
+    },
+    {
+      "method": "coordinate_forward",
+      "first": {
+        "cost_s": 276.9911599159241
+      }
+    },
+    {
+      "method": "smac",
+      "first": {
+        "cost_s": 181.69840335845947
+      }
+    },
+    {
+      "method": "joint",
+      "first": {
+        "cost_s": 468.88958168029785
+      }
+    },
+    {
+      "method": "coordinate_forward",
+      "first": {
+        "cost_s": 371.41303157806396
+      }
+    },
+    {
+      "method": "smac",
+      "first": {
+        "cost_s": 181.6843032836914
+      }
+    },
+    {
+      "method": "reuse",
+      "first": {
+        "cost_s": 88.88693261146545
+      }
+    },
+    {
+      "method": "coordinate_forward",
+      "first": {
+        "cost_s": 361.4215552806854
+      }
+    },
+    {
+      "method": "smac",
+      "first": {
+        "cost_s": 272.56295347213745
+      }
+    },
+    {
+      "method": "reuse",
+      "first": {
+        "cost_s": 183.890038728714
+      }
+    },
+    {
+      "method": "joint",
+      "first": {
+        "cost_s": 454.2563099861145
+      }
+    }
+  ]
+}

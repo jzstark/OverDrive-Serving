@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "overdrive"
+version = "0.1.0"
+description = "OverDrive: derive, check and serve faster driving programs on existing model backends"
+requires-python = ">=3.8"
+# The core has no third-party dependencies: it is imported both by the
+# optimizer and by backend workers that run inside each engine's own env.
+dependencies = []
+
+[project.scripts]
+overdrive = "overdrive.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["overdrive*"]

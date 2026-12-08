@@ -1,0 +1,292 @@
+{
+  "rows": [
+    {
+      "age_ms": 0,
+      "route": "24211",
+      "scenario": "DynamicObjectCrossing",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      }
+    },
+    {
+      "age_ms": 200,
+      "route": "24211",
+      "scenario": "DynamicObjectCrossing",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      }
+    },
+    {
+      "age_ms": 500,
+      "route": "24211",
+      "scenario": "DynamicObjectCrossing",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      }
+    },
+    {
+      "age_ms": 1000,
+      "route": "24211",
+      "scenario": "DynamicObjectCrossing",
+      "complete": true,
+      "collisions": 2,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.325,
+        "score_composed": 32.5
+      }
+    },
+    {
+      "age_ms": 200,
+      "route": "24224",
+      "scenario": "DynamicObjectCrossing",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.5,
+        "score_composed": 50.0
+      }
+    },
+    {
+      "age_ms": 500,
+      "route": "24224",
+      "scenario": "DynamicObjectCrossing",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.5,
+        "score_composed": 50.0
+      }
+    },
+    {
+      "age_ms": 1000,
+      "route": "24224",
+      "scenario": "DynamicObjectCrossing",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.5,
+        "score_composed": 50.0
+      }
+    },
+    {
+      "age_ms": 0,
+      "route": "24224",
+      "scenario": "DynamicObjectCrossing",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.5,
+        "score_composed": 50.0
+      }
+    },
+    {
+      "age_ms": 500,
+      "route": "24206",
+      "scenario": "ParkingCrossingPedestrian",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 39.85,
+        "score_penalty": 0.6,
+        "score_composed": 23.91
+      }
+    },
+    {
+      "age_ms": 1000,
+      "route": "24206",
+      "scenario": "ParkingCrossingPedestrian",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.565355,
+        "score_composed": 56.535546
+      }
+    },
+    {
+      "age_ms": 0,
+      "route": "24206",
+      "scenario": "ParkingCrossingPedestrian",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 39.1,
+        "score_penalty": 0.6,
+        "score_composed": 23.46
+      }
+    },
+    {
+      "age_ms": 200,
+      "route": "24206",
+      "scenario": "ParkingCrossingPedestrian",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.6,
+        "score_composed": 60.0
+      }
+    },
+    {
+      "age_ms": 1000,
+      "route": "27515",
+      "scenario": "PedestrianCrossing",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.7,
+        "score_composed": 70.0
+      }
+    },
+    {
+      "age_ms": 0,
+      "route": "27515",
+      "scenario": "PedestrianCrossing",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      }
+    },
+    {
+      "age_ms": 200,
+      "route": "27515",
+      "scenario": "PedestrianCrossing",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.561105,
+        "score_composed": 56.110494
+      }
+    },
+    {
+      "age_ms": 500,
+      "route": "27515",
+      "scenario": "PedestrianCrossing",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.7,
+        "score_composed": 70.0
+      }
+    },
+    {
+      "age_ms": 0,
+      "route": "24330",
+      "scenario": "HardBreakRoute",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      }
+    },
+    {
+      "age_ms": 200,
+      "route": "24330",
+      "scenario": "HardBreakRoute",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.6,
+        "score_composed": 60.0
+      }
+    },
+    {
+      "age_ms": 500,
+      "route": "24330",
+      "scenario": "HardBreakRoute",
+      "complete": true,
+      "collisions": 3,
+      "scores": {
+        "score_route": 72.95,
+        "score_penalty": 0.2535,
+        "score_composed": 18.492825
+      }
+    },
+    {
+      "age_ms": 1000,
+      "route": "24330",
+      "scenario": "HardBreakRoute",
+      "complete": true,
+      "collisions": 1,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.6,
+        "score_composed": 60.0
+      }
+    },
+    {
+      "age_ms": 200,
+      "route": "25358",
+      "scenario": "StaticCutIn",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      }
+    },
+    {
+      "age_ms": 500,
+      "route": "25358",
+      "scenario": "StaticCutIn",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      }
+    },
+    {
+      "age_ms": 1000,
+      "route": "25358",
+      "scenario": "StaticCutIn",
+      "complete": true,
+      "collisions": 2,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.36,
+        "score_composed": 36.0
+      }
+    },
+    {
+      "age_ms": 0,
+      "route": "25358",
+      "scenario": "StaticCutIn",
+      "complete": true,
+      "collisions": 0,
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      }
+    }
+  ]
+}

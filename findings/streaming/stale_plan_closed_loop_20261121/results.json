@@ -1,0 +1,896 @@
+{
+  "status": "complete",
+  "error": null,
+  "rows": [
+    {
+      "name": "24211_0000ms",
+      "route": "24211",
+      "scenario": "DynamicObjectCrossing",
+      "age_ms": 0,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 360.09171199798584
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 18,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 610,
+      "held_from_older_source": 0,
+      "stop_ticks": 0
+    },
+    {
+      "name": "24211_0200ms",
+      "route": "24211",
+      "scenario": "DynamicObjectCrossing",
+      "age_ms": 200,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 368.56604981422424
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 18,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 611,
+      "held_from_older_source": 607,
+      "stop_ticks": 4
+    },
+    {
+      "name": "24211_0500ms",
+      "route": "24211",
+      "scenario": "DynamicObjectCrossing",
+      "age_ms": 500,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 374.86549067497253
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 18,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 613,
+      "held_from_older_source": 603,
+      "stop_ticks": 10
+    },
+    {
+      "name": "24211_1000ms",
+      "route": "24211",
+      "scenario": "DynamicObjectCrossing",
+      "age_ms": 1000,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 363.08552145957947
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.325,
+        "score_composed": 32.5
+      },
+      "infractions": {
+        "collisions_layout": 1,
+        "collisions_pedestrian": 1,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 18,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 2,
+      "ticks": 621,
+      "held_from_older_source": 601,
+      "stop_ticks": 20
+    },
+    {
+      "name": "24224_0200ms",
+      "route": "24224",
+      "scenario": "DynamicObjectCrossing",
+      "age_ms": 200,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 362.4966142177582
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.5,
+        "score_composed": 50.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 1,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 20,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 586,
+      "held_from_older_source": 582,
+      "stop_ticks": 4
+    },
+    {
+      "name": "24224_0500ms",
+      "route": "24224",
+      "scenario": "DynamicObjectCrossing",
+      "age_ms": 500,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 357.64394450187683
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.5,
+        "score_composed": 50.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 1,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 20,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 583,
+      "held_from_older_source": 573,
+      "stop_ticks": 10
+    },
+    {
+      "name": "24224_1000ms",
+      "route": "24224",
+      "scenario": "DynamicObjectCrossing",
+      "age_ms": 1000,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 352.73702025413513
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.5,
+        "score_composed": 50.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 1,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 20,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 580,
+      "held_from_older_source": 560,
+      "stop_ticks": 20
+    },
+    {
+      "name": "24224_0000ms",
+      "route": "24224",
+      "scenario": "DynamicObjectCrossing",
+      "age_ms": 0,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 378.00479197502136
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.5,
+        "score_composed": 50.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 1,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 20,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 647,
+      "held_from_older_source": 0,
+      "stop_ticks": 0
+    },
+    {
+      "name": "24206_0500ms",
+      "route": "24206",
+      "scenario": "ParkingCrossingPedestrian",
+      "age_ms": 500,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 1286.5844688415527
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Failed - Agent got blocked",
+      "scores": {
+        "score_route": 39.85,
+        "score_penalty": 0.6,
+        "score_composed": 23.91
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 1,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 7,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 1,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 2656,
+      "held_from_older_source": 2646,
+      "stop_ticks": 10
+    },
+    {
+      "name": "24206_1000ms",
+      "route": "24206",
+      "scenario": "ParkingCrossingPedestrian",
+      "age_ms": 1000,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 381.3083961009979
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.565355,
+        "score_composed": 56.535546
+      },
+      "infractions": {
+        "collisions_layout": 1,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 1,
+        "min_speed_infractions": 20,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 686,
+      "held_from_older_source": 666,
+      "stop_ticks": 20
+    },
+    {
+      "name": "24206_0000ms",
+      "route": "24206",
+      "scenario": "ParkingCrossingPedestrian",
+      "age_ms": 0,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 1168.7416641712189
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Failed - Agent got blocked",
+      "scores": {
+        "score_route": 39.1,
+        "score_penalty": 0.6,
+        "score_composed": 23.46
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 1,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 7,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 1,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 2360,
+      "held_from_older_source": 0,
+      "stop_ticks": 0
+    },
+    {
+      "name": "24206_0200ms",
+      "route": "24206",
+      "scenario": "ParkingCrossingPedestrian",
+      "age_ms": 200,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 372.9599440097809
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.6,
+        "score_composed": 60.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 1,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 20,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 668,
+      "held_from_older_source": 664,
+      "stop_ticks": 4
+    },
+    {
+      "name": "27515_1000ms",
+      "route": "27515",
+      "scenario": "PedestrianCrossing",
+      "age_ms": 1000,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 439.7642707824707
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.7,
+        "score_composed": 70.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 1,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 18,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 794,
+      "held_from_older_source": 774,
+      "stop_ticks": 20
+    },
+    {
+      "name": "27515_0000ms",
+      "route": "27515",
+      "scenario": "PedestrianCrossing",
+      "age_ms": 0,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 937.0881295204163
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 18,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 1833,
+      "held_from_older_source": 0,
+      "stop_ticks": 0
+    },
+    {
+      "name": "27515_0200ms",
+      "route": "27515",
+      "scenario": "PedestrianCrossing",
+      "age_ms": 200,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 446.6125867366791
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.561105,
+        "score_composed": 56.110494
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 1,
+        "stop_infraction": 0,
+        "outside_route_lanes": 1,
+        "min_speed_infractions": 18,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 803,
+      "held_from_older_source": 799,
+      "stop_ticks": 4
+    },
+    {
+      "name": "27515_0500ms",
+      "route": "27515",
+      "scenario": "PedestrianCrossing",
+      "age_ms": 500,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 371.6115987300873
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.7,
+        "score_composed": 70.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 1,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 18,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 650,
+      "held_from_older_source": 640,
+      "stop_ticks": 10
+    },
+    {
+      "name": "24330_0000ms",
+      "route": "24330",
+      "scenario": "HardBreakRoute",
+      "age_ms": 0,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 396.56834173202515
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 19,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 638,
+      "held_from_older_source": 0,
+      "stop_ticks": 0
+    },
+    {
+      "name": "24330_0200ms",
+      "route": "24330",
+      "scenario": "HardBreakRoute",
+      "age_ms": 200,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 385.3796489238739
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.6,
+        "score_composed": 60.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 1,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 19,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 617,
+      "held_from_older_source": 613,
+      "stop_ticks": 4
+    },
+    {
+      "name": "24330_0500ms",
+      "route": "24330",
+      "scenario": "HardBreakRoute",
+      "age_ms": 500,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 1403.0809080600739
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Failed - Agent got blocked",
+      "scores": {
+        "score_route": 72.95,
+        "score_penalty": 0.2535,
+        "score_composed": 18.492825
+      },
+      "infractions": {
+        "collisions_layout": 2,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 1,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 12,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 1,
+        "route_timeout": 0
+      },
+      "collisions": 3,
+      "ticks": 2522,
+      "held_from_older_source": 2512,
+      "stop_ticks": 10
+    },
+    {
+      "name": "24330_1000ms",
+      "route": "24330",
+      "scenario": "HardBreakRoute",
+      "age_ms": 1000,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 387.3964943885803
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.6,
+        "score_composed": 60.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 1,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 19,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 1,
+      "ticks": 622,
+      "held_from_older_source": 602,
+      "stop_ticks": 20
+    },
+    {
+      "name": "25358_0200ms",
+      "route": "25358",
+      "scenario": "StaticCutIn",
+      "age_ms": 200,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 371.35851764678955
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 19,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 668,
+      "held_from_older_source": 664,
+      "stop_ticks": 4
+    },
+    {
+      "name": "25358_0500ms",
+      "route": "25358",
+      "scenario": "StaticCutIn",
+      "age_ms": 500,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 364.7634606361389
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 19,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 649,
+      "held_from_older_source": 639,
+      "stop_ticks": 10
+    },
+    {
+      "name": "25358_1000ms",
+      "route": "25358",
+      "scenario": "StaticCutIn",
+      "age_ms": 1000,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 369.414555311203
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 0.36,
+        "score_composed": 36.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 2,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 19,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 2,
+      "ticks": 656,
+      "held_from_older_source": 636,
+      "stop_ticks": 20
+    },
+    {
+      "name": "25358_0000ms",
+      "route": "25358",
+      "scenario": "StaticCutIn",
+      "age_ms": 0,
+      "status": "RUN_EXIT=0",
+      "execution": {
+        "returncode": 0,
+        "wall_s": 385.71589493751526
+      },
+      "complete": true,
+      "entry_status": "Finished",
+      "route_status": "Completed",
+      "scores": {
+        "score_route": 100,
+        "score_penalty": 1.0,
+        "score_composed": 100.0
+      },
+      "infractions": {
+        "collisions_layout": 0,
+        "collisions_pedestrian": 0,
+        "collisions_vehicle": 0,
+        "red_light": 0,
+        "stop_infraction": 0,
+        "outside_route_lanes": 0,
+        "min_speed_infractions": 19,
+        "yield_emergency_vehicle_infractions": 0,
+        "scenario_timeouts": 0,
+        "route_dev": 0,
+        "vehicle_blocked": 0,
+        "route_timeout": 0
+      },
+      "collisions": 0,
+      "ticks": 701,
+      "held_from_older_source": 0,
+      "stop_ticks": 0
+    }
+  ],
+  "run": "/home/stark/Code/OverDrive/runs/streaming/stale_plan_closed_loop_20261121",
+  "scope": "native MindDrive, official Bench2Drive evaluator, traffic seed 0, synchronous 20 Hz; model runs every tick, the controller follows a plan of the stated age moved to the current frame and resampled at its age"
+}

@@ -1,0 +1,1256 @@
+{
+  "results_sha256": "17871da2e2b8067d09a5e6f84a7c447d4bc609148d419be7bbc898b5c545d6c5",
+  "analysis_source_sha256": "578cd1354c9985646648abff5ecbe006c9b094fcbbb65fa8a399604c046c54dc",
+  "observed_best_loss": {
+    "0": 67.73184972727273,
+    "1": 69.0304323896104,
+    "2": 69.35259518181817
+  },
+  "searches": [
+    {
+      "method": "reuse",
+      "seed": 0,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 92.83033442497253,
+          "selected": "ingest_first",
+          "conservative_loss": 81.03411355844156
+        },
+        {
+          "query": 2,
+          "cost_s": 183.66287446022034,
+          "selected": "ordinary",
+          "conservative_loss": 71.28792890909091
+        },
+        {
+          "query": 3,
+          "cost_s": 274.5071425437927,
+          "selected": "ordinary",
+          "conservative_loss": 71.28792890909091
+        },
+        {
+          "query": 4,
+          "cost_s": 365.3289952278137,
+          "selected": "ordinary",
+          "conservative_loss": 71.28792890909091
+        },
+        {
+          "query": 5,
+          "cost_s": 456.16607332229614,
+          "selected": "ordinary",
+          "conservative_loss": 71.28792890909091
+        }
+      ],
+      "first_hit": null,
+      "first_qualified_dense": {
+        "query": 1,
+        "cost_s": 92.83033442497253,
+        "key": "ingest_first"
+      },
+      "first_key": "ingest_first",
+      "first_coverage": 18.96588644155844,
+      "first_qualified": true,
+      "selected": "ordinary",
+      "query_s": 456.16607332229614,
+      "confirmation_coverage": 31.00652037662337,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 88.84531092643738
+    },
+    {
+      "method": "joint",
+      "seed": 0,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 88.81749367713928,
+          "selected": "fixed",
+          "conservative_loss": 91.39105584415584
+        },
+        {
+          "query": 2,
+          "cost_s": 177.62929248809814,
+          "selected": "fixed",
+          "conservative_loss": 91.39105584415584
+        },
+        {
+          "query": 3,
+          "cost_s": 266.4774293899536,
+          "selected": "ingest_first",
+          "conservative_loss": 67.73184972727273
+        },
+        {
+          "query": 4,
+          "cost_s": 355.2972104549408,
+          "selected": "ingest_first",
+          "conservative_loss": 68.59981842857144
+        },
+        {
+          "query": 5,
+          "cost_s": 446.1057152748108,
+          "selected": "ingest_first",
+          "conservative_loss": 68.59981842857144
+        }
+      ],
+      "first_hit": {
+        "query": 3,
+        "cost_s": 266.4774293899536,
+        "selected": "ingest_first",
+        "conservative_loss": 67.73184972727273
+      },
+      "first_qualified_dense": {
+        "query": 3,
+        "cost_s": 266.4774293899536,
+        "key": "ingest_first"
+      },
+      "first_key": "fixed",
+      "first_coverage": 8.608944155844156,
+      "first_qualified": true,
+      "selected": "ingest_first",
+      "query_s": 446.1057152748108,
+      "confirmation_coverage": 28.17429916883117,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 92.84368896484375
+    },
+    {
+      "method": "coordinate_forward",
+      "seed": 0,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 90.8215606212616,
+          "selected": "fixed",
+          "conservative_loss": 94.13505894805195
+        },
+        {
+          "query": 2,
+          "cost_s": 185.7222933769226,
+          "selected": "fixed",
+          "conservative_loss": 94.13505894805195
+        },
+        {
+          "query": 3,
+          "cost_s": 276.9911599159241,
+          "selected": "ordinary",
+          "conservative_loss": 80.68734274025974
+        },
+        {
+          "query": 4,
+          "cost_s": 367.83241963386536,
+          "selected": "ingest_first",
+          "conservative_loss": 73.7030799090909
+        },
+        {
+          "query": 5,
+          "cost_s": 458.67579102516174,
+          "selected": "ingest_first",
+          "conservative_loss": 73.7030799090909
+        }
+      ],
+      "first_hit": null,
+      "first_qualified_dense": {
+        "query": 3,
+        "cost_s": 276.9911599159241,
+        "key": "ordinary"
+      },
+      "first_key": "fixed",
+      "first_coverage": 5.864941051948051,
+      "first_qualified": true,
+      "selected": "ingest_first",
+      "query_s": 458.67579102516174,
+      "confirmation_coverage": 23.7431294935065,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 92.84828042984009
+    },
+    {
+      "method": "smac",
+      "seed": 0,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 90.86261534690857,
+          "selected": "fixed",
+          "conservative_loss": 95.15799575324675
+        },
+        {
+          "query": 2,
+          "cost_s": 181.69840335845947,
+          "selected": "ordinary",
+          "conservative_loss": 71.95896975324676
+        },
+        {
+          "query": 3,
+          "cost_s": 272.55516624450684,
+          "selected": "ordinary",
+          "conservative_loss": 71.95896975324676
+        },
+        {
+          "query": 4,
+          "cost_s": 363.38612055778503,
+          "selected": "ingest_first",
+          "conservative_loss": 71.6753135064935
+        },
+        {
+          "query": 5,
+          "cost_s": 456.23555874824524,
+          "selected": "ingest_first",
+          "conservative_loss": 71.6753135064935
+        }
+      ],
+      "first_hit": null,
+      "first_qualified_dense": {
+        "query": 2,
+        "cost_s": 181.69840335845947,
+        "key": "ordinary"
+      },
+      "first_key": "fixed",
+      "first_coverage": 4.842004246753248,
+      "first_qualified": true,
+      "selected": "ingest_first",
+      "query_s": 456.23555874824524,
+      "confirmation_coverage": 28.23348401298702,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 92.84539198875427
+    },
+    {
+      "method": "joint",
+      "seed": 1,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 92.88350248336792,
+          "selected": "fixed",
+          "conservative_loss": 95.26604181818182
+        },
+        {
+          "query": 2,
+          "cost_s": 187.81740617752075,
+          "selected": "fixed",
+          "conservative_loss": 95.26604181818182
+        },
+        {
+          "query": 3,
+          "cost_s": 283.0597896575928,
+          "selected": "fixed",
+          "conservative_loss": 95.26604181818182
+        },
+        {
+          "query": 4,
+          "cost_s": 378.0288350582123,
+          "selected": "fixed",
+          "conservative_loss": 95.26604181818182
+        },
+        {
+          "query": 5,
+          "cost_s": 468.88958168029785,
+          "selected": "ingest_first",
+          "conservative_loss": 74.96911675324675
+        }
+      ],
+      "first_hit": null,
+      "first_qualified_dense": {
+        "query": 5,
+        "cost_s": 468.88958168029785,
+        "key": "ingest_first"
+      },
+      "first_key": "fixed",
+      "first_coverage": 4.733958181818181,
+      "first_qualified": true,
+      "selected": "ingest_first",
+      "query_s": 468.88958168029785,
+      "confirmation_coverage": 29.024338389610378,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 92.87470054626465
+    },
+    {
+      "method": "coordinate_forward",
+      "seed": 1,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 92.8382523059845,
+          "selected": "fixed",
+          "conservative_loss": 93.38667890909092
+        },
+        {
+          "query": 2,
+          "cost_s": 185.70808625221252,
+          "selected": "fixed",
+          "conservative_loss": 93.38667890909092
+        },
+        {
+          "query": 3,
+          "cost_s": 278.5602009296417,
+          "selected": "fixed",
+          "conservative_loss": 93.38667890909092
+        },
+        {
+          "query": 4,
+          "cost_s": 371.41303157806396,
+          "selected": "ingest_first",
+          "conservative_loss": 69.74627423376623
+        },
+        {
+          "query": 5,
+          "cost_s": 462.2806181907654,
+          "selected": "ordinary",
+          "conservative_loss": 69.27977912987014
+        }
+      ],
+      "first_hit": {
+        "query": 4,
+        "cost_s": 371.41303157806396,
+        "selected": "ingest_first",
+        "conservative_loss": 69.74627423376623
+      },
+      "first_qualified_dense": {
+        "query": 4,
+        "cost_s": 371.41303157806396,
+        "key": "ingest_first"
+      },
+      "first_key": "fixed",
+      "first_coverage": 6.613321090909082,
+      "first_qualified": true,
+      "selected": "ordinary",
+      "query_s": 462.2806181907654,
+      "confirmation_coverage": 28.534341727272732,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 90.84999918937683
+    },
+    {
+      "method": "smac",
+      "seed": 1,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 90.85694742202759,
+          "selected": "fixed",
+          "conservative_loss": 93.05703367532467
+        },
+        {
+          "query": 2,
+          "cost_s": 181.6843032836914,
+          "selected": "ordinary",
+          "conservative_loss": 69.16157837662338
+        },
+        {
+          "query": 3,
+          "cost_s": 270.5349199771881,
+          "selected": "ordinary",
+          "conservative_loss": 69.16157837662338
+        },
+        {
+          "query": 4,
+          "cost_s": 361.39562368392944,
+          "selected": "ordinary",
+          "conservative_loss": 69.16157837662338
+        },
+        {
+          "query": 5,
+          "cost_s": 450.2662286758423,
+          "selected": "ordinary",
+          "conservative_loss": 69.16157837662338
+        }
+      ],
+      "first_hit": {
+        "query": 2,
+        "cost_s": 181.6843032836914,
+        "selected": "ordinary",
+        "conservative_loss": 69.16157837662338
+      },
+      "first_qualified_dense": {
+        "query": 2,
+        "cost_s": 181.6843032836914,
+        "key": "ordinary"
+      },
+      "first_key": "fixed",
+      "first_coverage": 6.942966324675325,
+      "first_qualified": true,
+      "selected": "ordinary",
+      "query_s": 450.2662286758423,
+      "confirmation_coverage": 31.207429480519494,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 88.83245253562927
+    },
+    {
+      "method": "reuse",
+      "seed": 1,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 88.88693261146545,
+          "selected": "ingest_first",
+          "conservative_loss": 69.0304323896104
+        },
+        {
+          "query": 2,
+          "cost_s": 177.71656918525696,
+          "selected": "ingest_first",
+          "conservative_loss": 69.0304323896104
+        },
+        {
+          "query": 3,
+          "cost_s": 266.56528329849243,
+          "selected": "ingest_first",
+          "conservative_loss": 69.0304323896104
+        },
+        {
+          "query": 4,
+          "cost_s": 355.41373896598816,
+          "selected": "ingest_first",
+          "conservative_loss": 69.0304323896104
+        },
+        {
+          "query": 5,
+          "cost_s": 446.24611163139343,
+          "selected": "ingest_first",
+          "conservative_loss": 69.0304323896104
+        }
+      ],
+      "first_hit": {
+        "query": 1,
+        "cost_s": 88.88693261146545,
+        "selected": "ingest_first",
+        "conservative_loss": 69.0304323896104
+      },
+      "first_qualified_dense": {
+        "query": 1,
+        "cost_s": 88.88693261146545,
+        "key": "ingest_first"
+      },
+      "first_key": "ingest_first",
+      "first_coverage": 30.969567610389603,
+      "first_qualified": true,
+      "selected": "ingest_first",
+      "query_s": 446.24611163139343,
+      "confirmation_coverage": 30.376060454545467,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 88.90411233901978
+    },
+    {
+      "method": "coordinate_forward",
+      "seed": 2,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 88.83733868598938,
+          "selected": "fixed",
+          "conservative_loss": 92.31477744155843
+        },
+        {
+          "query": 2,
+          "cost_s": 179.71481108665466,
+          "selected": "fixed",
+          "conservative_loss": 92.31477744155843
+        },
+        {
+          "query": 3,
+          "cost_s": 270.57470083236694,
+          "selected": "fixed",
+          "conservative_loss": 92.31477744155843
+        },
+        {
+          "query": 4,
+          "cost_s": 361.4215552806854,
+          "selected": "ingest_first",
+          "conservative_loss": 70.66447558441558
+        },
+        {
+          "query": 5,
+          "cost_s": 452.2889611721039,
+          "selected": "ordinary",
+          "conservative_loss": 69.90978538961039
+        }
+      ],
+      "first_hit": {
+        "query": 4,
+        "cost_s": 361.4215552806854,
+        "selected": "ingest_first",
+        "conservative_loss": 70.66447558441558
+      },
+      "first_qualified_dense": {
+        "query": 4,
+        "cost_s": 361.4215552806854,
+        "key": "ingest_first"
+      },
+      "first_key": "fixed",
+      "first_coverage": 7.685222558441566,
+      "first_qualified": true,
+      "selected": "ordinary",
+      "query_s": 452.2889611721039,
+      "confirmation_coverage": 22.74043833766234,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 90.83427691459656
+    },
+    {
+      "method": "smac",
+      "seed": 2,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 90.86182141304016,
+          "selected": "fixed",
+          "conservative_loss": 92.36380625974026
+        },
+        {
+          "query": 2,
+          "cost_s": 181.6968536376953,
+          "selected": "fixed",
+          "conservative_loss": 92.36380625974026
+        },
+        {
+          "query": 3,
+          "cost_s": 272.56295347213745,
+          "selected": "ordinary",
+          "conservative_loss": 72.04797609090909
+        },
+        {
+          "query": 4,
+          "cost_s": 365.4238455295563,
+          "selected": "ordinary",
+          "conservative_loss": 72.04797609090909
+        },
+        {
+          "query": 5,
+          "cost_s": 456.26256561279297,
+          "selected": "ordinary",
+          "conservative_loss": 72.04797609090909
+        }
+      ],
+      "first_hit": null,
+      "first_qualified_dense": {
+        "query": 3,
+        "cost_s": 272.56295347213745,
+        "key": "ordinary"
+      },
+      "first_key": "fixed",
+      "first_coverage": 7.636193740259742,
+      "first_qualified": true,
+      "selected": "ordinary",
+      "query_s": 456.26256561279297,
+      "confirmation_coverage": 29.333175857142862,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 90.87796354293823
+    },
+    {
+      "method": "reuse",
+      "seed": 2,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 90.8668110370636,
+          "selected": null,
+          "conservative_loss": null
+        },
+        {
+          "query": 2,
+          "cost_s": 183.890038728714,
+          "selected": "ingest_first",
+          "conservative_loss": 71.80037658441559
+        },
+        {
+          "query": 3,
+          "cost_s": 274.74120259284973,
+          "selected": "ingest_first",
+          "conservative_loss": 71.80037658441559
+        },
+        {
+          "query": 4,
+          "cost_s": 367.6272313594818,
+          "selected": "ingest_first",
+          "conservative_loss": 71.80037658441559
+        },
+        {
+          "query": 5,
+          "cost_s": 458.484046459198,
+          "selected": "ingest_first",
+          "conservative_loss": 71.80037658441559
+        }
+      ],
+      "first_hit": null,
+      "first_qualified_dense": {
+        "query": 2,
+        "cost_s": 183.890038728714,
+        "key": "ingest_first"
+      },
+      "first_key": "ordinary",
+      "first_coverage": 30.332955194805194,
+      "first_qualified": false,
+      "selected": "ingest_first",
+      "query_s": 458.484046459198,
+      "confirmation_coverage": 29.488202870129882,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 90.86149168014526
+    },
+    {
+      "method": "joint",
+      "seed": 2,
+      "curve": [
+        {
+          "query": 1,
+          "cost_s": 90.85753321647644,
+          "selected": "fixed",
+          "conservative_loss": 94.18369812987012
+        },
+        {
+          "query": 2,
+          "cost_s": 181.70835065841675,
+          "selected": "fixed",
+          "conservative_loss": 94.18369812987012
+        },
+        {
+          "query": 3,
+          "cost_s": 272.5657136440277,
+          "selected": "fixed",
+          "conservative_loss": 94.18369812987012
+        },
+        {
+          "query": 4,
+          "cost_s": 363.3926012516022,
+          "selected": "fixed",
+          "conservative_loss": 94.76926259740259
+        },
+        {
+          "query": 5,
+          "cost_s": 454.2563099861145,
+          "selected": "ingest_first",
+          "conservative_loss": 69.35259518181817
+        }
+      ],
+      "first_hit": {
+        "query": 5,
+        "cost_s": 454.2563099861145,
+        "selected": "ingest_first",
+        "conservative_loss": 69.35259518181817
+      },
+      "first_qualified_dense": {
+        "query": 5,
+        "cost_s": 454.2563099861145,
+        "key": "ingest_first"
+      },
+      "first_key": "fixed",
+      "first_coverage": 5.816301870129877,
+      "first_qualified": true,
+      "selected": "ingest_first",
+      "query_s": 454.2563099861145,
+      "confirmation_coverage": 30.660108285714287,
+      "confirmation_qualified": true,
+      "confirmation_outputs": 29,
+      "confirmation_cost_s": 90.8704981803894
+    }
+  ],
+  "gpu_attempts": [
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_coordinate_forward/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794405207.9263694,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01631164550781
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_coordinate_forward/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794405298.7536077,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02520704269409
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_coordinate_forward/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794405389.6096485,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.01702332496643
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794405114.929734,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.01842498779297
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404668.7818713,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.0334210395813
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404757.617398,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.01734447479248
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404846.4523695,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.02622199058533
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404935.27556,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.02536749839783
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794405024.0911376,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.0168628692627
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404480.4861405,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.01593160629272
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404024.3110652,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.01612329483032
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404117.1426246,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01629304885864
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404207.9811552,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02587532997131
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404298.814595,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02574014663696
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794404389.6471589,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02694535255432
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794407794.0603101,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.02473735809326
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794407335.3783317,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01620841026306
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794407426.2667584,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 94.01696157455444
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794407521.528577,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.03492903709412
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794407612.37508,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01588177680969
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794407703.221778,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02572226524353
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408344.1134524,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.01521682739258
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794407887.7018595,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.0167031288147
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794407978.5523725,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.0158634185791
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408069.3938954,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02905511856079
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408160.2490022,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01666307449341
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408251.2583315,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.01562762260437
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409461.9581597,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01479315757751
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408999.6566176,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.0184600353241
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409092.5036933,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.02293372154236
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409185.3746943,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.03407835960388
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409278.2386832,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.02493739128113
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409371.102686,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01671743392944
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408906.2850523,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.01661443710327
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408437.3870106,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.01761484146118
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408530.3443074,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 94.03385019302368
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408625.585143,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 94.02097034454346
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408720.5641866,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 94.01628041267395
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794408815.4243462,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02478766441345
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410539.586217,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.02582693099976
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410093.3024948,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.03882813453674
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410182.1829286,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.01519346237183
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410271.0213985,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.02457118034363
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410359.8869145,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.02445483207703
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410448.7197216,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01943826675415
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410003.826141,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.01475739479065
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409553.395496,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01663589477539
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409644.2246897,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01513600349426
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409735.0629187,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.0160505771637
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409823.9192421,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02521419525146
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794409914.9555142,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.02772569656372
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411081.4713917,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01527833938599
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410629.1647744,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 88.01739382743835
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410718.0119739,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02394390106201
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410808.8958023,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.0327582359314
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410899.754099,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01588249206543
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794410990.6094463,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.0169403553009
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794412726.8168187,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02406120300293
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794412272.543297,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02220129966736
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794412363.3997524,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02588963508606
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794412454.2548113,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02308249473572
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794412545.117468,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01631569862366
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794412635.940257,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01652455329895
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794412180.6530478,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01445651054382
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411722.149369,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.03417587280273
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411813.1874506,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.01697301864624
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411906.0467253,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.02162718772888
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411996.9025154,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.02836012840271
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794412089.7887604,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.03477478027344
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/confirmation_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411630.3974702,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01586890220642
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_00_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411173.1183395,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01915574073792
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_01_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411263.9907491,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01912593841553
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_02_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411354.8287811,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01625871658325
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_03_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411445.8712986,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 92.01547574996948
+    },
+    {
+      "path": "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_04_supervisor/finished.json",
+      "name": "query",
+      "started_epoch": 1794411539.5419123,
+      "returncode": 0,
+      "status": "ok",
+      "wall_s": 90.01670718193054
+    }
+  ],
+  "process_s": 6769.595765590668
+}

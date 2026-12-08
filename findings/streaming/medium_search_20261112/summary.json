@@ -1,0 +1,119 @@
+{
+  "methods": {
+    "structure": {
+      "replays": 20,
+      "unique_traces": 20,
+      "first_hit_count": 14,
+      "median_first_cost_s": 1424.187456685875,
+      "conditional_median_first_cost_s": 1257.5983309501316,
+      "final_hit_count": 13,
+      "median_query_cost_s": 5543.1846196821425,
+      "controller_s": 2.79729330772534,
+      "merge_events": 16
+    },
+    "coordinate_forward": {
+      "replays": 20,
+      "unique_traces": 16,
+      "first_hit_count": 10,
+      "median_first_cost_s": null,
+      "conditional_median_first_cost_s": 465.67081362812314,
+      "final_hit_count": 10,
+      "median_query_cost_s": 1446.0645622031298,
+      "controller_s": 0.009483253816142678,
+      "merge_events": 0
+    },
+    "coordinate_reverse": {
+      "replays": 20,
+      "unique_traces": 16,
+      "first_hit_count": 10,
+      "median_first_cost_s": null,
+      "conditional_median_first_cost_s": 972.4263383180369,
+      "final_hit_count": 10,
+      "median_query_cost_s": 1903.9878919409239,
+      "controller_s": 0.009381500538438559,
+      "merge_events": 0
+    },
+    "random": {
+      "replays": 20,
+      "unique_traces": 20,
+      "first_hit_count": 15,
+      "median_first_cost_s": 1771.9020489213872,
+      "conditional_median_first_cost_s": 1059.2067569050705,
+      "final_hit_count": 12,
+      "median_query_cost_s": 5657.4085412965505,
+      "controller_s": 0.014329742756672204,
+      "merge_events": 0
+    },
+    "smac": {
+      "replays": 20,
+      "unique_traces": 20,
+      "first_hit_count": 18,
+      "median_first_cost_s": 768.5286497899797,
+      "conditional_median_first_cost_s": 621.8144629210001,
+      "final_hit_count": 13,
+      "median_query_cost_s": 6038.962264733389,
+      "controller_s": 68.09205813880544,
+      "merge_events": 0
+    },
+    "no_factor": {
+      "replays": 20,
+      "unique_traces": 18,
+      "first_hit_count": 13,
+      "median_first_cost_s": 2169.468477443559,
+      "conditional_median_first_cost_s": 1056.7075878769392,
+      "final_hit_count": 12,
+      "median_query_cost_s": 5657.4085412965505,
+      "controller_s": 10.8473921691766,
+      "merge_events": 0
+    },
+    "no_correction": {
+      "replays": 20,
+      "unique_traces": 20,
+      "first_hit_count": 14,
+      "median_first_cost_s": 1424.187456685875,
+      "conditional_median_first_cost_s": 1257.5983309501316,
+      "final_hit_count": 13,
+      "median_query_cost_s": 5992.681244457606,
+      "controller_s": 1.94313176011201,
+      "merge_events": 0
+    },
+    "no_cost": {
+      "replays": 20,
+      "unique_traces": 20,
+      "first_hit_count": 14,
+      "median_first_cost_s": 631.0396632299526,
+      "conditional_median_first_cost_s": 369.08215776638826,
+      "final_hit_count": 11,
+      "median_query_cost_s": 6134.7829891264555,
+      "controller_s": 1.884273830219172,
+      "merge_events": 12
+    },
+    "expert_recipe": {
+      "replays": 20,
+      "unique_traces": 1,
+      "first_hit_count": 10,
+      "median_first_cost_s": null,
+      "conditional_median_first_cost_s": 176.07415700890124,
+      "final_hit_count": 10,
+      "median_query_cost_s": 175.38939486048184,
+      "controller_s": 0.0003411725629121065,
+      "merge_events": 0
+    }
+  },
+  "processes": 264,
+  "table_processes": 256,
+  "statuses": {
+    "ok": 264
+  },
+  "qualified": 256,
+  "paid_collection_s": 23373.36172640731,
+  "confirmation": {
+    "completed": 12,
+    "scheduled": 12,
+    "stopped": null,
+    "confirmation_cost_s": 1758.4023230075836,
+    "total_campaign_cost_s": 25131.764049414895,
+    "all_executed": true
+  },
+  "scope": "Two independent process blocks; replay seeds are policy trajectories, not additional GPU trials."
+}

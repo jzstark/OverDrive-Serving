@@ -1,0 +1,510 @@
+{
+  "upstream": {
+    "url": "https://codeload.github.com/z-lab/flashdrive/tar.gz/26265174f0413db77c8a16d99993dbeecacf458f",
+    "bytes": 143832,
+    "sha256": "29bf3cc65fc83c93d287c0e262fd24cea7311b5a7eb09a3e601ce8ec892033e5"
+  },
+  "torch_version": "2.9.1+cu128",
+  "device": "NVIDIA GeForce RTX 4090",
+  "repaired_search": {
+    "targets": 12,
+    "deviations": [],
+    "bit_equal": 4,
+    "text_equal": 12,
+    "max_xy_m": 0.005905166229825697,
+    "original_ms": 343.65729915831855,
+    "candidate_ms": 268.2517053326592
+  },
+  "repaired_held": {
+    "targets": 12,
+    "deviations": [],
+    "bit_equal": 6,
+    "text_equal": 12,
+    "max_xy_m": 0.0029441858456203916,
+    "original_ms": 298.59939907328226,
+    "candidate_ms": 263.72925041747897
+  },
+  "preflight": {
+    "0": true,
+    "6": true,
+    "8": true,
+    "10": true,
+    "12": true,
+    "14": true,
+    "16": true,
+    "18": true,
+    "20": true,
+    "22": true,
+    "24": true,
+    "26": true,
+    "28": true
+  },
+  "released_cli": {
+    "backend": "flashdrive-released",
+    "factors": {
+      "unused": [
+        0,
+        1
+      ]
+    },
+    "queries": 2,
+    "search": {
+      "targets": 12,
+      "deviations": [],
+      "bit_equal": 3,
+      "text_equal": 12,
+      "max_xy_m": 0.04079739599722361,
+      "original_ms": 301.3853746136495,
+      "candidate_ms": 254.68975706219985
+    },
+    "shortlist": [
+      {
+        "unused": 1
+      }
+    ],
+    "held": {
+      "targets": 16,
+      "deviations": [],
+      "bit_equal": 7,
+      "text_equal": 16,
+      "max_xy_m": 0.003450180003557962,
+      "original_ms": 294.6376339168637,
+      "candidate_ms": 231.99431815737626
+    },
+    "alpha": 0.0,
+    "admitted": true,
+    "selected": {
+      "unused": 1
+    },
+    "plan": {
+      "policy": "every-m",
+      "m": 1,
+      "period_ms": 500.0,
+      "age_budget_ms": 1000.0,
+      "chosen_by": "planner",
+      "measured_coverage": 1.0,
+      "service": "64c95aa07f8416b2d9b0e20e5d0723725a063ffdfb81f54835f423d27efac959"
+    },
+    "installed": {
+      "model": "z-lab/Alpamayo-1.5-10B",
+      "streaming_window_slice": true,
+      "repairs": [],
+      "dtype": "torch.bfloat16",
+      "parameters": 4602554098,
+      "config": "Alpamayo1_5Config"
+    },
+    "serve": {
+      "offered": 16,
+      "published": 16,
+      "coverage": 1.0,
+      "median_age_ms": 277.8495929669589,
+      "plan": {
+        "policy": "every-m",
+        "m": 1,
+        "period_ms": 500.0,
+        "age_budget_ms": 1000.0,
+        "chosen_by": "planner",
+        "measured_coverage": 1.0,
+        "service": "64c95aa07f8416b2d9b0e20e5d0723725a063ffdfb81f54835f423d27efac959"
+      }
+    }
+  },
+  "pairs": {
+    "primary": {
+      "released": {
+        "original": {
+          "total_ms": 329.4975419375,
+          "prepare_ms": 103.1020195625,
+          "model_ms": 226.39552237499998
+        },
+        "selected": {
+          "total_ms": 266.16051134375,
+          "prepare_ms": 40.367636250000004,
+          "model_ms": 225.79287509375
+        },
+        "speedup": 1.2379655429499432,
+        "latency_reduction": 0.19222307462847155,
+        "blocks": [
+          {
+            "engine": "released",
+            "block": 0,
+            "order": [
+              0,
+              1
+            ],
+            "original": {
+              "total_ms": 328.3644595625,
+              "prepare_ms": 97.2504594375,
+              "model_ms": 231.114000125
+            },
+            "selected": {
+              "total_ms": 263.15536725,
+              "prepare_ms": 37.9049195625,
+              "model_ms": 225.2504476875
+            },
+            "trajectories": 16,
+            "processor_equal": 16,
+            "outputs_equal": 16,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_released_0.json",
+              "sha256": "39bf0116ab5cfa6920eaad717f959036e7366d8c4865b6f985cc3218152502d5"
+            }
+          },
+          {
+            "engine": "released",
+            "block": 1,
+            "order": [
+              1,
+              0
+            ],
+            "original": {
+              "total_ms": 330.6306243125,
+              "prepare_ms": 108.9535796875,
+              "model_ms": 221.677044625
+            },
+            "selected": {
+              "total_ms": 269.1656554375,
+              "prepare_ms": 42.8303529375,
+              "model_ms": 226.3353025
+            },
+            "trajectories": 16,
+            "processor_equal": 16,
+            "outputs_equal": 16,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_released_1.json",
+              "sha256": "593524b9d91d658f5b24cdb6d496d2ebd1256b245b1b6a58b51cb0d8ba9de2c4"
+            }
+          }
+        ]
+      },
+      "repaired": {
+        "original": {
+          "total_ms": 322.27109131249995,
+          "prepare_ms": 90.23472278125001,
+          "model_ms": 232.03636853125
+        },
+        "selected": {
+          "total_ms": 265.97582934375,
+          "prepare_ms": 34.17481775,
+          "model_ms": 231.80101159375
+        },
+        "speedup": 1.2116555557234239,
+        "latency_reduction": 0.17468294081072744,
+        "blocks": [
+          {
+            "engine": "repaired",
+            "block": 0,
+            "order": [
+              0,
+              1
+            ],
+            "original": {
+              "total_ms": 335.118226625,
+              "prepare_ms": 100.320174875,
+              "model_ms": 234.79805175
+            },
+            "selected": {
+              "total_ms": 264.03737524999997,
+              "prepare_ms": 35.2248019375,
+              "model_ms": 228.8125733125
+            },
+            "trajectories": 16,
+            "processor_equal": 16,
+            "outputs_equal": 16,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_repaired_0.json",
+              "sha256": "1745083bf214fc104b532ccddc3d9b11f35a0c01affd6ea57e5d0efa3e88f757"
+            }
+          },
+          {
+            "engine": "repaired",
+            "block": 1,
+            "order": [
+              1,
+              0
+            ],
+            "original": {
+              "total_ms": 309.423956,
+              "prepare_ms": 80.1492706875,
+              "model_ms": 229.2746853125
+            },
+            "selected": {
+              "total_ms": 267.9142834375,
+              "prepare_ms": 33.1248335625,
+              "model_ms": 234.789449875
+            },
+            "trajectories": 16,
+            "processor_equal": 16,
+            "outputs_equal": 16,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_repaired_1.json",
+              "sha256": "286b7239a9098418a981d5d38910ed7ab4c774729bf1093920ad89c53e90794b"
+            }
+          }
+        ]
+      }
+    },
+    "second": {
+      "released": {
+        "original": {
+          "total_ms": 289.23222484375003,
+          "prepare_ms": 84.98608265625,
+          "model_ms": 204.2461421875
+        },
+        "selected": {
+          "total_ms": 236.0124410625,
+          "prepare_ms": 33.23850184375,
+          "model_ms": 202.77393921875
+        },
+        "speedup": 1.2254956710826805,
+        "latency_reduction": 0.18400364554814252,
+        "blocks": [
+          {
+            "engine": "released",
+            "block": 0,
+            "order": [
+              0,
+              1
+            ],
+            "original": {
+              "total_ms": 296.09978643750003,
+              "prepare_ms": 86.804466125,
+              "model_ms": 209.2953203125
+            },
+            "selected": {
+              "total_ms": 235.9980015,
+              "prepare_ms": 33.596079375,
+              "model_ms": 202.401922125
+            },
+            "trajectories": 16,
+            "processor_equal": 16,
+            "outputs_equal": 16,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_released_0_second_clip.json",
+              "sha256": "ad1dca98efbdf8fbb35830f24ce1ab9307243d5e2cb995d120f45c5b53e0ceb1"
+            }
+          },
+          {
+            "engine": "released",
+            "block": 1,
+            "order": [
+              1,
+              0
+            ],
+            "original": {
+              "total_ms": 282.36466325,
+              "prepare_ms": 83.1676991875,
+              "model_ms": 199.1969640625
+            },
+            "selected": {
+              "total_ms": 236.026880625,
+              "prepare_ms": 32.8809243125,
+              "model_ms": 203.1459563125
+            },
+            "trajectories": 16,
+            "processor_equal": 16,
+            "outputs_equal": 16,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_released_1_second_clip.json",
+              "sha256": "d944a94951d330378fec9daa08715a84315166f6b25262ceacf09067f7d66fdb"
+            }
+          }
+        ]
+      },
+      "repaired": {
+        "original": {
+          "total_ms": 283.52902653125,
+          "prepare_ms": 81.63493406250001,
+          "model_ms": 201.89409246875
+        },
+        "selected": {
+          "total_ms": 236.0011133125,
+          "prepare_ms": 33.418291781250005,
+          "model_ms": 202.58282153125
+        },
+        "speedup": 1.201388512755938,
+        "latency_reduction": 0.1676297972035381,
+        "blocks": [
+          {
+            "engine": "repaired",
+            "block": 0,
+            "order": [
+              0,
+              1
+            ],
+            "original": {
+              "total_ms": 286.50008875000003,
+              "prepare_ms": 81.23063225,
+              "model_ms": 205.2694565
+            },
+            "selected": {
+              "total_ms": 235.2908085,
+              "prepare_ms": 34.1435195625,
+              "model_ms": 201.1472889375
+            },
+            "trajectories": 16,
+            "processor_equal": 16,
+            "outputs_equal": 16,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_repaired_0_second_clip.json",
+              "sha256": "c4554e9584eb7355f1256bc7f2d3aa74ab633259654549faa02deaf37cbf8fe8"
+            }
+          },
+          {
+            "engine": "repaired",
+            "block": 1,
+            "order": [
+              1,
+              0
+            ],
+            "original": {
+              "total_ms": 280.5579643125,
+              "prepare_ms": 82.039235875,
+              "model_ms": 198.5187284375
+            },
+            "selected": {
+              "total_ms": 236.711418125,
+              "prepare_ms": 32.693064,
+              "model_ms": 204.018354125
+            },
+            "trajectories": 16,
+            "processor_equal": 16,
+            "outputs_equal": 16,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_repaired_1_second_clip.json",
+              "sha256": "d28e7f7ed109cc7b4f6c3a550035681289c0198b2b6b2afb569f812171aee874"
+            }
+          }
+        ]
+      }
+    },
+    "full_benchmark": {
+      "released": {
+        "original": {
+          "total_ms": 316.613829494382,
+          "prepare_ms": 100.2834830786517,
+          "model_ms": 216.33034641573033
+        },
+        "selected": {
+          "total_ms": 263.9857753539326,
+          "prepare_ms": 44.06672876404494,
+          "model_ms": 219.9190465898876
+        },
+        "speedup": 1.1993594316583522,
+        "latency_reduction": 0.16622158995547998,
+        "blocks": [
+          {
+            "engine": "released",
+            "block": 0,
+            "order": [
+              0,
+              1
+            ],
+            "original": {
+              "total_ms": 310.99363483146067,
+              "prepare_ms": 94.64882038202248,
+              "model_ms": 216.3448144494382
+            },
+            "selected": {
+              "total_ms": 261.05981211235957,
+              "prepare_ms": 40.177440325842696,
+              "model_ms": 220.88237178651684
+            },
+            "trajectories": 89,
+            "processor_equal": 89,
+            "outputs_equal": 89,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_released_0_full_benchmark.json",
+              "sha256": "047152b182b9602ea5bec19271922c12126b2d097fa1ca83ff32b695f0483cf3"
+            },
+            "max_xy_m": 0.0,
+            "contract_failures": []
+          },
+          {
+            "engine": "released",
+            "block": 1,
+            "order": [
+              1,
+              0
+            ],
+            "original": {
+              "total_ms": 322.2340241573034,
+              "prepare_ms": 105.9181457752809,
+              "model_ms": 216.31587838202248
+            },
+            "selected": {
+              "total_ms": 266.9117385955056,
+              "prepare_ms": 47.95601720224719,
+              "model_ms": 218.95572139325841
+            },
+            "trajectories": 89,
+            "processor_equal": 89,
+            "outputs_equal": 89,
+            "final_history_equal": true,
+            "evidence": {
+              "path": "runs/streaming/alpamayo_single_frame_20261130/pair_released_1_full_benchmark.json",
+              "sha256": "22d1df5b7708b14011bbc13d400e2ba9850c9b1fdac2a70c7ef0c22f93bafb5a"
+            },
+            "max_xy_m": 0.0,
+            "contract_failures": []
+          }
+        ]
+      }
+    }
+  },
+  "evidence": [
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/preflight.json",
+      "sha256": "0880354949bacd1fd46d219ad6c11b140018b5f7eddf27b52e2de54bdaab107c"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/frozen.json",
+      "sha256": "cf390aeac95bd77ea26a9a30cd48e8c0c591b061e9e649494a388d83fc0877d3"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/search.json",
+      "sha256": "1dc5d7be07050f5e1c3adefc30f118d78c485913e025f7237444f2d1909e88aa"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/qualification.json",
+      "sha256": "94c489bd703cf1928be5229a32690c20f8f540f3ca0923d49ed623114eef5771"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/second_clip/raw_identity.json",
+      "sha256": "3d8d26c1cb2118ddce04fdb39b9a1c307e418d3bdeb93aa0866401f7af22e4ee"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/released_cli/delivery.json",
+      "sha256": "44114bf4aa0a24be67f7b15154020964cbd9f111067d3e5e56feda51419a5a6c"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/released_cli/search.json",
+      "sha256": "fef3680bab4b47cd01052fffe32246dbc35becc96045ddd61b67977d77ccf601"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/released_cli/fidelity.json",
+      "sha256": "93ad42ceac7063df27faaa2832a3db7ed892279f6489b995bcf10bbfc826574c"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/released_cli/service.json",
+      "sha256": "64c95aa07f8416b2d9b0e20e5d0723725a063ffdfb81f54835f423d27efac959"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/released_cli/serve/report.json",
+      "sha256": "41b779c2c5c1a1ae7add8dd4946d16844ddd9cd2ce611c14b2d76d7d860cd68a"
+    },
+    {
+      "path": "runs/streaming/alpamayo_single_frame_20261130/released_cli/serve/published.jsonl",
+      "sha256": "50b6f905b13d3471d0cc347ca56d09549d021fad6735fb0fb961af19ad305b25"
+    }
+  ]
+}

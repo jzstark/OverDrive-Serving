@@ -1,0 +1,4172 @@
+{
+  "status": "complete",
+  "frames": 171,
+  "summary": {
+    "native": {
+      "mean_ms": 1185.7063523391812,
+      "median_ms": 1201.3714765,
+      "mean_cached_tokens": 31.81286549707602,
+      "max_cached_tokens": 32,
+      "repeated_exact": 171,
+      "by_repeat": [
+        {
+          "repeat": 0,
+          "mean_ms": 1186.4105389707602,
+          "first_cached_tokens": 0
+        },
+        {
+          "repeat": 1,
+          "mean_ms": 1185.0021657076024,
+          "first_cached_tokens": 0
+        }
+      ]
+    },
+    "ngram": {
+      "mean_ms": 848.7391635146199,
+      "median_ms": 939.4946825,
+      "mean_cached_tokens": 31.81286549707602,
+      "max_cached_tokens": 32,
+      "repeated_exact": 171,
+      "by_repeat": [
+        {
+          "repeat": 0,
+          "mean_ms": 848.9578097076023,
+          "first_cached_tokens": 0
+        },
+        {
+          "repeat": 1,
+          "mean_ms": 848.5205173216374,
+          "first_cached_tokens": 0
+        }
+      ]
+    },
+    "selected": {
+      "mean_ms": 499.22719950292395,
+      "median_ms": 555.9236559999999,
+      "mean_cached_tokens": 31.81286549707602,
+      "max_cached_tokens": 32,
+      "repeated_exact": 171,
+      "by_repeat": [
+        {
+          "repeat": 0,
+          "mean_ms": 499.8927954502924,
+          "first_cached_tokens": 0
+        },
+        {
+          "repeat": 1,
+          "mean_ms": 498.56160355555556,
+          "first_cached_tokens": 0
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "index": 0,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.4401283924165436,
+        "ngram": 0.43412467543259975,
+        "selected": 0.18290571263479952
+      },
+      "selected_to_native": 0.29512200055432336,
+      "ngram_to_native": 0.05145604708200821
+    },
+    {
+      "index": 0,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.4401283924165436,
+        "ngram": 0.43412467543259975,
+        "selected": 0.18290571263479952
+      },
+      "selected_to_native": 0.29512200055432336,
+      "ngram_to_native": 0.05145604708200821
+    },
+    {
+      "index": 1,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.5230848455186692,
+        "ngram": 0.5202242037278539,
+        "selected": 0.4944012850461069
+      },
+      "selected_to_native": 0.06012439729330324,
+      "ngram_to_native": 0.0033333333333338544
+    },
+    {
+      "index": 1,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.5230848455186692,
+        "ngram": 0.5202242037278539,
+        "selected": 0.4944012850461069
+      },
+      "selected_to_native": 0.06012439729330324,
+      "ngram_to_native": 0.0033333333333338544
+    },
+    {
+      "index": 2,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4797318417119551,
+        "ngram": 0.4195357412882818,
+        "selected": 0.6550568608826575
+      },
+      "selected_to_native": 0.3033333333333325,
+      "ngram_to_native": 0.16000000000000072
+    },
+    {
+      "index": 2,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4797318417119551,
+        "ngram": 0.4195357412882818,
+        "selected": 0.6550568608826575
+      },
+      "selected_to_native": 0.3033333333333325,
+      "ngram_to_native": 0.16000000000000072
+    },
+    {
+      "index": 3,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.3685314054832502,
+        "ngram": 0.3989320279396051,
+        "selected": 0.38472773024277135
+      },
+      "selected_to_native": 0.0866666666666666,
+      "ngram_to_native": 0.11333333333333388
+    },
+    {
+      "index": 3,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.3685314054832502,
+        "ngram": 0.3989320279396051,
+        "selected": 0.38472773024277135
+      },
+      "selected_to_native": 0.0866666666666666,
+      "ngram_to_native": 0.11333333333333388
+    },
+    {
+      "index": 4,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.45374366588149884,
+        "ngram": 0.36508176047687724,
+        "selected": 0.5371082320215063
+      },
+      "selected_to_native": 0.11333333333333269,
+      "ngram_to_native": 0.113333333333333
+    },
+    {
+      "index": 4,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.45374366588149884,
+        "ngram": 0.36508176047687724,
+        "selected": 0.5371082320215063
+      },
+      "selected_to_native": 0.11333333333333269,
+      "ngram_to_native": 0.113333333333333
+    },
+    {
+      "index": 5,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.5689964502992644,
+        "ngram": 0.5163966467856471,
+        "selected": 0.4956293375555597
+      },
+      "selected_to_native": 0.10014734936573164,
+      "ngram_to_native": 0.0733333333333337
+    },
+    {
+      "index": 5,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.5689964502992644,
+        "ngram": 0.5163966467856471,
+        "selected": 0.4956293375555597
+      },
+      "selected_to_native": 0.10014734936573164,
+      "ngram_to_native": 0.0733333333333337
+    },
+    {
+      "index": 6,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.6015869519110916,
+        "ngram": 0.6306161571761572,
+        "selected": 0.6209258219604005
+      },
+      "selected_to_native": 0.03611695830364144,
+      "ngram_to_native": 0.02999999999999936
+    },
+    {
+      "index": 6,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.6015869519110916,
+        "ngram": 0.6306161571761572,
+        "selected": 0.6209258219604005
+      },
+      "selected_to_native": 0.03611695830364144,
+      "ngram_to_native": 0.02999999999999936
+    },
+    {
+      "index": 7,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.2787205053366133,
+        "ngram": 0.32572138431524067,
+        "selected": 0.29258197322592366
+      },
+      "selected_to_native": 0.04666666666666641,
+      "ngram_to_native": 0.08333333333333341
+    },
+    {
+      "index": 7,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.2787205053366133,
+        "ngram": 0.32572138431524067,
+        "selected": 0.29258197322592366
+      },
+      "selected_to_native": 0.04666666666666641,
+      "ngram_to_native": 0.08333333333333341
+    },
+    {
+      "index": 8,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.3919655681050496,
+        "ngram": 0.3346654402524573,
+        "selected": 0.35546263504264014
+      },
+      "selected_to_native": 0.06199660940206576,
+      "ngram_to_native": 0.08674845165687556
+    },
+    {
+      "index": 8,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.3919655681050496,
+        "ngram": 0.3346654402524573,
+        "selected": 0.35546263504264014
+      },
+      "selected_to_native": 0.06199660940206576,
+      "ngram_to_native": 0.08674845165687556
+    },
+    {
+      "index": 9,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.29048036098301644,
+        "ngram": 0.26110349844517916,
+        "selected": 0.29827234895044935
+      },
+      "selected_to_native": 0.05000000000000026,
+      "ngram_to_native": 0.05844775666637038
+    },
+    {
+      "index": 9,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.29048036098301644,
+        "ngram": 0.26110349844517916,
+        "selected": 0.29827234895044935
+      },
+      "selected_to_native": 0.05000000000000026,
+      "ngram_to_native": 0.05844775666637038
+    },
+    {
+      "index": 10,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.46919897572092367,
+        "ngram": 0.43485867239582965,
+        "selected": 0.4358065682084917
+      },
+      "selected_to_native": 0.10000000000000046,
+      "ngram_to_native": 0.13666666666666694
+    },
+    {
+      "index": 10,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.46919897572092367,
+        "ngram": 0.43485867239582965,
+        "selected": 0.4358065682084917
+      },
+      "selected_to_native": 0.10000000000000046,
+      "ngram_to_native": 0.13666666666666694
+    },
+    {
+      "index": 11,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.5776282302070734,
+        "ngram": 0.590198371930647,
+        "selected": 0.6198902668131067
+      },
+      "selected_to_native": 0.14400375266272541,
+      "ngram_to_native": 0.17166666666666677
+    },
+    {
+      "index": 11,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.5776282302070734,
+        "ngram": 0.590198371930647,
+        "selected": 0.6198902668131067
+      },
+      "selected_to_native": 0.14400375266272541,
+      "ngram_to_native": 0.17166666666666677
+    },
+    {
+      "index": 12,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.5251735277047211,
+        "ngram": 0.5251735277047211,
+        "selected": 0.5264247570227791
+      },
+      "selected_to_native": 0.020000000000000167,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 12,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.5251735277047211,
+        "ngram": 0.5251735277047211,
+        "selected": 0.5264247570227791
+      },
+      "selected_to_native": 0.020000000000000167,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 13,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.6089930787450858,
+        "ngram": 0.5987988119129577,
+        "selected": 0.5821219303075829
+      },
+      "selected_to_native": 0.08343847185099088,
+      "ngram_to_native": 0.07345222949206089
+    },
+    {
+      "index": 13,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.6089930787450858,
+        "ngram": 0.5987988119129577,
+        "selected": 0.5821219303075829
+      },
+      "selected_to_native": 0.08343847185099088,
+      "ngram_to_native": 0.07345222949206089
+    },
+    {
+      "index": 14,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.6600470863697394,
+        "ngram": 0.4670443173475409,
+        "selected": 0.45622904955035676
+      },
+      "selected_to_native": 0.2947336219639318,
+      "ngram_to_native": 0.24515291261592856
+    },
+    {
+      "index": 14,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.6600470863697394,
+        "ngram": 0.4670443173475409,
+        "selected": 0.45622904955035676
+      },
+      "selected_to_native": 0.2947336219639318,
+      "ngram_to_native": 0.24515291261592856
+    },
+    {
+      "index": 15,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.6902243464239625,
+        "ngram": 0.7026046659409353,
+        "selected": 0.7107196523778543
+      },
+      "selected_to_native": 0.0241202265916659,
+      "ngram_to_native": 0.023874258867228024
+    },
+    {
+      "index": 15,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.6902243464239625,
+        "ngram": 0.7026046659409353,
+        "selected": 0.7107196523778543
+      },
+      "selected_to_native": 0.0241202265916659,
+      "ngram_to_native": 0.023874258867228024
+    },
+    {
+      "index": 16,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.23131225916518225,
+        "ngram": 0.7128912554158787,
+        "selected": 0.3599688616215864
+      },
+      "selected_to_native": 0.14230246041566624,
+      "ngram_to_native": 0.4829094030278352
+    },
+    {
+      "index": 16,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.23131225916518225,
+        "ngram": 0.7128912554158787,
+        "selected": 0.3599688616215864
+      },
+      "selected_to_native": 0.14230246041566624,
+      "ngram_to_native": 0.4829094030278352
+    },
+    {
+      "index": 17,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4194642894230866,
+        "ngram": 0.3832179689639889,
+        "selected": 0.1500252073559182
+      },
+      "selected_to_native": 0.2982131627413288,
+      "ngram_to_native": 0.03690355937288472
+    },
+    {
+      "index": 17,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4194642894230866,
+        "ngram": 0.3832179689639889,
+        "selected": 0.1500252073559182
+      },
+      "selected_to_native": 0.2982131627413288,
+      "ngram_to_native": 0.03690355937288472
+    },
+    {
+      "index": 18,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4477601664394627,
+        "ngram": 0.4662755329312622,
+        "selected": 0.46097931764335054
+      },
+      "selected_to_native": 0.10407154217775981,
+      "ngram_to_native": 0.025058304567466366
+    },
+    {
+      "index": 18,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4477601664394627,
+        "ngram": 0.4662755329312622,
+        "selected": 0.46097931764335054
+      },
+      "selected_to_native": 0.10407154217775981,
+      "ngram_to_native": 0.025058304567466366
+    },
+    {
+      "index": 19,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.24268479380534222,
+        "ngram": 0.15662444192229114,
+        "selected": 0.28476715309022543
+      },
+      "selected_to_native": 0.33442175137803837,
+      "ngram_to_native": 0.1007876698329585
+    },
+    {
+      "index": 19,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.24268479380534222,
+        "ngram": 0.15662444192229114,
+        "selected": 0.28476715309022543
+      },
+      "selected_to_native": 0.33442175137803837,
+      "ngram_to_native": 0.1007876698329585
+    },
+    {
+      "index": 20,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4584819120549151,
+        "ngram": 0.4811904220252847,
+        "selected": 0.3091240534195126
+      },
+      "selected_to_native": 0.21605301543054337,
+      "ngram_to_native": 0.043333333333333446
+    },
+    {
+      "index": 20,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4584819120549151,
+        "ngram": 0.4811904220252847,
+        "selected": 0.3091240534195126
+      },
+      "selected_to_native": 0.21605301543054337,
+      "ngram_to_native": 0.043333333333333446
+    },
+    {
+      "index": 21,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.7685879438566819,
+        "ngram": 0.7206780829796943,
+        "selected": 0.6772659390363379
+      },
+      "selected_to_native": 0.4561913934678393,
+      "ngram_to_native": 0.07123105625617647
+    },
+    {
+      "index": 21,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.7685879438566819,
+        "ngram": 0.7206780829796943,
+        "selected": 0.6772659390363379
+      },
+      "selected_to_native": 0.4561913934678393,
+      "ngram_to_native": 0.07123105625617647
+    },
+    {
+      "index": 22,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.957750468218134,
+        "ngram": 0.9051075050057367,
+        "selected": 1.0225730458425946
+      },
+      "selected_to_native": 0.07380493698129102,
+      "ngram_to_native": 0.17866269713168909
+    },
+    {
+      "index": 22,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.957750468218134,
+        "ngram": 0.9051075050057367,
+        "selected": 1.0225730458425946
+      },
+      "selected_to_native": 0.07380493698129102,
+      "ngram_to_native": 0.17866269713168909
+    },
+    {
+      "index": 23,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.45103462436731795,
+        "ngram": 0.37000966390267975,
+        "selected": 0.5093413572564075
+      },
+      "selected_to_native": 0.5319274676271215,
+      "ngram_to_native": 0.09309845551804703
+    },
+    {
+      "index": 23,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.45103462436731795,
+        "ngram": 0.37000966390267975,
+        "selected": 0.5093413572564075
+      },
+      "selected_to_native": 0.5319274676271215,
+      "ngram_to_native": 0.09309845551804703
+    },
+    {
+      "index": 24,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.18205270971271406,
+        "ngram": 0.1761336105179831,
+        "selected": 0.17436297518506683
+      },
+      "selected_to_native": 0.1585043641559461,
+      "ngram_to_native": 0.008047378541243688
+    },
+    {
+      "index": 24,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.18205270971271406,
+        "ngram": 0.1761336105179831,
+        "selected": 0.17436297518506683
+      },
+      "selected_to_native": 0.1585043641559461,
+      "ngram_to_native": 0.008047378541243688
+    },
+    {
+      "index": 25,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.3932276376227913,
+        "ngram": 0.40130951443052554,
+        "selected": 0.46980752009004595
+      },
+      "selected_to_native": 0.1555033871812647,
+      "ngram_to_native": 0.0213807118745769
+    },
+    {
+      "index": 25,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.3932276376227913,
+        "ngram": 0.40130951443052554,
+        "selected": 0.46980752009004595
+      },
+      "selected_to_native": 0.1555033871812647,
+      "ngram_to_native": 0.0213807118745769
+    },
+    {
+      "index": 26,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4623443662599505,
+        "ngram": 0.5523335038522915,
+        "selected": 0.45201435441279486
+      },
+      "selected_to_native": 0.051862568170922045,
+      "ngram_to_native": 0.09012801603468419
+    },
+    {
+      "index": 26,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.4623443662599505,
+        "ngram": 0.5523335038522915,
+        "selected": 0.45201435441279486
+      },
+      "selected_to_native": 0.051862568170922045,
+      "ngram_to_native": 0.09012801603468419
+    },
+    {
+      "index": 27,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 1.020014202041781,
+        "ngram": 1.020014202041781,
+        "selected": 0.8953506802664868
+      },
+      "selected_to_native": 0.1299999999999999,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 27,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 1.020014202041781,
+        "ngram": 1.020014202041781,
+        "selected": 0.8953506802664868
+      },
+      "selected_to_native": 0.1299999999999999,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 28,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.18192008064110735,
+        "ngram": 0.14880699768473524,
+        "selected": 0.0915808767458943
+      },
+      "selected_to_native": 0.1874962409440487,
+      "ngram_to_native": 0.08748363688338574
+    },
+    {
+      "index": 28,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.18192008064110735,
+        "ngram": 0.14880699768473524,
+        "selected": 0.0915808767458943
+      },
+      "selected_to_native": 0.1874962409440487,
+      "ngram_to_native": 0.08748363688338574
+    },
+    {
+      "index": 29,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.2524071791234237,
+        "ngram": 0.22208927359916805,
+        "selected": 0.20939745285480374
+      },
+      "selected_to_native": 0.05004164065750128,
+      "ngram_to_native": 0.06333333333333317
+    },
+    {
+      "index": 29,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.2524071791234237,
+        "ngram": 0.22208927359916805,
+        "selected": 0.20939745285480374
+      },
+      "selected_to_native": 0.05004164065750128,
+      "ngram_to_native": 0.06333333333333317
+    },
+    {
+      "index": 30,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.34386289811916243,
+        "ngram": 0.3550913321147225,
+        "selected": 0.25383690405756837
+      },
+      "selected_to_native": 0.09002603531194041,
+      "ngram_to_native": 0.018333333333333347
+    },
+    {
+      "index": 30,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.34386289811916243,
+        "ngram": 0.3550913321147225,
+        "selected": 0.25383690405756837
+      },
+      "selected_to_native": 0.09002603531194041,
+      "ngram_to_native": 0.018333333333333347
+    },
+    {
+      "index": 31,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.39437820854788935,
+        "ngram": 0.5308755634321016,
+        "selected": 0.3511307668400646
+      },
+      "selected_to_native": 0.04333333333333337,
+      "ngram_to_native": 0.13666666666666671
+    },
+    {
+      "index": 31,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.39437820854788935,
+        "ngram": 0.5308755634321016,
+        "selected": 0.3511307668400646
+      },
+      "selected_to_native": 0.04333333333333337,
+      "ngram_to_native": 0.13666666666666671
+    },
+    {
+      "index": 32,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.1781271307890073,
+        "ngram": 0.18753777843068498,
+        "selected": 0.18770090781843127
+      },
+      "selected_to_native": 0.023333333333333355,
+      "ngram_to_native": 0.009999999999999861
+    },
+    {
+      "index": 32,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.1781271307890073,
+        "ngram": 0.18753777843068498,
+        "selected": 0.18770090781843127
+      },
+      "selected_to_native": 0.023333333333333355,
+      "ngram_to_native": 0.009999999999999861
+    },
+    {
+      "index": 33,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.39346496891006605,
+        "ngram": 0.39346496891006605,
+        "selected": 0.37182220685354156
+      },
+      "selected_to_native": 0.02333333333333328,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 33,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.39346496891006605,
+        "ngram": 0.39346496891006605,
+        "selected": 0.37182220685354156
+      },
+      "selected_to_native": 0.02333333333333328,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 34,
+      "repeat": 0,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.5698582480904416,
+        "ngram": 0.502202588767789,
+        "selected": 0.5489084633375831
+      },
+      "selected_to_native": 0.02333333333333339,
+      "ngram_to_native": 0.0766666666666667
+    },
+    {
+      "index": 34,
+      "repeat": 1,
+      "scene": "scene-0061",
+      "to_label": {
+        "native": 0.5698582480904416,
+        "ngram": 0.502202588767789,
+        "selected": 0.5489084633375831
+      },
+      "selected_to_native": 0.02333333333333339,
+      "ngram_to_native": 0.0766666666666667
+    },
+    {
+      "index": 35,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.8924049655906868,
+        "ngram": 0.8574072794069889,
+        "selected": 0.6703801161969656
+      },
+      "selected_to_native": 0.2269839376597924,
+      "ngram_to_native": 0.03849147489100971
+    },
+    {
+      "index": 35,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.8924049655906868,
+        "ngram": 0.8574072794069889,
+        "selected": 0.6703801161969656
+      },
+      "selected_to_native": 0.2269839376597924,
+      "ngram_to_native": 0.03849147489100971
+    },
+    {
+      "index": 36,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 36,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 37,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.3756867537787959,
+        "ngram": 0.39884713890227275,
+        "selected": 0.36952669976275815
+      },
+      "selected_to_native": 0.011666666666666456,
+      "ngram_to_native": 0.0909258506702966
+    },
+    {
+      "index": 37,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.3756867537787959,
+        "ngram": 0.39884713890227275,
+        "selected": 0.36952669976275815
+      },
+      "selected_to_native": 0.011666666666666456,
+      "ngram_to_native": 0.0909258506702966
+    },
+    {
+      "index": 38,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.48518404722714553,
+        "ngram": 0.4458905000104035,
+        "selected": 0.43939809861658824
+      },
+      "selected_to_native": 0.046666666666666634,
+      "ngram_to_native": 0.040000000000000036
+    },
+    {
+      "index": 38,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.48518404722714553,
+        "ngram": 0.4458905000104035,
+        "selected": 0.43939809861658824
+      },
+      "selected_to_native": 0.046666666666666634,
+      "ngram_to_native": 0.040000000000000036
+    },
+    {
+      "index": 39,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.8055147958424896,
+        "ngram": 0.7390127481097611,
+        "selected": 0.689045394354753
+      },
+      "selected_to_native": 0.11666666666666618,
+      "ngram_to_native": 0.06666666666666643
+    },
+    {
+      "index": 39,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.8055147958424896,
+        "ngram": 0.7390127481097611,
+        "selected": 0.689045394354753
+      },
+      "selected_to_native": 0.11666666666666618,
+      "ngram_to_native": 0.06666666666666643
+    },
+    {
+      "index": 40,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.4250740653122813,
+        "ngram": 1.2084192650859957,
+        "selected": 1.3350784310344714
+      },
+      "selected_to_native": 0.09666666666666697,
+      "ngram_to_native": 0.2233333333333336
+    },
+    {
+      "index": 40,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.4250740653122813,
+        "ngram": 1.2084192650859957,
+        "selected": 1.3350784310344714
+      },
+      "selected_to_native": 0.09666666666666697,
+      "ngram_to_native": 0.2233333333333336
+    },
+    {
+      "index": 41,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.820273971255209,
+        "ngram": 1.8201922887223612,
+        "selected": 1.9802469439611659
+      },
+      "selected_to_native": 0.15999999999999984,
+      "ngram_to_native": 0.049999999999999996
+    },
+    {
+      "index": 41,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.820273971255209,
+        "ngram": 1.8201922887223612,
+        "selected": 1.9802469439611659
+      },
+      "selected_to_native": 0.15999999999999984,
+      "ngram_to_native": 0.049999999999999996
+    },
+    {
+      "index": 42,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.3790177734623592,
+        "ngram": 1.3790177734623592,
+        "selected": 1.2391117672238778
+      },
+      "selected_to_native": 0.14000000000000026,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 42,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.3790177734623592,
+        "ngram": 1.3790177734623592,
+        "selected": 1.2391117672238778
+      },
+      "selected_to_native": 0.14000000000000026,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 43,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.8707162792460947,
+        "ngram": 1.8707162792460947,
+        "selected": 1.9440005198890749
+      },
+      "selected_to_native": 0.07333333333333414,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 43,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.8707162792460947,
+        "ngram": 1.8707162792460947,
+        "selected": 1.9440005198890749
+      },
+      "selected_to_native": 0.07333333333333414,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 44,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.306321402606636,
+        "ngram": 1.2464662023642965,
+        "selected": 1.256409358964341
+      },
+      "selected_to_native": 0.05000000000000145,
+      "ngram_to_native": 0.060000000000000796
+    },
+    {
+      "index": 44,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.306321402606636,
+        "ngram": 1.2464662023642965,
+        "selected": 1.256409358964341
+      },
+      "selected_to_native": 0.05000000000000145,
+      "ngram_to_native": 0.060000000000000796
+    },
+    {
+      "index": 45,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.3848671706003437,
+        "ngram": 0.3848671706003437,
+        "selected": 0.3946537560002948
+      },
+      "selected_to_native": 0.009999999999999787,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 45,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.3848671706003437,
+        "ngram": 0.3848671706003437,
+        "selected": 0.3946537560002948
+      },
+      "selected_to_native": 0.009999999999999787,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 46,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.24407648567617107,
+        "ngram": 0.24434694844311836,
+        "selected": 0.2886898283433511
+      },
+      "selected_to_native": 0.10707974622669786,
+      "ngram_to_native": 0.001666666666666667
+    },
+    {
+      "index": 46,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.24407648567617107,
+        "ngram": 0.24434694844311836,
+        "selected": 0.2886898283433511
+      },
+      "selected_to_native": 0.10707974622669786,
+      "ngram_to_native": 0.001666666666666667
+    },
+    {
+      "index": 47,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.23097744506656848,
+        "ngram": 0.20486175171903856,
+        "selected": 0.22806439901612208
+      },
+      "selected_to_native": 0.0033333333333332624,
+      "ngram_to_native": 0.05000000000000012
+    },
+    {
+      "index": 47,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.23097744506656848,
+        "ngram": 0.20486175171903856,
+        "selected": 0.22806439901612208
+      },
+      "selected_to_native": 0.0033333333333332624,
+      "ngram_to_native": 0.05000000000000012
+    },
+    {
+      "index": 48,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.30308772228248554,
+        "ngram": 0.251571758680549,
+        "selected": 0.3160603699314335
+      },
+      "selected_to_native": 0.01333333333333305,
+      "ngram_to_native": 0.0600000000000005
+    },
+    {
+      "index": 48,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.30308772228248554,
+        "ngram": 0.251571758680549,
+        "selected": 0.3160603699314335
+      },
+      "selected_to_native": 0.01333333333333305,
+      "ngram_to_native": 0.0600000000000005
+    },
+    {
+      "index": 49,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.25405926243855287,
+        "ngram": 0.2856945026760157,
+        "selected": 0.26216945343011455
+      },
+      "selected_to_native": 0.016666666666666902,
+      "ngram_to_native": 0.20000000000000018
+    },
+    {
+      "index": 49,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.25405926243855287,
+        "ngram": 0.2856945026760157,
+        "selected": 0.26216945343011455
+      },
+      "selected_to_native": 0.016666666666666902,
+      "ngram_to_native": 0.20000000000000018
+    },
+    {
+      "index": 50,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.3182476893643835,
+        "ngram": 0.27466326823816584,
+        "selected": 0.3089959525266194
+      },
+      "selected_to_native": 0.10077687230463625,
+      "ngram_to_native": 0.05000000000000001
+    },
+    {
+      "index": 50,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.3182476893643835,
+        "ngram": 0.27466326823816584,
+        "selected": 0.3089959525266194
+      },
+      "selected_to_native": 0.10077687230463625,
+      "ngram_to_native": 0.05000000000000001
+    },
+    {
+      "index": 51,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.49440620809789215,
+        "ngram": 0.49440620809789215,
+        "selected": 0.45062250162108025
+      },
+      "selected_to_native": 0.06946572969030146,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 51,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.49440620809789215,
+        "ngram": 0.49440620809789215,
+        "selected": 0.45062250162108025
+      },
+      "selected_to_native": 0.06946572969030146,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 52,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.5978667912147407,
+        "ngram": 0.5945579230347805,
+        "selected": 0.5879516931375995
+      },
+      "selected_to_native": 0.009999999999999787,
+      "ngram_to_native": 0.0033333333333332624
+    },
+    {
+      "index": 52,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.5978667912147407,
+        "ngram": 0.5945579230347805,
+        "selected": 0.5879516931375995
+      },
+      "selected_to_native": 0.009999999999999787,
+      "ngram_to_native": 0.0033333333333332624
+    },
+    {
+      "index": 53,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.2505494680801,
+        "ngram": 1.3306110265948758,
+        "selected": 1.3471649177788305
+      },
+      "selected_to_native": 0.09666666666666653,
+      "ngram_to_native": 0.08022570014976656
+    },
+    {
+      "index": 53,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.2505494680801,
+        "ngram": 1.3306110265948758,
+        "selected": 1.3471649177788305
+      },
+      "selected_to_native": 0.09666666666666653,
+      "ngram_to_native": 0.08022570014976656
+    },
+    {
+      "index": 54,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.5310100161072705,
+        "ngram": 0.5018308709796335,
+        "selected": 0.4987806433649595
+      },
+      "selected_to_native": 0.040000000000000334,
+      "ngram_to_native": 0.03666666666666707
+    },
+    {
+      "index": 54,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.5310100161072705,
+        "ngram": 0.5018308709796335,
+        "selected": 0.4987806433649595
+      },
+      "selected_to_native": 0.040000000000000334,
+      "ngram_to_native": 0.03666666666666707
+    },
+    {
+      "index": 55,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.7962944622109939,
+        "ngram": 0.7962944622109939,
+        "selected": 0.8123672986085002
+      },
+      "selected_to_native": 0.023333333333332835,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 55,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.7962944622109939,
+        "ngram": 0.7962944622109939,
+        "selected": 0.8123672986085002
+      },
+      "selected_to_native": 0.023333333333332835,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 56,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 2.299670660620517,
+        "ngram": 2.2498220048043502,
+        "selected": 2.3528460952905226
+      },
+      "selected_to_native": 0.053333333333333975,
+      "ngram_to_native": 0.05000000000000012
+    },
+    {
+      "index": 56,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 2.299670660620517,
+        "ngram": 2.2498220048043502,
+        "selected": 2.3528460952905226
+      },
+      "selected_to_native": 0.053333333333333975,
+      "ngram_to_native": 0.05000000000000012
+    },
+    {
+      "index": 57,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.4155951370500588,
+        "ngram": 1.55294646946974,
+        "selected": 1.4869842953052825
+      },
+      "selected_to_native": 0.08833297444106512,
+      "ngram_to_native": 0.14508191199503456
+    },
+    {
+      "index": 57,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.4155951370500588,
+        "ngram": 1.55294646946974,
+        "selected": 1.4869842953052825
+      },
+      "selected_to_native": 0.08833297444106512,
+      "ngram_to_native": 0.14508191199503456
+    },
+    {
+      "index": 58,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 2.3826572566699844,
+        "ngram": 2.04110764738746,
+        "selected": 2.493092071857312
+      },
+      "selected_to_native": 0.1372695019261039,
+      "ngram_to_native": 0.3501602033444051
+    },
+    {
+      "index": 58,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 2.3826572566699844,
+        "ngram": 2.04110764738746,
+        "selected": 2.493092071857312
+      },
+      "selected_to_native": 0.1372695019261039,
+      "ngram_to_native": 0.3501602033444051
+    },
+    {
+      "index": 59,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.5289109898726427,
+        "ngram": 1.8785167038555457,
+        "selected": 1.4924261583266891
+      },
+      "selected_to_native": 0.036770429580497394,
+      "ngram_to_native": 0.35333333333333333
+    },
+    {
+      "index": 59,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.5289109898726427,
+        "ngram": 1.8785167038555457,
+        "selected": 1.4924261583266891
+      },
+      "selected_to_native": 0.036770429580497394,
+      "ngram_to_native": 0.35333333333333333
+    },
+    {
+      "index": 60,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.9520117824733616,
+        "ngram": 1.958164997049793,
+        "selected": 1.9020993768506858
+      },
+      "selected_to_native": 0.05005203256980274,
+      "ngram_to_native": 0.022863912010391098
+    },
+    {
+      "index": 60,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.9520117824733616,
+        "ngram": 1.958164997049793,
+        "selected": 1.9020993768506858
+      },
+      "selected_to_native": 0.05005203256980274,
+      "ngram_to_native": 0.022863912010391098
+    },
+    {
+      "index": 61,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.5242343534666334,
+        "ngram": 1.507709107352956,
+        "selected": 1.5110333023531735
+      },
+      "selected_to_native": 0.013333333333333641,
+      "ngram_to_native": 0.0166666666666672
+    },
+    {
+      "index": 61,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 1.5242343534666334,
+        "ngram": 1.507709107352956,
+        "selected": 1.5110333023531735
+      },
+      "selected_to_native": 0.013333333333333641,
+      "ngram_to_native": 0.0166666666666672
+    },
+    {
+      "index": 62,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.45059238379822963,
+        "ngram": 0.45648069870782626,
+        "selected": 0.41652930950260686
+      },
+      "selected_to_native": 0.04408178469488951,
+      "ngram_to_native": 0.019999999999999574
+    },
+    {
+      "index": 62,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.45059238379822963,
+        "ngram": 0.45648069870782626,
+        "selected": 0.41652930950260686
+      },
+      "selected_to_native": 0.04408178469488951,
+      "ngram_to_native": 0.019999999999999574
+    },
+    {
+      "index": 63,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.30407841113728606,
+        "ngram": 0.33039037141004174,
+        "selected": 0.2691867135174531
+      },
+      "selected_to_native": 0.04166157834152054,
+      "ngram_to_native": 0.10666666666666669
+    },
+    {
+      "index": 63,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.30407841113728606,
+        "ngram": 0.33039037141004174,
+        "selected": 0.2691867135174531
+      },
+      "selected_to_native": 0.04166157834152054,
+      "ngram_to_native": 0.10666666666666669
+    },
+    {
+      "index": 64,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.45152134463263516,
+        "ngram": 0.45151593394033523,
+        "selected": 0.42824580157241476
+      },
+      "selected_to_native": 0.03333333333333292,
+      "ngram_to_native": 0.006666666666666525
+    },
+    {
+      "index": 64,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.45152134463263516,
+        "ngram": 0.45151593394033523,
+        "selected": 0.42824580157241476
+      },
+      "selected_to_native": 0.03333333333333292,
+      "ngram_to_native": 0.006666666666666525
+    },
+    {
+      "index": 65,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.13997345874419123,
+        "ngram": 0.16527103052323255,
+        "selected": 0.15233503103027346
+      },
+      "selected_to_native": 0.026287831724575432,
+      "ngram_to_native": 0.03333333333333292
+    },
+    {
+      "index": 65,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.13997345874419123,
+        "ngram": 0.16527103052323255,
+        "selected": 0.15233503103027346
+      },
+      "selected_to_native": 0.026287831724575432,
+      "ngram_to_native": 0.03333333333333292
+    },
+    {
+      "index": 66,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.24807032711368562,
+        "ngram": 0.22820031573787533,
+        "selected": 0.22156975590511502
+      },
+      "selected_to_native": 0.026666666666667282,
+      "ngram_to_native": 0.020000000000000167
+    },
+    {
+      "index": 66,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.24807032711368562,
+        "ngram": 0.22820031573787533,
+        "selected": 0.22156975590511502
+      },
+      "selected_to_native": 0.026666666666667282,
+      "ngram_to_native": 0.020000000000000167
+    },
+    {
+      "index": 67,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.7279066653809125,
+        "ngram": 0.7293325708302856,
+        "selected": 0.5206950639466297
+      },
+      "selected_to_native": 0.2111380054496916,
+      "ngram_to_native": 0.021666666666666664
+    },
+    {
+      "index": 67,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.7279066653809125,
+        "ngram": 0.7293325708302856,
+        "selected": 0.5206950639466297
+      },
+      "selected_to_native": 0.2111380054496916,
+      "ngram_to_native": 0.021666666666666664
+    },
+    {
+      "index": 68,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.36901061533913826,
+        "ngram": 0.5203424264910861,
+        "selected": 0.36901061533913826
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.15424408302718068
+    },
+    {
+      "index": 68,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.36901061533913826,
+        "ngram": 0.5203424264910861,
+        "selected": 0.36901061533913826
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.15424408302718068
+    },
+    {
+      "index": 69,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.47966035391991063,
+        "ngram": 0.47966035391991063,
+        "selected": 0.5944634893066392
+      },
+      "selected_to_native": 0.11666666666666685,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 69,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.47966035391991063,
+        "ngram": 0.47966035391991063,
+        "selected": 0.5944634893066392
+      },
+      "selected_to_native": 0.11666666666666685,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 70,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.49970003654795164,
+        "ngram": 0.4784211176255668,
+        "selected": 0.3857196709802503
+      },
+      "selected_to_native": 0.13333333333333344,
+      "ngram_to_native": 0.023333333333333428
+    },
+    {
+      "index": 70,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.49970003654795164,
+        "ngram": 0.4784211176255668,
+        "selected": 0.3857196709802503
+      },
+      "selected_to_native": 0.13333333333333344,
+      "ngram_to_native": 0.023333333333333428
+    },
+    {
+      "index": 71,
+      "repeat": 0,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.3017602645398547,
+        "ngram": 0.26346281579642855,
+        "selected": 0.2406046230336358
+      },
+      "selected_to_native": 0.12006767596944153,
+      "ngram_to_native": 0.07700908712015422
+    },
+    {
+      "index": 71,
+      "repeat": 1,
+      "scene": "scene-0655",
+      "to_label": {
+        "native": 0.3017602645398547,
+        "ngram": 0.26346281579642855,
+        "selected": 0.2406046230336358
+      },
+      "selected_to_native": 0.12006767596944153,
+      "ngram_to_native": 0.07700908712015422
+    },
+    {
+      "index": 72,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.6006145005358033,
+        "ngram": 0.5903082725867961,
+        "selected": 0.24813608788046687
+      },
+      "selected_to_native": 0.3733333333333335,
+      "ngram_to_native": 0.0233333333333335
+    },
+    {
+      "index": 72,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.6006145005358033,
+        "ngram": 0.5903082725867961,
+        "selected": 0.24813608788046687
+      },
+      "selected_to_native": 0.3733333333333335,
+      "ngram_to_native": 0.0233333333333335
+    },
+    {
+      "index": 73,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 73,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 74,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.7468400140313275,
+        "ngram": 0.7977076517349118,
+        "selected": 0.7413099387425779
+      },
+      "selected_to_native": 0.036925824035672156,
+      "ngram_to_native": 0.105
+    },
+    {
+      "index": 74,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.7468400140313275,
+        "ngram": 0.7977076517349118,
+        "selected": 0.7413099387425779
+      },
+      "selected_to_native": 0.036925824035672156,
+      "ngram_to_native": 0.105
+    },
+    {
+      "index": 75,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.07525079985741298,
+        "ngram": 0.06829942045006202,
+        "selected": 0.07030076127347015
+      },
+      "selected_to_native": 0.00833333333333334,
+      "ngram_to_native": 0.013333333333333345
+    },
+    {
+      "index": 75,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.07525079985741298,
+        "ngram": 0.06829942045006202,
+        "selected": 0.07030076127347015
+      },
+      "selected_to_native": 0.00833333333333334,
+      "ngram_to_native": 0.013333333333333345
+    },
+    {
+      "index": 76,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 76,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 77,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 77,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 78,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.1907369921376841,
+        "ngram": 0.14087260773909605,
+        "selected": 0.4780767981148083
+      },
+      "selected_to_native": 0.3968559887876521,
+      "ngram_to_native": 0.05861950831365958
+    },
+    {
+      "index": 78,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.1907369921376841,
+        "ngram": 0.14087260773909605,
+        "selected": 0.4780767981148083
+      },
+      "selected_to_native": 0.3968559887876521,
+      "ngram_to_native": 0.05861950831365958
+    },
+    {
+      "index": 79,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.598213289809901,
+        "ngram": 0.5883756064390121,
+        "selected": 0.620130439382348
+      },
+      "selected_to_native": 0.029999999999999732,
+      "ngram_to_native": 0.016666666666666313
+    },
+    {
+      "index": 79,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.598213289809901,
+        "ngram": 0.5883756064390121,
+        "selected": 0.620130439382348
+      },
+      "selected_to_native": 0.029999999999999732,
+      "ngram_to_native": 0.016666666666666313
+    },
+    {
+      "index": 80,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.9157310898460757,
+        "ngram": 0.9896390708621925,
+        "selected": 1.0285240333703962
+      },
+      "selected_to_native": 0.11666666666666685,
+      "ngram_to_native": 0.0766666666666671
+    },
+    {
+      "index": 80,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.9157310898460757,
+        "ngram": 0.9896390708621925,
+        "selected": 1.0285240333703962
+      },
+      "selected_to_native": 0.11666666666666685,
+      "ngram_to_native": 0.0766666666666671
+    },
+    {
+      "index": 81,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.8938579647892552,
+        "ngram": 0.8244947020209035,
+        "selected": 1.0522205649199194
+      },
+      "selected_to_native": 0.1671106637798163,
+      "ngram_to_native": 0.0733333333333331
+    },
+    {
+      "index": 81,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.8938579647892552,
+        "ngram": 0.8244947020209035,
+        "selected": 1.0522205649199194
+      },
+      "selected_to_native": 0.1671106637798163,
+      "ngram_to_native": 0.0733333333333331
+    },
+    {
+      "index": 82,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.3809453960096103,
+        "ngram": 0.37637448978257204,
+        "selected": 0.3767761463034823
+      },
+      "selected_to_native": 0.10369088270369282,
+      "ngram_to_native": 0.12336537277085914
+    },
+    {
+      "index": 82,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.3809453960096103,
+        "ngram": 0.37637448978257204,
+        "selected": 0.3767761463034823
+      },
+      "selected_to_native": 0.10369088270369282,
+      "ngram_to_native": 0.12336537277085914
+    },
+    {
+      "index": 83,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.35743084201976494,
+        "ngram": 0.4702944840523837,
+        "selected": 0.24577216072626004
+      },
+      "selected_to_native": 0.11680531526264101,
+      "ngram_to_native": 0.11561478502987192
+    },
+    {
+      "index": 83,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.35743084201976494,
+        "ngram": 0.4702944840523837,
+        "selected": 0.24577216072626004
+      },
+      "selected_to_native": 0.11680531526264101,
+      "ngram_to_native": 0.11561478502987192
+    },
+    {
+      "index": 84,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.20440280275888345,
+        "ngram": 0.23272086686245433,
+        "selected": 0.19762725207007048
+      },
+      "selected_to_native": 0.028240453183332032,
+      "ngram_to_native": 0.029999999999999954
+    },
+    {
+      "index": 84,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.20440280275888345,
+        "ngram": 0.23272086686245433,
+        "selected": 0.19762725207007048
+      },
+      "selected_to_native": 0.028240453183332032,
+      "ngram_to_native": 0.029999999999999954
+    },
+    {
+      "index": 85,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.4202781468864571,
+        "ngram": 0.3919436924583667,
+        "selected": 0.3637145363874881
+      },
+      "selected_to_native": 0.056726114746030384,
+      "ngram_to_native": 0.038333333333333365
+    },
+    {
+      "index": 85,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.4202781468864571,
+        "ngram": 0.3919436924583667,
+        "selected": 0.3637145363874881
+      },
+      "selected_to_native": 0.056726114746030384,
+      "ngram_to_native": 0.038333333333333365
+    },
+    {
+      "index": 86,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.3428581210165753,
+        "ngram": 0.3085306585961759,
+        "selected": 0.29839036493055693
+      },
+      "selected_to_native": 0.056712927295533073,
+      "ngram_to_native": 0.04666666666666641
+    },
+    {
+      "index": 86,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.3428581210165753,
+        "ngram": 0.3085306585961759,
+        "selected": 0.29839036493055693
+      },
+      "selected_to_native": 0.056712927295533073,
+      "ngram_to_native": 0.04666666666666641
+    },
+    {
+      "index": 87,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.27742902014354676,
+        "ngram": 0.20986182035787607,
+        "selected": 0.2424700704985471
+      },
+      "selected_to_native": 0.0366666666666667,
+      "ngram_to_native": 0.06999999999999991
+    },
+    {
+      "index": 87,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.27742902014354676,
+        "ngram": 0.20986182035787607,
+        "selected": 0.2424700704985471
+      },
+      "selected_to_native": 0.0366666666666667,
+      "ngram_to_native": 0.06999999999999991
+    },
+    {
+      "index": 88,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.11890246337652823,
+        "ngram": 0.08175500809592033,
+        "selected": 0.11742940157298636
+      },
+      "selected_to_native": 0.16515552112096515,
+      "ngram_to_native": 0.085
+    },
+    {
+      "index": 88,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.11890246337652823,
+        "ngram": 0.08175500809592033,
+        "selected": 0.11742940157298636
+      },
+      "selected_to_native": 0.16515552112096515,
+      "ngram_to_native": 0.085
+    },
+    {
+      "index": 89,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.16517800261376203,
+        "ngram": 0.17153097543415036,
+        "selected": 0.14110562800043594
+      },
+      "selected_to_native": 0.2807814971860702,
+      "ngram_to_native": 0.006666666666666672
+    },
+    {
+      "index": 89,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.16517800261376203,
+        "ngram": 0.17153097543415036,
+        "selected": 0.14110562800043594
+      },
+      "selected_to_native": 0.2807814971860702,
+      "ngram_to_native": 0.006666666666666672
+    },
+    {
+      "index": 90,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.23091199858896755,
+        "ngram": 0.19102418246160957,
+        "selected": 0.20191549345186016
+      },
+      "selected_to_native": 0.031214150799950744,
+      "ngram_to_native": 0.040000000000000036
+    },
+    {
+      "index": 90,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.23091199858896755,
+        "ngram": 0.19102418246160957,
+        "selected": 0.20191549345186016
+      },
+      "selected_to_native": 0.031214150799950744,
+      "ngram_to_native": 0.040000000000000036
+    },
+    {
+      "index": 91,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.10555840960193348,
+        "ngram": 0.10675849947952026,
+        "selected": 0.11876003708196224
+      },
+      "selected_to_native": 0.013333333333333308,
+      "ngram_to_native": 0.0066666666666666706
+    },
+    {
+      "index": 91,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.10555840960193348,
+        "ngram": 0.10675849947952026,
+        "selected": 0.11876003708196224
+      },
+      "selected_to_native": 0.013333333333333308,
+      "ngram_to_native": 0.0066666666666666706
+    },
+    {
+      "index": 92,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.08175575547083908,
+        "ngram": 0.08175575547083908,
+        "selected": 0.11666666666666667
+      },
+      "selected_to_native": 0.0404128623718596,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 92,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.08175575547083908,
+        "ngram": 0.08175575547083908,
+        "selected": 0.11666666666666667
+      },
+      "selected_to_native": 0.0404128623718596,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 93,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.04096768435263784,
+        "ngram": 0.04096768435263784,
+        "selected": 0.04096768435263784
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 93,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.04096768435263784,
+        "ngram": 0.04096768435263784,
+        "selected": 0.04096768435263784
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 94,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.013451779686442457,
+        "ngram": 0.013451779686442457,
+        "selected": 0.013451779686442457
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 94,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.013451779686442457,
+        "ngram": 0.013451779686442457,
+        "selected": 0.013451779686442457
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 95,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.012761423749153967
+      },
+      "selected_to_native": 0.012761423749153967,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 95,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.012761423749153967
+      },
+      "selected_to_native": 0.012761423749153967,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 96,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 96,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 97,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 97,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 98,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 98,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 99,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 99,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 100,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 100,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 101,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 101,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 102,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 102,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 103,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 103,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 104,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 104,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 105,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 105,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 106,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 106,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 107,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 107,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 108,
+      "repeat": 0,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 108,
+      "repeat": 1,
+      "scene": "scene-0757",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 109,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.4044528533279306,
+        "ngram": 0.4044528533279306,
+        "selected": 0.40030405837974137
+      },
+      "selected_to_native": 0.01,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 109,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.4044528533279306,
+        "ngram": 0.4044528533279306,
+        "selected": 0.40030405837974137
+      },
+      "selected_to_native": 0.01,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 110,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0311564536619829,
+        "ngram": 0.03598573669343904,
+        "selected": 0.055921958767338874
+      },
+      "selected_to_native": 0.0869630284197791,
+      "ngram_to_native": 0.0049999999999999975
+    },
+    {
+      "index": 110,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0311564536619829,
+        "ngram": 0.03598573669343904,
+        "selected": 0.055921958767338874
+      },
+      "selected_to_native": 0.0869630284197791,
+      "ngram_to_native": 0.0049999999999999975
+    },
+    {
+      "index": 111,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.8464648384581549,
+        "ngram": 0.8369039874837706,
+        "selected": 0.7931401444836883
+      },
+      "selected_to_native": 0.06044724563022337,
+      "ngram_to_native": 0.04999999999999997
+    },
+    {
+      "index": 111,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.8464648384581549,
+        "ngram": 0.8369039874837706,
+        "selected": 0.7931401444836883
+      },
+      "selected_to_native": 0.06044724563022337,
+      "ngram_to_native": 0.04999999999999997
+    },
+    {
+      "index": 112,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.025275875100994064,
+        "ngram": 0.025275875100994064,
+        "selected": 0.02728219479475497
+      },
+      "selected_to_native": 0.0033333333333333335,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 112,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.025275875100994064,
+        "ngram": 0.025275875100994064,
+        "selected": 0.02728219479475497
+      },
+      "selected_to_native": 0.0033333333333333335,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 113,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.795996891710589,
+        "ngram": 0.795996891710589,
+        "selected": 0.795996891710589
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 113,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.795996891710589,
+        "ngram": 0.795996891710589,
+        "selected": 0.795996891710589
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 114,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 1.4005048458080749,
+        "ngram": 1.4005048458080749,
+        "selected": 1.4005048458080749
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 114,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 1.4005048458080749,
+        "ngram": 1.4005048458080749,
+        "selected": 1.4005048458080749
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 115,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.11175502360542725,
+        "ngram": 0.11175502360542725,
+        "selected": 0.11832554021457022
+      },
+      "selected_to_native": 0.006666666666666672,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 115,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.11175502360542725,
+        "ngram": 0.11175502360542725,
+        "selected": 0.11832554021457022
+      },
+      "selected_to_native": 0.006666666666666672,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 116,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.37380863301248507,
+        "ngram": 0.39043656074361127,
+        "selected": 0.26890012954338915
+      },
+      "selected_to_native": 0.11013934332117592,
+      "ngram_to_native": 0.0300000000000001
+    },
+    {
+      "index": 116,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.37380863301248507,
+        "ngram": 0.39043656074361127,
+        "selected": 0.26890012954338915
+      },
+      "selected_to_native": 0.11013934332117592,
+      "ngram_to_native": 0.0300000000000001
+    },
+    {
+      "index": 117,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.27819982710773145,
+        "ngram": 0.27819982710773145,
+        "selected": 0.2616645423699196
+      },
+      "selected_to_native": 0.016666666666666607,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 117,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.27819982710773145,
+        "ngram": 0.27819982710773145,
+        "selected": 0.2616645423699196
+      },
+      "selected_to_native": 0.016666666666666607,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 118,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6239149993250789,
+        "ngram": 0.4996817203619873,
+        "selected": 0.6392638641461058
+      },
+      "selected_to_native": 0.023726779962499604,
+      "ngram_to_native": 0.1334659950513025
+    },
+    {
+      "index": 118,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6239149993250789,
+        "ngram": 0.4996817203619873,
+        "selected": 0.6392638641461058
+      },
+      "selected_to_native": 0.023726779962499604,
+      "ngram_to_native": 0.1334659950513025
+    },
+    {
+      "index": 119,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.9246556649720246,
+        "ngram": 0.9787400222254671,
+        "selected": 0.9270777674751354
+      },
+      "selected_to_native": 0.030000000000000027,
+      "ngram_to_native": 0.05666666666666679
+    },
+    {
+      "index": 119,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.9246556649720246,
+        "ngram": 0.9787400222254671,
+        "selected": 0.9270777674751354
+      },
+      "selected_to_native": 0.030000000000000027,
+      "ngram_to_native": 0.05666666666666679
+    },
+    {
+      "index": 120,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6092214842975776,
+        "ngram": 0.5841855718622511,
+        "selected": 0.6566317373104396
+      },
+      "selected_to_native": 0.06666666666666658,
+      "ngram_to_native": 0.04666666666666678
+    },
+    {
+      "index": 120,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6092214842975776,
+        "ngram": 0.5841855718622511,
+        "selected": 0.6566317373104396
+      },
+      "selected_to_native": 0.06666666666666658,
+      "ngram_to_native": 0.04666666666666678
+    },
+    {
+      "index": 121,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 1.019010273323371,
+        "ngram": 1.046736922774276,
+        "selected": 0.8709628155996656
+      },
+      "selected_to_native": 0.22185885879525696,
+      "ngram_to_native": 0.03166666666666668
+    },
+    {
+      "index": 121,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 1.019010273323371,
+        "ngram": 1.046736922774276,
+        "selected": 0.8709628155996656
+      },
+      "selected_to_native": 0.22185885879525696,
+      "ngram_to_native": 0.03166666666666668
+    },
+    {
+      "index": 122,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 1.3109129103699504,
+        "ngram": 1.3673219663781009,
+        "selected": 1.545215453991703
+      },
+      "selected_to_native": 0.24089818878354585,
+      "ngram_to_native": 0.06483907024317355
+    },
+    {
+      "index": 122,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 1.3109129103699504,
+        "ngram": 1.3673219663781009,
+        "selected": 1.545215453991703
+      },
+      "selected_to_native": 0.24089818878354585,
+      "ngram_to_native": 0.06483907024317355
+    },
+    {
+      "index": 123,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 1.6416263397743682,
+        "ngram": 1.3906895996997406,
+        "selected": 1.5754993921828877
+      },
+      "selected_to_native": 0.08477752695628062,
+      "ngram_to_native": 0.31023689270621835
+    },
+    {
+      "index": 123,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 1.6416263397743682,
+        "ngram": 1.3906895996997406,
+        "selected": 1.5754993921828877
+      },
+      "selected_to_native": 0.08477752695628062,
+      "ngram_to_native": 0.31023689270621835
+    },
+    {
+      "index": 124,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6934162819376253,
+        "ngram": 1.0639670207857448,
+        "selected": 0.6932006608324655
+      },
+      "selected_to_native": 0.07229581270700057,
+      "ngram_to_native": 0.5369214876338467
+    },
+    {
+      "index": 124,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6934162819376253,
+        "ngram": 1.0639670207857448,
+        "selected": 0.6932006608324655
+      },
+      "selected_to_native": 0.07229581270700057,
+      "ngram_to_native": 0.5369214876338467
+    },
+    {
+      "index": 125,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6491945584568012,
+        "ngram": 0.7982518064269452,
+        "selected": 0.7097388594077764
+      },
+      "selected_to_native": 0.1494171500762092,
+      "ngram_to_native": 0.1524010459863599
+    },
+    {
+      "index": 125,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6491945584568012,
+        "ngram": 0.7982518064269452,
+        "selected": 0.7097388594077764
+      },
+      "selected_to_native": 0.1494171500762092,
+      "ngram_to_native": 0.1524010459863599
+    },
+    {
+      "index": 126,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6051500285167987,
+        "ngram": 0.5266353038768531,
+        "selected": 0.33367223012086794
+      },
+      "selected_to_native": 0.47050486856818147,
+      "ngram_to_native": 0.10630765229428799
+    },
+    {
+      "index": 126,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6051500285167987,
+        "ngram": 0.5266353038768531,
+        "selected": 0.33367223012086794
+      },
+      "selected_to_native": 0.47050486856818147,
+      "ngram_to_native": 0.10630765229428799
+    },
+    {
+      "index": 127,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.3065419652073657,
+        "ngram": 0.41385914299666543,
+        "selected": 0.4941186946718958
+      },
+      "selected_to_native": 0.24460247035637553,
+      "ngram_to_native": 0.2029795231307411
+    },
+    {
+      "index": 127,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.3065419652073657,
+        "ngram": 0.41385914299666543,
+        "selected": 0.4941186946718958
+      },
+      "selected_to_native": 0.24460247035637553,
+      "ngram_to_native": 0.2029795231307411
+    },
+    {
+      "index": 128,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.8327349618790381,
+        "ngram": 0.7995740702964143,
+        "selected": 0.8466275718084186
+      },
+      "selected_to_native": 0.09092349325686008,
+      "ngram_to_native": 0.03521800632533744
+    },
+    {
+      "index": 128,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.8327349618790381,
+        "ngram": 0.7995740702964143,
+        "selected": 0.8466275718084186
+      },
+      "selected_to_native": 0.09092349325686008,
+      "ngram_to_native": 0.03521800632533744
+    },
+    {
+      "index": 129,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6407679571904058,
+        "ngram": 0.6820535835014684,
+        "selected": 0.6269757180169578
+      },
+      "selected_to_native": 0.08515120339062421,
+      "ngram_to_native": 0.04366339837864287
+    },
+    {
+      "index": 129,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.6407679571904058,
+        "ngram": 0.6820535835014684,
+        "selected": 0.6269757180169578
+      },
+      "selected_to_native": 0.08515120339062421,
+      "ngram_to_native": 0.04366339837864287
+    },
+    {
+      "index": 130,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.48201379233965486,
+        "ngram": 0.4721164872052135,
+        "selected": 0.2918208481499026
+      },
+      "selected_to_native": 0.1966666666666664,
+      "ngram_to_native": 0.016666666666666902
+    },
+    {
+      "index": 130,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.48201379233965486,
+        "ngram": 0.4721164872052135,
+        "selected": 0.2918208481499026
+      },
+      "selected_to_native": 0.1966666666666664,
+      "ngram_to_native": 0.016666666666666902
+    },
+    {
+      "index": 131,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.3178176818948037,
+        "ngram": 0.2948539739020641,
+        "selected": 0.3605061009702685
+      },
+      "selected_to_native": 0.22999999999999984,
+      "ngram_to_native": 0.033743685418725515
+    },
+    {
+      "index": 131,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.3178176818948037,
+        "ngram": 0.2948539739020641,
+        "selected": 0.3605061009702685
+      },
+      "selected_to_native": 0.22999999999999984,
+      "ngram_to_native": 0.033743685418725515
+    },
+    {
+      "index": 132,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.2525981486406005,
+        "ngram": 0.26459273218290663,
+        "selected": 0.14065941255335837
+      },
+      "selected_to_native": 0.17666666666666675,
+      "ngram_to_native": 0.013333333333333641
+    },
+    {
+      "index": 132,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.2525981486406005,
+        "ngram": 0.26459273218290663,
+        "selected": 0.14065941255335837
+      },
+      "selected_to_native": 0.17666666666666675,
+      "ngram_to_native": 0.013333333333333641
+    },
+    {
+      "index": 133,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.27251255259474455,
+        "ngram": 0.2847057116087167,
+        "selected": 0.2722213175697749
+      },
+      "selected_to_native": 0.0033333333333332624,
+      "ngram_to_native": 0.075231985036012
+    },
+    {
+      "index": 133,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.27251255259474455,
+        "ngram": 0.2847057116087167,
+        "selected": 0.2722213175697749
+      },
+      "selected_to_native": 0.0033333333333332624,
+      "ngram_to_native": 0.075231985036012
+    },
+    {
+      "index": 134,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.5787982695005511,
+        "ngram": 0.7264026860648559,
+        "selected": 0.5769826095240259
+      },
+      "selected_to_native": 0.019714045207910265,
+      "ngram_to_native": 0.15288866892870626
+    },
+    {
+      "index": 134,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.5787982695005511,
+        "ngram": 0.7264026860648559,
+        "selected": 0.5769826095240259
+      },
+      "selected_to_native": 0.019714045207910265,
+      "ngram_to_native": 0.15288866892870626
+    },
+    {
+      "index": 135,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.5282248257726089,
+        "ngram": 0.5348862439208063,
+        "selected": 0.5086422581682359
+      },
+      "selected_to_native": 0.020000000000000462,
+      "ngram_to_native": 0.006666666666666525
+    },
+    {
+      "index": 135,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.5282248257726089,
+        "ngram": 0.5348862439208063,
+        "selected": 0.5086422581682359
+      },
+      "selected_to_native": 0.020000000000000462,
+      "ngram_to_native": 0.006666666666666525
+    },
+    {
+      "index": 136,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.46164224051063335,
+        "ngram": 0.37726760314513363,
+        "selected": 0.3739736929442768
+      },
+      "selected_to_native": 0.09666666666666639,
+      "ngram_to_native": 0.09333333333333312
+    },
+    {
+      "index": 136,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.46164224051063335,
+        "ngram": 0.37726760314513363,
+        "selected": 0.3739736929442768
+      },
+      "selected_to_native": 0.09666666666666639,
+      "ngram_to_native": 0.09333333333333312
+    },
+    {
+      "index": 137,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.5986261913218635,
+        "ngram": 0.6085412930126908,
+        "selected": 0.4760608596420679
+      },
+      "selected_to_native": 0.12666666666666604,
+      "ngram_to_native": 0.009999999999999787
+    },
+    {
+      "index": 137,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.5986261913218635,
+        "ngram": 0.6085412930126908,
+        "selected": 0.4760608596420679
+      },
+      "selected_to_native": 0.12666666666666604,
+      "ngram_to_native": 0.009999999999999787
+    },
+    {
+      "index": 138,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.4958036051437664,
+        "ngram": 0.618622320519808,
+        "selected": 0.5157497807662453
+      },
+      "selected_to_native": 0.019999999999999574,
+      "ngram_to_native": 0.12333333333333336
+    },
+    {
+      "index": 138,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.4958036051437664,
+        "ngram": 0.618622320519808,
+        "selected": 0.5157497807662453
+      },
+      "selected_to_native": 0.019999999999999574,
+      "ngram_to_native": 0.12333333333333336
+    },
+    {
+      "index": 139,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.42011904754332746,
+        "ngram": 0.4931733482744313,
+        "selected": 0.2821718533351014
+      },
+      "selected_to_native": 0.13999999999999999,
+      "ngram_to_native": 0.07333333333333296
+    },
+    {
+      "index": 139,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.42011904754332746,
+        "ngram": 0.4931733482744313,
+        "selected": 0.2821718533351014
+      },
+      "selected_to_native": 0.13999999999999999,
+      "ngram_to_native": 0.07333333333333296
+    },
+    {
+      "index": 140,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.736620017067047,
+        "ngram": 0.7804286801565019,
+        "selected": 0.5905810399785197
+      },
+      "selected_to_native": 0.1550328408528162,
+      "ngram_to_native": 0.051142166943034695
+    },
+    {
+      "index": 140,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.736620017067047,
+        "ngram": 0.7804286801565019,
+        "selected": 0.5905810399785197
+      },
+      "selected_to_native": 0.1550328408528162,
+      "ngram_to_native": 0.051142166943034695
+    },
+    {
+      "index": 141,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.495985223970128,
+        "ngram": 0.512602365412782,
+        "selected": 0.4859392118993302
+      },
+      "selected_to_native": 0.025894385095409117,
+      "ngram_to_native": 0.016666666666666902
+    },
+    {
+      "index": 141,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.495985223970128,
+        "ngram": 0.512602365412782,
+        "selected": 0.4859392118993302
+      },
+      "selected_to_native": 0.025894385095409117,
+      "ngram_to_native": 0.016666666666666902
+    },
+    {
+      "index": 142,
+      "repeat": 0,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.0699038207751328,
+        "ngram": 0.4509238840912555,
+        "selected": 0.13349681215089632
+      },
+      "selected_to_native": 0.0801631841648932,
+      "ngram_to_native": 0.3999999999999986
+    },
+    {
+      "index": 142,
+      "repeat": 1,
+      "scene": "scene-1094",
+      "to_label": {
+        "native": 0.0699038207751328,
+        "ngram": 0.4509238840912555,
+        "selected": 0.13349681215089632
+      },
+      "selected_to_native": 0.0801631841648932,
+      "ngram_to_native": 0.3999999999999986
+    },
+    {
+      "index": 143,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 143,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 144,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 144,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 145,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 145,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 146,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0023570226039551583,
+        "ngram": 0.0023570226039551583,
+        "selected": 0.0023570226039551583
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 146,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0023570226039551583,
+        "ngram": 0.0023570226039551583,
+        "selected": 0.0023570226039551583
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 147,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.010855388459943134,
+        "ngram": 0.010855388459943134,
+        "selected": 0.010855388459943134
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 147,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.010855388459943134,
+        "ngram": 0.010855388459943134,
+        "selected": 0.010855388459943134
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 148,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.020993326010440166,
+        "ngram": 0.020993326010440166,
+        "selected": 0.020993326010440166
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 148,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.020993326010440166,
+        "ngram": 0.020993326010440166,
+        "selected": 0.020993326010440166
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 149,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.03044090762364871,
+        "ngram": 0.03044090762364871,
+        "selected": 0.03044090762364871
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 149,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.03044090762364871,
+        "ngram": 0.03044090762364871,
+        "selected": 0.03044090762364871
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 150,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.04098183315754331,
+        "ngram": 0.04098183315754331,
+        "selected": 0.04098183315754331
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 150,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.04098183315754331,
+        "ngram": 0.04098183315754331,
+        "selected": 0.04098183315754331
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 151,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.05640970057823502,
+        "ngram": 0.05640970057823502,
+        "selected": 0.05640970057823502
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 151,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.05640970057823502,
+        "ngram": 0.05640970057823502,
+        "selected": 0.05640970057823502
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 152,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.019120226591665967,
+        "ngram": 0.019120226591665967,
+        "selected": 0.019120226591665967
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 152,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.019120226591665967,
+        "ngram": 0.019120226591665967,
+        "selected": 0.019120226591665967
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 153,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.052746895788254484,
+        "ngram": 0.052746895788254484,
+        "selected": 0.052746895788254484
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 153,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.052746895788254484,
+        "ngram": 0.052746895788254484,
+        "selected": 0.052746895788254484
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 154,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.07490866002288507,
+        "ngram": 0.07490866002288507,
+        "selected": 0.07490866002288507
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 154,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.07490866002288507,
+        "ngram": 0.07490866002288507,
+        "selected": 0.07490866002288507
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 155,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.10012990327358767,
+        "ngram": 0.10078228451665178,
+        "selected": 0.10078228451665178
+      },
+      "selected_to_native": 0.0033333333333333335,
+      "ngram_to_native": 0.0033333333333333335
+    },
+    {
+      "index": 155,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.10012990327358767,
+        "ngram": 0.10078228451665178,
+        "selected": 0.10078228451665178
+      },
+      "selected_to_native": 0.0033333333333333335,
+      "ngram_to_native": 0.0033333333333333335
+    },
+    {
+      "index": 156,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.16461848904654452,
+        "ngram": 0.16461848904654452,
+        "selected": 0.16461848904654452
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 156,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.16461848904654452,
+        "ngram": 0.16461848904654452,
+        "selected": 0.16461848904654452
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 157,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.14982881741548712,
+        "ngram": 0.14982881741548712,
+        "selected": 0.14313979378531735
+      },
+      "selected_to_native": 0.011666666666666652,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 157,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.14982881741548712,
+        "ngram": 0.14982881741548712,
+        "selected": 0.14313979378531735
+      },
+      "selected_to_native": 0.011666666666666652,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 158,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.2684983149296733,
+        "ngram": 0.2684983149296733,
+        "selected": 0.2684983149296733
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 158,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.2684983149296733,
+        "ngram": 0.2684983149296733,
+        "selected": 0.2684983149296733
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 159,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.5379193575557448,
+        "ngram": 0.5379193575557448,
+        "selected": 0.5379193575557448
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 159,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.5379193575557448,
+        "ngram": 0.5379193575557448,
+        "selected": 0.5379193575557448
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 160,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.15970414701226485,
+        "ngram": 0.2397401073763311,
+        "selected": 0.31216305147501106
+      },
+      "selected_to_native": 0.30613006229514955,
+      "ngram_to_native": 0.1693648927474251
+    },
+    {
+      "index": 160,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.15970414701226485,
+        "ngram": 0.2397401073763311,
+        "selected": 0.31216305147501106
+      },
+      "selected_to_native": 0.30613006229514955,
+      "ngram_to_native": 0.1693648927474251
+    },
+    {
+      "index": 161,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.11976308865976425,
+        "ngram": 0.11976308865976425,
+        "selected": 0.11976308865976425
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 161,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.11976308865976425,
+        "ngram": 0.11976308865976425,
+        "selected": 0.11976308865976425
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 162,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.038362411137455324,
+        "ngram": 0.03173727566677735,
+        "selected": 0.038362411137455324
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.008333333333333333
+    },
+    {
+      "index": 162,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.038362411137455324,
+        "ngram": 0.03173727566677735,
+        "selected": 0.038362411137455324
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.008333333333333333
+    },
+    {
+      "index": 163,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0110947570824873,
+        "ngram": 0.0110947570824873,
+        "selected": 0.019907119849998597
+      },
+      "selected_to_native": 0.01,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 163,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0110947570824873,
+        "ngram": 0.0110947570824873,
+        "selected": 0.019907119849998597
+      },
+      "selected_to_native": 0.01,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 164,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.009714045207910317,
+        "ngram": 0.009714045207910317,
+        "selected": 0.009714045207910317
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 164,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.009714045207910317,
+        "ngram": 0.009714045207910317,
+        "selected": 0.009714045207910317
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 165,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 165,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 166,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 166,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 167,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 167,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 168,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 168,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 169,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 169,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 170,
+      "repeat": 0,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    },
+    {
+      "index": 170,
+      "repeat": 1,
+      "scene": "scene-1100",
+      "to_label": {
+        "native": 0.0,
+        "ngram": 0.0,
+        "selected": 0.0
+      },
+      "selected_to_native": 0.0,
+      "ngram_to_native": 0.0
+    }
+  ],
+  "process_s": 1480.343873500824,
+  "freeze_sha256": "6bcd6257fdee703be34d4d0c9b7d36601c364a666ce130c6ce668dbc78717c01",
+  "scope": "unique-image canonical requests; cache cleared before each block, native within-block caching enabled; excludes upstream CPU preparation"
+}

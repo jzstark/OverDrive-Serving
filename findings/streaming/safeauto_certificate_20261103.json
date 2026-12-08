@@ -1,0 +1,61 @@
+{
+  "population": 456,
+  "n": 119,
+  "failures": 4,
+  "upper_count": 31,
+  "upper_risk": 0.06798245614035088,
+  "confidence": 0.95,
+  "alpha": 0.025,
+  "qualified": false,
+  "reproducible": true,
+  "scope": "uniform over fixed one-request-per-unused-target-group finite pool; deterministic seed 3010+id",
+  "paired_requests": 238,
+  "paired_answers": 714,
+  "mean_ms": {
+    "native": 1883.7776316890756,
+    "reuse": 1223.0918048697479
+  },
+  "process_wall_s": 772.1703133583069,
+  "freeze_sha256": "cc1fb15fc0624c12269ce9ce3c0d36725e766fb7d004c6a6f45dead448a0327b",
+  "budget_curve": [
+    {
+      "alpha": 0.01,
+      "qualified": false
+    },
+    {
+      "alpha": 0.025,
+      "qualified": false
+    },
+    {
+      "alpha": 0.05,
+      "qualified": false
+    }
+  ],
+  "answer_differences": [
+    {
+      "id": "16188",
+      "question": 3,
+      "native": "Speed: 01.110 Course: 00.000",
+      "reuse": "Speed: 01.000 Course: 00.000"
+    },
+    {
+      "id": "8224",
+      "question": 3,
+      "native": "Speed: 12.830 Course: 00.000",
+      "reuse": "Speed: 12.870 Course: 00.000"
+    },
+    {
+      "id": "14169",
+      "question": 3,
+      "native": "Speed: 12.770 Course: 00.000",
+      "reuse": "Speed: 13.170 Course: 00.000"
+    },
+    {
+      "id": "12789",
+      "question": 3,
+      "native": "Speed: 02.310 Course: 00.000",
+      "reuse": "Speed: 02.370 Course: 00.000"
+    }
+  ],
+  "exact_answers_per_repeat": 353
+}

@@ -1,0 +1,156 @@
+{
+  "source": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_binding",
+  "reference": "/home/stark/Code/OverDrive/runs/streaming/agent_search_v3_authorized_20261103/minddrive_reference/records.json",
+  "evaluation": {
+    "mounts": [
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/native/upstream",
+        "/opt/MindDrive",
+        false
+      ],
+      [
+        "/home/stark/Code/overdrive_upstream/MindDrive/ckpts",
+        "/opt/MindDrive/ckpts",
+        false
+      ],
+      [
+        "/home/stark/Code/overdrive_upstream/MindDrive/Bench2DriveZoo/ckpts",
+        "/opt/MindDrive/Bench2DriveZoo/ckpts",
+        false
+      ],
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/native/upstream/team_code",
+        "/opt/MindDrive/Bench2DriveZoo/team_code",
+        false
+      ],
+      [
+        "/home/stark/Code/overdrive_upstream/Bench2Drive",
+        "/opt/Bench2Drive",
+        false
+      ],
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_artifact/worker.py",
+        "/evaluator/agent_minddrive_evaluate.py",
+        false
+      ],
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/extensions/mmcv/_ext.cpython-38-x86_64-linux-gnu.so",
+        "/opt/MindDrive/mmcv/_ext.cpython-38-x86_64-linux-gnu.so",
+        false
+      ],
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/extensions/mmcv/ops/roiaware_pool3d/roiaware_pool3d_ext.cpython-38-x86_64-linux-gnu.so",
+        "/opt/MindDrive/mmcv/ops/roiaware_pool3d/roiaware_pool3d_ext.cpython-38-x86_64-linux-gnu.so",
+        false
+      ],
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/extensions/mmcv/ops/iou3d_det/iou3d_cuda.cpython-38-x86_64-linux-gnu.so",
+        "/opt/MindDrive/mmcv/ops/iou3d_det/iou3d_cuda.cpython-38-x86_64-linux-gnu.so",
+        false
+      ],
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/inputs",
+        "/inputs",
+        false
+      ],
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/inputs/requests.json",
+        "/requests.json",
+        false
+      ],
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/source_minddrive/scripts/streaming/agent_phase_profile.py",
+        "/evaluator/agent_phase_profile.py",
+        false
+      ],
+      [
+        "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/minddrive_numeric_evaluator.py",
+        "/evaluator/reference_evaluator.py",
+        false
+      ]
+    ],
+    "cwd": "/opt/MindDrive",
+    "env": {
+      "PATH": "/opt/conda/envs/md/bin:/usr/bin:/bin",
+      "HOME": "/tmp",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "XDG_CACHE_HOME": "/tmp/cache",
+      "HF_HOME": "/tmp/hf",
+      "TRANSFORMERS_OFFLINE": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TOKENIZERS_PARALLELISM": "false",
+      "TORCHINDUCTOR_CACHE_DIR": "/tmp/inductor",
+      "TRITON_CACHE_DIR": "/tmp/triton",
+      "TORCH_HOME": "/tmp/torch",
+      "MPLCONFIGDIR": "/tmp/mpl",
+      "PYTHONPATH": "/work:/opt/MindDrive:/opt/Bench2Drive/leaderboard:/opt/Bench2Drive/scenario_runner:/opt/carla_pythonapi:/evaluator"
+    },
+    "image": "sha256:aca1f8a96784eebe30d25f767bcafcb64bee6d1f83e3f209b8672cc99b9fc159",
+    "audit_tools": "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/audit",
+    "hidden_dirs": [
+      "/opt/OverDrive",
+      "/root",
+      "/home"
+    ],
+    "gpu": true,
+    "timeout": 840,
+    "command": [
+      "/opt/conda/envs/md/bin/python",
+      "/evaluator/agent_minddrive_evaluate.py",
+      "--program",
+      "/work/program.py",
+      "--requests",
+      "/requests.json",
+      "--out",
+      "/out/records.json"
+    ]
+  },
+  "phase_costs": {
+    "stages": {
+      "pipeline_preparation": {
+        "calls": 12,
+        "host_wall_ms": 646.674324,
+        "cuda_interval_ms": 0.0
+      },
+      "vision_backbone": {
+        "calls": 6,
+        "host_wall_ms": 272.72324899999995,
+        "cuda_interval_ms": 819.8951873779297
+      },
+      "model": {
+        "calls": 6,
+        "host_wall_ms": 1385.6112429999998,
+        "cuda_interval_ms": 1385.8100280761719
+      }
+    },
+    "scope": "separate diagnostic pass; inclusive intervals may overlap; host wall includes synchronous waits",
+    "frames": 6,
+    "request_wall_ms": 2379.527255
+  },
+  "old_reference": "/home/stark/Code/OverDrive/runs/streaming/agent_minddrive_pilot_20261101/native_evaluation/records.json",
+  "search_limits": {
+    "wall_s": 3600,
+    "calls": 12,
+    "queries": 4,
+    "tokens": 100000
+  },
+  "protected_fields": [
+    "rng_before",
+    "rng_after",
+    "route"
+  ],
+  "tool_actions": {
+    "compile_vision": {
+      "contract": "numeric",
+      "defaults": {
+        "mode": "reduce-overhead"
+      },
+      "install": "import torch\nmodule=context[\"model\"].img_backbone\nmodule.forward=torch.compile(module.forward, mode=params[\"mode\"])"
+    },
+    "half_vision": {
+      "contract": "numeric",
+      "defaults": {},
+      "install": "module=context[\"model\"].img_backbone\nmodule.half()"
+    }
+  }
+}

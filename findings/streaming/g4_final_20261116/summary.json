@@ -1,0 +1,65 @@
+{
+  "status": "complete",
+  "finished_at": "2026-11-16T16:01:05.831380+01:00",
+  "rows": [
+    {
+      "method": "overdrive",
+      "median_ms": 1074.456759390625,
+      "native_ratio": 0.5704086579750174,
+      "events": 7,
+      "upper_rate": 0.05,
+      "accepted": {
+        "0.01": false,
+        "0.025": false,
+        "0.05": true
+      }
+    },
+    {
+      "method": "coordinate_forward",
+      "median_ms": 1739.747589671875,
+      "native_ratio": 0.9179088208022073,
+      "events": 5,
+      "upper_rate": 0.03888888888888889,
+      "accepted": {
+        "0.01": false,
+        "0.025": false,
+        "0.05": true
+      }
+    },
+    {
+      "method": "random",
+      "median_ms": 1880.838074890625,
+      "native_ratio": 0.99848327308685,
+      "events": 0,
+      "upper_rate": 0.008333333333333333,
+      "accepted": {
+        "0.01": true,
+        "0.025": true,
+        "0.05": true
+      }
+    },
+    {
+      "method": "smac",
+      "median_ms": 1734.9179963125,
+      "native_ratio": 0.9166327502105589,
+      "events": 3,
+      "upper_rate": 0.027777777777777776,
+      "accepted": {
+        "0.01": false,
+        "0.025": false,
+        "0.05": true
+      }
+    }
+  ],
+  "execution_wall_s": 8836.901686506113,
+  "process_cost_s": 8783.84654019191,
+  "validation": "20 unique successful measurements; 1 retained disk-reserve failure; family/sample/execution identities unchanged; all 956 candidate self-replays pass",
+  "source_sha256": {
+    "runs/streaming/g4_delivery_20261116_resume/finished.json": "c200e72c2da6d23fa18ba721bd8c5745624f8de4f490eeb7caeaa6b623f2bfcc",
+    "runs/streaming/g4_delivery_20261116_resume/delivery.json": "a61e8c59f5299213b83954fb03b580bb32e46170146a2a8a692f78d064f5efdc",
+    "runs/streaming/g4_delivery_20261116_resume/certificates.json": "1e2030855bc9e3d624eb3a8ab7e25ba6408fdb385cde2fa3195953782c86a746",
+    "runs/streaming/g4_delivery_20261116_resume/timing_summary.json": "3d8118e8fa5bfbd208ed419e324d0a410d41c667bf6e3fa801ff680a4bff36d1",
+    "runs/streaming/g4_delivery_20261116_resume/observations.json": "2dfaac25be9215178c4902bccd3844252367bae77b4477036f84bf87611e4c62",
+    "runs/streaming/g4_delivery_20261116_resume/candidate_family.json": "14a31f562c4650d414a7cc3f421c9f3d166b3cfaf25e43c277af166a8e5eafc6"
+  }
+}

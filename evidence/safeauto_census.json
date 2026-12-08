@@ -1,0 +1,127 @@
+{
+  "8e2e8a88a596ea615b6cba924c609bfae61ec9ce7e92eb41a0b1de3a4cb6aec4": {
+    "population": 107,
+    "evaluated": 107,
+    "events": 0,
+    "event_ids": [],
+    "accepted": {
+      "0.01": true,
+      "0.025": true,
+      "0.05": true
+    }
+  },
+  "219dd72b073febe93dabaf6d04a547f013f7e07df8be68f2d6b6cf2af19d1016": {
+    "population": 107,
+    "evaluated": 107,
+    "events": 1,
+    "event_ids": [
+      "16003"
+    ],
+    "accepted": {
+      "0.01": true,
+      "0.025": true,
+      "0.05": true
+    }
+  },
+  "ab7a81dfffcf0f9470d8537571b9d9c96772f6d2ca73bf7c34132fc161cbcfdd": {
+    "population": 107,
+    "evaluated": 107,
+    "events": 5,
+    "event_ids": [
+      "13085",
+      "15261",
+      "16003",
+      "2644",
+      "8420"
+    ],
+    "accepted": {
+      "0.01": false,
+      "0.025": false,
+      "0.05": true
+    }
+  },
+  "c4393d010ba160c9abee76b5091405999646658e9fcac61acdd4541fbc0c561b": {
+    "population": 107,
+    "evaluated": 107,
+    "events": 4,
+    "event_ids": [
+      "13085",
+      "15720",
+      "16003",
+      "2644"
+    ],
+    "accepted": {
+      "0.01": false,
+      "0.025": false,
+      "0.05": true
+    }
+  },
+  "8b39a9e03d0818d52393cf5d314b0c24cea5ada175cf9ae6914fdcf5bd33e56c": {
+    "population": 107,
+    "evaluated": 107,
+    "events": 1,
+    "event_ids": [
+      "16003"
+    ],
+    "accepted": {
+      "0.01": true,
+      "0.025": true,
+      "0.05": true
+    }
+  },
+  "df25c03100b6b8ce0f95d1741f34be4715dd98517c6e2c011f9c609ddf3fe3f1": {
+    "population": 107,
+    "evaluated": 107,
+    "events": 2,
+    "event_ids": [
+      "2644",
+      "5835"
+    ],
+    "accepted": {
+      "0.01": false,
+      "0.025": true,
+      "0.05": true
+    }
+  },
+  "bcff4b053c40d61e18e39dfa4f90e44e5960a9975f4fc174c7748524e3c1b1dc": {
+    "population": 107,
+    "evaluated": 107,
+    "events": 2,
+    "event_ids": [
+      "16003",
+      "2644"
+    ],
+    "accepted": {
+      "0.01": false,
+      "0.025": true,
+      "0.05": true
+    }
+  },
+  "536991511cba3bde88075586eef8e0c83e7068e62e039314256a9e5a595b3f9c": {
+    "population": 107,
+    "evaluated": 107,
+    "events": 2,
+    "event_ids": [
+      "16003",
+      "2644"
+    ],
+    "accepted": {
+      "0.01": false,
+      "0.025": true,
+      "0.05": true
+    }
+  },
+  "eeee5b93f37d3a3529df41edebb1bb6c9fc783d4adffec399f41afb72a0be5da": {
+    "population": 107,
+    "evaluated": 107,
+    "events": 1,
+    "event_ids": [
+      "16003"
+    ],
+    "accepted": {
+      "0.01": true,
+      "0.025": true,
+      "0.05": true
+    }
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "records": [
+    {
+      "method": "reuse",
+      "seed": 0,
+      "first": {
+        "query": 1,
+        "cost_s": 92.83033442497253,
+        "key": "ingest_first"
+      },
+      "full_query_s": 456.16607332229614,
+      "confirmation_key": "ordinary",
+      "same_key_as_final_confirmation": false
+    },
+    {
+      "method": "joint",
+      "seed": 0,
+      "first": {
+        "query": 3,
+        "cost_s": 266.4774293899536,
+        "key": "ingest_first"
+      },
+      "full_query_s": 446.1057152748108,
+      "confirmation_key": "ingest_first",
+      "same_key_as_final_confirmation": true
+    },
+    {
+      "method": "coordinate_forward",
+      "seed": 0,
+      "first": {
+        "query": 3,
+        "cost_s": 276.9911599159241,
+        "key": "ordinary"
+      },
+      "full_query_s": 458.67579102516174,
+      "confirmation_key": "ingest_first",
+      "same_key_as_final_confirmation": false
+    },
+    {
+      "method": "smac",
+      "seed": 0,
+      "first": {
+        "query": 2,
+        "cost_s": 181.69840335845947,
+        "key": "ordinary"
+      },
+      "full_query_s": 456.23555874824524,
+      "confirmation_key": "ingest_first",
+      "same_key_as_final_confirmation": false
+    },
+    {
+      "method": "joint",
+      "seed": 1,
+      "first": {
+        "query": 5,
+        "cost_s": 468.88958168029785,
+        "key": "ingest_first"
+      },
+      "full_query_s": 468.88958168029785,
+      "confirmation_key": "ingest_first",
+      "same_key_as_final_confirmation": true
+    },
+    {
+      "method": "coordinate_forward",
+      "seed": 1,
+      "first": {
+        "query": 4,
+        "cost_s": 371.41303157806396,
+        "key": "ingest_first"
+      },
+      "full_query_s": 462.2806181907654,
+      "confirmation_key": "ordinary",
+      "same_key_as_final_confirmation": false
+    },
+    {
+      "method": "smac",
+      "seed": 1,
+      "first": {
+        "query": 2,
+        "cost_s": 181.6843032836914,
+        "key": "ordinary"
+      },
+      "full_query_s": 450.2662286758423,
+      "confirmation_key": "ordinary",
+      "same_key_as_final_confirmation": true
+    },
+    {
+      "method": "reuse",
+      "seed": 1,
+      "first": {
+        "query": 1,
+        "cost_s": 88.88693261146545,
+        "key": "ingest_first"
+      },
+      "full_query_s": 446.24611163139343,
+      "confirmation_key": "ingest_first",
+      "same_key_as_final_confirmation": true
+    },
+    {
+      "method": "coordinate_forward",
+      "seed": 2,
+      "first": {
+        "query": 4,
+        "cost_s": 361.4215552806854,
+        "key": "ingest_first"
+      },
+      "full_query_s": 452.2889611721039,
+      "confirmation_key": "ordinary",
+      "same_key_as_final_confirmation": false
+    },
+    {
+      "method": "smac",
+      "seed": 2,
+      "first": {
+        "query": 3,
+        "cost_s": 272.56295347213745,
+        "key": "ordinary"
+      },
+      "full_query_s": 456.26256561279297,
+      "confirmation_key": "ordinary",
+      "same_key_as_final_confirmation": true
+    },
+    {
+      "method": "reuse",
+      "seed": 2,
+      "first": {
+        "query": 2,
+        "cost_s": 183.890038728714,
+        "key": "ingest_first"
+      },
+      "full_query_s": 458.484046459198,
+      "confirmation_key": "ingest_first",
+      "same_key_as_final_confirmation": true
+    },
+    {
+      "method": "joint",
+      "seed": 2,
+      "first": {
+        "query": 5,
+        "cost_s": 454.2563099861145,
+        "key": "ingest_first"
+      },
+      "full_query_s": 454.2563099861145,
+      "confirmation_key": "ingest_first",
+      "same_key_as_final_confirmation": true
+    }
+  ],
+  "summary": [
+    {
+      "method": "reuse",
+      "runs": 3,
+      "successes": 3,
+      "queries": [
+        1,
+        1,
+        2
+      ],
+      "costs": [
+        92.83033442497253,
+        88.88693261146545,
+        183.890038728714
+      ],
+      "median_cost_s": 92.83033442497253
+    },
+    {
+      "method": "smac",
+      "runs": 3,
+      "successes": 3,
+      "queries": [
+        2,
+        2,
+        3
+      ],
+      "costs": [
+        181.69840335845947,
+        181.6843032836914,
+        272.56295347213745
+      ],
+      "median_cost_s": 181.69840335845947
+    },
+    {
+      "method": "coordinate_forward",
+      "runs": 3,
+      "successes": 3,
+      "queries": [
+        3,
+        4,
+        4
+      ],
+      "costs": [
+        276.9911599159241,
+        371.41303157806396,
+        361.4215552806854
+      ],
+      "median_cost_s": 361.4215552806854
+    },
+    {
+      "method": "joint",
+      "runs": 3,
+      "successes": 3,
+      "queries": [
+        3,
+        5,
+        5
+      ],
+      "costs": [
+        266.4774293899536,
+        468.88958168029785,
+        454.2563099861145
+      ],
+      "median_cost_s": 454.2563099861145
+    }
+  ],
+  "sources": {
+    "findings/streaming/structure_p2_20261111_v2/results.json": "17871da2e2b8067d09a5e6f84a7c447d4bc609148d419be7bbc898b5c545d6c5",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_00/ingest_first.json": "b1c58a05fe8bd656ca6e908259b8b3f6b5241332d56b56372ec2e1eae6b60830",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_01/ordinary.json": "edeb992f54cf801a5892c2e775231422aef829b61f6dce31274dec63b1d32ac1",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_02/fixed.json": "4b19566ca21e92f8e1c6befa2c5df1958f71cb54f09b0e31374f3909ff08fd28",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_03/every4.json": "eed1359ac931408d70ae6c5fc8b83ae0cc840faa51bfb099e1c4f5ff2c8f376e",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_reuse/query_04/planned.json": "628a710bacd151a2b0f6c84d6c23b0c408b20013141a420baf993bd150d861e2",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_00/fixed.json": "c9f49d186fec73b93ac3a0514e6af0d1756c3df13d0a918b8bb852127d559318",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_01/every4.json": "80fd06012662393ff0c2a760cf44acc603bed35a63299eea86559f1d8d836bc2",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_02/ingest_first.json": "e965cad2b9026a387beda7324b54deed7f1eade3272ececd31fa98665e14ea8f",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_03/ingest_first.json": "500dcd3ebd98b60771d661ce2bc9dbec89565bfa781b278a6f1bc3cd11f52b31",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111/0_joint/query_04/planned.json": "060d49c9e0f8d003014f124cfcc40e50e81b2850ec1bf77468ae45bbae57669b",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_00/fixed.json": "88fab35a7015992e204efb1fd43e931f72e84067742fe1f69483d63d1b9ee5fe",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_01/every4.json": "b4538d798844dbee3813b7e57ecab8d7e650d980c6c2899a7bb3cf0a2d68ae4d",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_02/ordinary.json": "5409209e7d6d9d8bc96ab27b6e1501f0b55b042e5d776a518b3c7de31d7fa500",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_03/ingest_first.json": "c4800d12e5a1bbb776e8578b54eced8d0be5723df2a0fdb4d6ad7579ba87e7ba",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_coordinate_forward/query_04/planned.json": "f170f0e3b183c7243fecb8d161b2d0fbafcc587a73c611aad28c5d3063b297ee",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_00/fixed.json": "ad1b265371c8150ce7914fe808bf689de773ebe41bbff40a046242828aad2c18",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_01/ordinary.json": "64e907f5370bf6704e63931e5dcb03151c6c6bf1188f3fab9f04a8a4d0ccaff4",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_02/planned.json": "282121ebb3fe14387f0898602dfe762dbffd1fe81a7defcb876e8eb91f3a2217",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_03/ingest_first.json": "502a9e76a5c93dd26d64d87174cb61d50dec5c7883d7b75ddf47a689cedf1543",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/0_smac/query_04/every4.json": "c0c8b6f3d296213a16d51a4829454a3e054f222ec50c6e762aeb5e0934aeaa41",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_00/fixed.json": "4f343caf50b90bf9a277e2f57c843ce85bf17de134dbb6dfa9024aa6286f05bd",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_01/every4.json": "a66ddc48df61725718999be7232da5cf4aa1a8073cc1fd40cee78d605d959406",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_02/planned.json": "9a76e20f4510eeff91b7dc6f37b2937bfdaeefc9ee0f1ce048705e3da4f9401b",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_03/fixed.json": "b32c4d656a571c323f6cc649747592eb2800b55ed4a79fea2a5c709ce06ac038",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_joint/query_04/ingest_first.json": "69ccd04a7d9040cce0c354cd7a97a41be14e1bfa7651b5ced178744490dc1a58",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_00/fixed.json": "3f14139b5f9ecb502e0f79f86778bacb56633f90ecbe80981492b3227a541b88",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_01/every4.json": "6e2cfe0144a6dffc16c4e3e75c696831f632567d0ee3879704bfc13545bcfbc9",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_02/planned.json": "aff834e890ac43d4d1bb5f1a0a411af6b3b6c6acb3a722b1a1d6d5329e26477c",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_03/ingest_first.json": "3a7fc08741c95364bb03fd0e461c47a7d8ba6cabdc7a0fda8ed13f80a9014054",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_coordinate_forward/query_04/ordinary.json": "ff18d59ba3be304ac137914ab794032a490d9f60828280e6e86dd497a595b209",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_00/fixed.json": "1b0398ddad8ea3bb9ad93a3808f16945c27cdb9f75d4c775988887e9ec9cb60b",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_01/ordinary.json": "16598d1ac45729461eaf045916c0e6e6d9afee0c33695748e014f5db0b9c6b19",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_02/planned.json": "24eedc9b31ca9e42fd0c4b3cfc24d839bd6df1cd2fe6276bdebb749f7fe62633",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_03/ingest_first.json": "fb203839034a8030b6238dc34c57a52abecb24730e9eaf7e7fcc62eb65b7476d",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_smac/query_04/every4.json": "aae5192ccf2c7c587aa8071e680c43aaa4cd531eaa66096651d037aca7f58747",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_00/ingest_first.json": "7ae74ff58b30138d323562bacee00c5b64683a5e8badfa7549f4ed076ebbb573",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_01/ordinary.json": "f2973e9593fe49368363b7605d4b2f002026ffe83ebf8a90931fc8bcffccca41",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_02/fixed.json": "641000e3c9aff2293345a132fecb53aa6a0847e538a090ef4729364d4c7d3a45",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_03/every4.json": "6e7d88ae50d3c92b08df51c5dd64972ac51edf86b276442990a643b3bc64a7d9",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/1_reuse/query_04/planned.json": "d9a390cfe60fdd4ef7a7bdd58d26f1c39300c5d69486ba9570932383ef9301b3",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_00/fixed.json": "014cc4c14d9ae2f65e0d097225b563dda94c352b59dc6635a5b264606f19c7cf",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_01/every4.json": "33e1ffcfa15ce5499b8a93be5bbaf58a8b1efb82264a2c2668f76c9013638b98",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_02/planned.json": "e227cf3cb56ef0e7f8fa1988990cbf216cfc7691fac7c1451713e088616c8ddf",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_03/ingest_first.json": "12f6c580b66e66b24130f60d257acb9194db7b9064ab5f0557ca0c35d32c0115",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_coordinate_forward/query_04/ordinary.json": "1763b79d0b2788240ca0833e661bb64549d2fe04883df33d8e7d06f137c85db0",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_00/fixed.json": "362173de0363f4ab531986e4503fc23d07a7e87d1a5e180e0ac21e32552609a5",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_01/planned.json": "9d9f7f5d6d746031b880c448b53503c46fabc30edae5abd4e77f89266c491271",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_02/ordinary.json": "3bad191b264335b6cd1142624fcfb7e9e7c8efa769e2dc6ef35cca183e8d80f0",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_03/ingest_first.json": "fa90a14577cc4e6621dcb8cba03589d43ddbe9ac862665617b4448dad0539b22",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_smac/query_04/every4.json": "39d8f08f110971c97b31c20c9d75c83ee77b4d8cd478bf6e51f20219d55eaea3",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_00/ordinary.json": "14e5e0a27d7bac6c66af0d3c1091e26cbf0863ed4d5c973bcf2d9590d3e0916c",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_01/ingest_first.json": "350b238be94350057b5fdb9df7e5e52be8fcbad59a1f36dfbbe95b298661de9b",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_02/fixed.json": "42d72052fac113d2467a6e059cea74d6ec2592f04f52a1fe419c0dd2d61eeb71",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_03/every4.json": "8f25d9acc9daedc6bfc0180e958f53687413bc003feb280575e03dc8c913b8aa",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_reuse/query_04/planned.json": "ede2e57b5b3fb34bed439750ad2f560b547d0148b4d009ccafc1c4d573867f1f",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_00/fixed.json": "6a7671b9cd05fbf81e2074b552543433958305387d5d6802d28c91512d0f9e86",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_01/every4.json": "8ab16544d23067f89ed2dcdb9f35158483ae4a2c8bd5250e5b6fc32f29df55ec",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_02/planned.json": "8df974bee0fcbdeca741f5a3ccd4643cfc7268986d483bd67f14134fbe5b7f54",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_03/fixed.json": "4040e5677e458879b5cbdebe6e666c99110f37567642306ba5fc73aca69e0b0a",
+    "/home/stark/Code/OverDrive/runs/streaming/structure_p2_20261111_v2/2_joint/query_04/ingest_first.json": "b3c6e704a2fe5d4be4cb0cff3558cf2199073c574ea61a77fa1a27c300052ab7",
+    "runs/streaming/continuous_service_20261105/paired/stream0/2_ordinary.json": "8bf5433f056a983cbd03d678f89e3bb5db2c0ff96f8cb7fc0011059778aaef26",
+    "runs/streaming/continuous_service_20261105/paired/stream0/2_fixed.json": "275bfcf1ffb5bc04d629f75679b27a08c4ea3ab6c7dbac7fa1b64e916d5efd95",
+    "runs/streaming/continuous_service_20261105/paired/stream0/2_every4.json": "695be604a6584967c3ca57e36d08fced414505c37f0b7aa6e0fcef90fbe2280d",
+    "runs/streaming/continuous_service_20261105/paired/stream0/2_planned.json": "e1689b04e3ae4d21a1bdca39a171d876e65d78414a7048c97ff69273d9b17908",
+    "runs/streaming/continuous_service_20261105/paired/stream0/2_ingest_first.json": "401aa290510fae83abf59a6d292b4f82d2f7f1c9dc027ea643ab75d1381bdacc",
+    "runs/streaming/continuous_service_20261105/paired/stream1/2_ordinary.json": "e63b4ee30f807fb4961b0501a8299c04e87af74f6dc237e729a4e87d638c5d08",
+    "runs/streaming/continuous_service_20261105/paired/stream1/2_fixed.json": "c8577b4d15c10913e310b0eb420084aca6b837a504e67be0a5c8a73f0370de1a",
+    "runs/streaming/continuous_service_20261105/paired/stream1/2_every4.json": "5c380367f62ab2c218bcdbbadf07835a1d2ea24824800745cb64eb25558f2b3d",
+    "runs/streaming/continuous_service_20261105/paired/stream1/2_planned.json": "bbb21bffe01f1d43b39b576117364a74bc2268161460ff501b95d9092a20188f",
+    "runs/streaming/continuous_service_20261105/paired/stream1/2_ingest_first.json": "61279927b8ada26cabcddb87e78c884ecdd674c45d565f1e389fc00ece4fbf8a",
+    "runs/streaming/continuous_service_20261105/paired/stream2/2_ordinary.json": "1b595f8fcaa609d5967997bc6690681fe333116d9ffd03a4a3730534abfb57a9",
+    "runs/streaming/continuous_service_20261105/paired/stream2/2_fixed.json": "99402dfeab6ff6429ef1b0203062cc35f475ccea9be7d9be7d9b0f9bb4dc7625",
+    "runs/streaming/continuous_service_20261105/paired/stream2/2_every4.json": "5f61ca19380903f3a5fb7f2e15edc9c0501fccec52947709e2ac12f8c9d64140",
+    "runs/streaming/continuous_service_20261105/paired/stream2/2_planned.json": "4d6a32b6d68f1174255f05c21689ac33671194e07c3cb45d3ba81c9a3c77baf9",
+    "runs/streaming/continuous_service_20261105/paired/stream2/2_ingest_first.json": "a5ae48012d7f5757411ee7553b74b17604ab736d5ca0feecb91c3cd8a0b60b23"
+  },
+  "script_sha256": "29871c32c45ce17cfe791a8104b7417ec8ff8fb8405074640178562dc87d3d7c"
+}

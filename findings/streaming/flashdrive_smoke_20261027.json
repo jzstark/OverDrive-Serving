@@ -1,0 +1,355 @@
+{
+  "status": "smoke_passed; unchanged_artifact_restart_not_established",
+  "first_pair": {
+    "native": {
+      "run": {
+        "model": "nvidia/Alpamayo-1.5-10B",
+        "seed": 2711,
+        "dataset_revision": "39414de6f0ab867238ad6a0299fcd18b26081b42",
+        "official_entry_sha256": "dd99ad44325ce6b274b26ef5e7318a9d0dd2983ee0f6c0fd31f67da876afaf79",
+        "launcher_sha256": "34f7d5c3d068811a0bf1b0a952f71c55ca4412d61b909a19c87c680e477ef81a",
+        "torch": "2.9.1+cu128",
+        "device": "NVIDIA GeForce RTX 4090",
+        "torch_threads": 24,
+        "torch_interop_threads": 24,
+        "matmul_precision": "high",
+        "timing_boundary": "unchanged official benchmark; excludes input preparation",
+        "official_argv": [
+          "runs/streaming/flashdrive_source_26265174/scripts/infer.py",
+          "--model-path",
+          "nvidia/Alpamayo-1.5-10B",
+          "--num-steps",
+          "12",
+          "--warmup-steps",
+          "3",
+          "--num-traj-samples",
+          "1",
+          "--clip-id",
+          "87147a1b-3eef-4c25-94d2-ec7718a49a7a",
+          "--t0-us",
+          "1700000",
+          "--time-step-us",
+          "100000"
+        ],
+        "load_ns": 8078713995,
+        "input_preparation_ns": 143537803104,
+        "benchmark_including_warmup_ns": 13895356612,
+        "completed": true,
+        "total_main_ns": 166244920089,
+        "peak_allocated_bytes": 23201630208,
+        "peak_reserved_bytes": 23618125824
+      },
+      "timed_windows": [
+        {
+          "window": 4,
+          "latency_ms": 1036.1,
+          "minADE_m": 1.3575
+        },
+        {
+          "window": 5,
+          "latency_ms": 1242.8,
+          "minADE_m": 4.5219
+        },
+        {
+          "window": 6,
+          "latency_ms": 1042.3,
+          "minADE_m": 0.6035
+        },
+        {
+          "window": 7,
+          "latency_ms": 1104.9,
+          "minADE_m": 1.8294
+        },
+        {
+          "window": 8,
+          "latency_ms": 1218.6,
+          "minADE_m": 2.6425
+        },
+        {
+          "window": 9,
+          "latency_ms": 1145.4,
+          "minADE_m": 2.1547
+        },
+        {
+          "window": 10,
+          "latency_ms": 1214.2,
+          "minADE_m": 0.9562
+        },
+        {
+          "window": 11,
+          "latency_ms": 1126.9,
+          "minADE_m": 2.4125
+        },
+        {
+          "window": 12,
+          "latency_ms": 992.0,
+          "minADE_m": 2.0363
+        }
+      ],
+      "mean_latency_ms_from_rounded_log": 1124.8,
+      "median_latency_ms": 1126.9,
+      "mean_minADE_m_from_rounded_log": 2.057166666666667,
+      "warmup_wall_s_from_log": 3.763
+    },
+    "full": {
+      "run": {
+        "model": "z-lab/Alpamayo-1.5-10B",
+        "seed": 2711,
+        "dataset_revision": "39414de6f0ab867238ad6a0299fcd18b26081b42",
+        "official_entry_sha256": "dd99ad44325ce6b274b26ef5e7318a9d0dd2983ee0f6c0fd31f67da876afaf79",
+        "launcher_sha256": "34f7d5c3d068811a0bf1b0a952f71c55ca4412d61b909a19c87c680e477ef81a",
+        "torch": "2.9.1+cu128",
+        "device": "NVIDIA GeForce RTX 4090",
+        "torch_threads": 24,
+        "torch_interop_threads": 24,
+        "matmul_precision": "high",
+        "timing_boundary": "unchanged official benchmark; excludes input preparation",
+        "official_argv": [
+          "runs/streaming/flashdrive_source_26265174/scripts/infer.py",
+          "--model-path",
+          "z-lab/Alpamayo-1.5-10B",
+          "--num-steps",
+          "12",
+          "--warmup-steps",
+          "3",
+          "--num-traj-samples",
+          "1",
+          "--clip-id",
+          "87147a1b-3eef-4c25-94d2-ec7718a49a7a",
+          "--t0-us",
+          "1700000",
+          "--time-step-us",
+          "100000"
+        ],
+        "load_ns": 7770325696,
+        "input_preparation_ns": 141189304502,
+        "benchmark_including_warmup_ns": 375235374752,
+        "completed": true,
+        "total_main_ns": 524661360382,
+        "peak_allocated_bytes": 22168541696,
+        "peak_reserved_bytes": 22752002048
+      },
+      "timed_windows": [
+        {
+          "window": 4,
+          "latency_ms": 191.8,
+          "minADE_m": 0.5372
+        },
+        {
+          "window": 5,
+          "latency_ms": 240.7,
+          "minADE_m": 0.6273
+        },
+        {
+          "window": 6,
+          "latency_ms": 554.7,
+          "minADE_m": 1.2714
+        },
+        {
+          "window": 7,
+          "latency_ms": 190.6,
+          "minADE_m": 2.2095
+        },
+        {
+          "window": 8,
+          "latency_ms": 277.1,
+          "minADE_m": 1.0157
+        },
+        {
+          "window": 9,
+          "latency_ms": 256.9,
+          "minADE_m": 0.8753
+        },
+        {
+          "window": 10,
+          "latency_ms": 230.9,
+          "minADE_m": 0.7057
+        },
+        {
+          "window": 11,
+          "latency_ms": 211.6,
+          "minADE_m": 3.1918
+        },
+        {
+          "window": 12,
+          "latency_ms": 200.3,
+          "minADE_m": 1.7749
+        }
+      ],
+      "mean_latency_ms_from_rounded_log": 261.6222222222222,
+      "median_latency_ms": 230.9,
+      "mean_minADE_m_from_rounded_log": 1.3565333333333334,
+      "warmup_wall_s_from_log": 372.88
+    }
+  },
+  "full_cached": {
+    "run": {
+      "model": "z-lab/Alpamayo-1.5-10B",
+      "seed": 2711,
+      "dataset_revision": "39414de6f0ab867238ad6a0299fcd18b26081b42",
+      "official_entry_sha256": "dd99ad44325ce6b274b26ef5e7318a9d0dd2983ee0f6c0fd31f67da876afaf79",
+      "launcher_sha256": "34f7d5c3d068811a0bf1b0a952f71c55ca4412d61b909a19c87c680e477ef81a",
+      "torch": "2.9.1+cu128",
+      "device": "NVIDIA GeForce RTX 4090",
+      "torch_threads": 24,
+      "torch_interop_threads": 24,
+      "matmul_precision": "high",
+      "timing_boundary": "unchanged official benchmark; excludes input preparation",
+      "official_argv": [
+        "runs/streaming/flashdrive_source_26265174/scripts/infer.py",
+        "--model-path",
+        "z-lab/Alpamayo-1.5-10B",
+        "--num-steps",
+        "12",
+        "--warmup-steps",
+        "3",
+        "--num-traj-samples",
+        "1",
+        "--clip-id",
+        "87147a1b-3eef-4c25-94d2-ec7718a49a7a",
+        "--t0-us",
+        "1700000",
+        "--time-step-us",
+        "100000"
+      ],
+      "load_ns": 8680542588,
+      "input_preparation_ns": 142847552221,
+      "benchmark_including_warmup_ns": 64226106622,
+      "completed": true,
+      "total_main_ns": 216254013383,
+      "peak_allocated_bytes": 22168541696,
+      "peak_reserved_bytes": 22752002048
+    },
+    "timed_windows": [
+      {
+        "window": 4,
+        "latency_ms": 207.5,
+        "minADE_m": 0.5388
+      },
+      {
+        "window": 5,
+        "latency_ms": 261.9,
+        "minADE_m": 0.4446
+      },
+      {
+        "window": 6,
+        "latency_ms": 192.0,
+        "minADE_m": 0.7373
+      },
+      {
+        "window": 7,
+        "latency_ms": 190.1,
+        "minADE_m": 0.7482
+      },
+      {
+        "window": 8,
+        "latency_ms": 194.6,
+        "minADE_m": 1.2897
+      },
+      {
+        "window": 9,
+        "latency_ms": 186.2,
+        "minADE_m": 1.0946
+      },
+      {
+        "window": 10,
+        "latency_ms": 184.7,
+        "minADE_m": 1.0042
+      },
+      {
+        "window": 11,
+        "latency_ms": 191.2,
+        "minADE_m": 1.1606
+      },
+      {
+        "window": 12,
+        "latency_ms": 189.5,
+        "minADE_m": 1.0916
+      }
+    ],
+    "mean_latency_ms_from_rounded_log": 199.74444444444444,
+    "median_latency_ms": 191.2,
+    "mean_minADE_m_from_rounded_log": 0.9010666666666667,
+    "warmup_wall_s_from_log": 62.428
+  },
+  "input_audit": {
+    "windows": 12,
+    "first_full_window_exact": true,
+    "history_and_future_all_exact": true,
+    "streaming_tokenized_inputs_expected_different": 11
+  },
+  "full_restart_inputs_exact": true,
+  "full_restart_cot_exact_text_count": 4,
+  "full_restart_cot_total": 9,
+  "cache_audit": {
+    "before_files": 12918,
+    "after_files": 13774,
+    "added": 856,
+    "removed": 0,
+    "changed": 74,
+    "best_configs_total_before": 140,
+    "timing_only_changes": 44,
+    "launch_or_block_config_changes": 29,
+    "other_non_timing_changes": 1,
+    "field_change_counts": {
+      "time_taken_ms": 74,
+      "num_warps": 15,
+      "XBLOCK": 16,
+      "R0_BLOCK": 7,
+      "triton_cache_hash": 1,
+      "found_by_coordesc": 1,
+      "YBLOCK": 1
+    }
+  },
+  "sources": {
+    "provenance.json": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/provenance.json",
+      "sha256": "6cf88dd0a01de7745d4a28823915d9749bffb089e421905204986cc3743affa9"
+    },
+    "first_pair_summary.json": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/first_pair_summary.json",
+      "sha256": "df7450b31002e9101fa011ee87ded9d2a724982b7e1d248ebe6646240d8bc6e0"
+    },
+    "reuse_summary.json": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/reuse_summary.json",
+      "sha256": "4765f66cc03e67a9996e137b74004ba4b350fb62f1fc93c34bc7639fd7729030"
+    },
+    "cache_reuse_comparison.json": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/cache_reuse_comparison.json",
+      "sha256": "b6704ac5ba89918e2ccdda2f42518f6ae566d28e1eebc3b5dbec3d671fa76c6f"
+    },
+    "cache_before_reuse.json": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/cache_before_reuse.json",
+      "sha256": "8a907e6ad5c9f599258c211f68967b90c968fb81cb825df858a10468d17cc64c"
+    },
+    "cache_after_reuse.json": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/cache_after_reuse.json",
+      "sha256": "a8d317d0621adb93417b32ec38a3f7766f71d3751e7e045a1700bde84678d5ec"
+    },
+    "paired_input_audit.json": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/paired_input_audit.json",
+      "sha256": "acef4bfdd9166dd792e6336b1ed0369c6e24a9f595cd24239c5012280fa63433"
+    },
+    "native.log": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/native.log",
+      "sha256": "5a8a23560c8e331917a5bb52f9c1109e20ad747ce1ae37006cc21770d6c7247b"
+    },
+    "full.log": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/full.log",
+      "sha256": "4a316d74f439437fcf2016e38783c0baeef018d82ff34f0abc3c678a25d10265"
+    },
+    "full_cached.log": {
+      "path": "runs/streaming/flashdrive_official_smoke_20261027/full_cached.log",
+      "sha256": "f92b7369dfb0d28fc9290a55db849602b14931767b2515c912b8ce37a3de0ceb"
+    }
+  },
+  "free_bytes_after": 77268729856,
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "uuid": "GPU-2ccb22cf-9080-8069-8d81-9465c1c7de4d",
+    "driver": "595.71.05",
+    "total_memory_MiB": 24564,
+    "torch_cuda": "12.8",
+    "host_nvcc": "12.3.103"
+  }
+}

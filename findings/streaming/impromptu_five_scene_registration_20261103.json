@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    "scene-0061",
+    "scene-0655",
+    "scene-0757",
+    "scene-1094",
+    "scene-1100"
+  ],
+  "physical_frames": 171,
+  "source_sha256": "0062541afa0a2048dbc1fce3e94d49009543b4960cf81fa04d1d9847f4b56652",
+  "scope": "registered as development before expanded model evaluation; exclude these scenes from future independent certification",
+  "input_manifest": "runs/streaming/interaction_20261103/impromptu_new_inputs/manifest.json",
+  "deduplication": "runs/streaming/interaction_20261103/impromptu_new_inputs/deduplication.json"
+}

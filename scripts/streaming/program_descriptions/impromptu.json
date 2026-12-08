@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "name": "impromptu",
+  "scopes": {
+    "deployment": null,
+    "stream": "deployment",
+    "frame": "stream",
+    "request": "frame",
+    "question": "request",
+    "token": "question"
+  },
+  "values": {
+    "weights": {
+      "scope": "deployment",
+      "snapshot": false
+    },
+    "format_tokens": {
+      "scope": "deployment",
+      "snapshot": false
+    },
+    "image": {
+      "scope": "frame",
+      "snapshot": false
+    },
+    "question": {
+      "scope": "frame",
+      "snapshot": false
+    },
+    "prompt": {
+      "scope": "frame",
+      "snapshot": false
+    },
+    "features": {
+      "scope": "frame",
+      "snapshot": false
+    },
+    "context": {
+      "scope": "frame",
+      "snapshot": false
+    },
+    "trajectory_text": {
+      "scope": "token",
+      "snapshot": false
+    }
+  },
+  "states": {
+    "kv": {
+      "scope": "frame",
+      "alias": "kv",
+      "future_readers": [],
+      "reset": "per_target"
+    }
+  },
+  "stages": [
+    {
+      "id": "prepare",
+      "reads": [
+        "image",
+        "question"
+      ],
+      "outputs": [
+        "prompt"
+      ],
+      "scope": "frame",
+      "source": "scripts/streaming/impromptu_engine_probe.py",
+      "resources": [
+        "cpu"
+      ],
+      "writes": [],
+      "effects": [],
+      "effects_complete": true
+    },
+    {
+      "id": "vision",
+      "reads": [
+        "image",
+        "weights"
+      ],
+      "outputs": [
+        "features"
+      ],
+      "scope": "frame",
+      "source": "scripts/streaming/impromptu_engine_probe.py",
+      "resources": [
+        "gpu"
+      ],
+      "writes": [],
+      "effects": [],
+      "effects_complete": true
+    },
+    {
+      "id": "prefill",
+      "reads": [
+        "prompt",
+        "features",
+        "format_tokens",
+        "weights"
+      ],
+      "outputs": [
+        "context"
+      ],
+      "scope": "frame",
+      "source": "scripts/streaming/impromptu_engine_probe.py",
+      "resources": [
+        "gpu"
+      ],
+      "writes": [],
+      "effects": [],
+      "effects_complete": true
+    },
+    {
+      "id": "decode",
+      "reads": [
+        "context",
+        "kv",
+        "weights"
+      ],
+      "outputs": [
+        "trajectory_text"
+      ],
+      "scope": "token",
+      "source": "scripts/streaming/impromptu_engine_probe.py",
+      "resources": [
+        "gpu"
+      ],
+      "writes": [
+        "kv"
+      ],
+      "effects": [],
+      "effects_complete": true
+    }
+  ],
+  "observable_outputs": [
+    "trajectory_text"
+  ],
+  "factors": [
+    {
+      "key": "precision",
+      "choices": [
+        "bf16",
+        "fp8"
+      ],
+      "stages": [
+        "prefill",
+        "decode"
+      ],
+      "changes": [
+        "precision",
+        "weight_bytes"
+      ],
+      "requires_decisions": [],
+      "contract_target": "numeric"
+    },
+    {
+      "key": "template",
+      "choices": [
+        0,
+        1
+      ],
+      "stages": [
+        "prefill",
+        "decode"
+      ],
+      "changes": [
+        "token_count",
+        "shape",
+        "output_contract"
+      ],
+      "requires_decisions": [],
+      "contract_target": "numeric"
+    },
+    {
+      "key": "spec",
+      "choices": [
+        0,
+        4,
+        16
+      ],
+      "stages": [
+        "decode"
+      ],
+      "changes": [
+        "work_count",
+        "shape"
+      ],
+      "requires_decisions": [],
+      "contract_target": "numeric"
+    },
+    {
+      "key": "window",
+      "choices": [
+        "2_4",
+        "4_8"
+      ],
+      "stages": [
+        "decode"
+      ],
+      "changes": [
+        "draft_match"
+      ],
+      "requires_decisions": [],
+      "contract_target": "numeric"
+    }
+  ],
+  "constraints": [
+    {
+      "when": {
+        "spec": [
+          0
+        ]
+      },
+      "require": {
+        "window": [
+          "2_4"
+        ]
+      },
+      "kind": "equivalence",
+      "reason": "window inactive without speculation"
+    }
+  ],
+  "execution_entry": "scripts/streaming/impromptu_engine_probe.py",
+  "description_origin": "Manual adapter facts checked against repository source; decisions are derived by frame_program.py."
+}

@@ -1,0 +1,6 @@
+{
+  "version": "1.2.1",
+  "model": "/home/stark/overdrive_data/golden/impromptu_mini_v1/model_view",
+  "max_tokens": 256,
+  "temperature": 0
+}

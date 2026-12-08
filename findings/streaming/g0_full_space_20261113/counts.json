@@ -1,0 +1,45 @@
+{
+  "legacy": {
+    "raw": 304128,
+    "native_valid": 158400,
+    "native_rejections_first_match": {
+      "alternative_norm_installers": 95040,
+      "legacy_scale_requires_quantization_flag": 50688
+    },
+    "semantic_exclusions": 0,
+    "after_semantic": 158400,
+    "inference_classes": 63840
+  },
+  "layerwise": {
+    "raw": 5692478020152855552,
+    "native_valid": 3557798762595534720,
+    "semantic_exclusions": 0,
+    "after_semantic": 3557798762595534720,
+    "inference_classes": 1778899381297766880,
+    "precision_assignments": 1853020188851841,
+    "common_choices_per_assignment": 3072,
+    "native_valid_common_choices": 1920,
+    "canonical_common_with_quantization": 960,
+    "canonical_common_all_fp16": 480
+  },
+  "tagged_union": {
+    "raw": 5692478020153159680,
+    "native_valid": 3557798762595693120,
+    "semantics_removed": 0,
+    "within_family_inference_classes": 1778899381297830720,
+    "interpretation": "sum of mutually exclusive construction parameterizations; cross-family aliases retained"
+  },
+  "first_g1_subfamily": {
+    "fixed": {
+      "fold": 0,
+      "operator": null,
+      "tileops": 0,
+      "prefetch": 0,
+      "prefetch_mode": "overlap"
+    },
+    "raw": 88944969064888368,
+    "native_valid": 88944969064888368,
+    "inference_classes": 74120807554073620,
+    "role": "backend wiring pilot subset only; not the full G0 input"
+  }
+}

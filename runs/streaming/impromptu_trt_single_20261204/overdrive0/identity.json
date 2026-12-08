@@ -1,0 +1,24 @@
+{
+  "config": {
+    "precision": "fp8",
+    "template": 1,
+    "spec": 4,
+    "window": "2_4"
+  },
+  "build": {
+    "vllm": "0.10.0",
+    "torch": "2.7.1+cu126"
+  },
+  "installed": {
+    "methods": {
+      "Fp8LinearMethod": 306,
+      "UnquantizedEmbeddingMethod": 1,
+      "Fp8KVCacheMethod": 36
+    },
+    "dtypes": {
+      "torch.bfloat16": 338,
+      "torch.float8_e4m3fn": 306,
+      "torch.float32": 306
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avh-sdk"
+version = "0.1.0"
+description = "OverDrive harness in-process measurement SDK (spec §4.4)"
+requires-python = ">=3.8"
+# 基础层零三方依赖：本包会装进四个互相冲突的 workload 环境（spec §9）。
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["avh_sdk*"]

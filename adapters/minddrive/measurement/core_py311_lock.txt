@@ -1,0 +1,10 @@
+# D44: Python 3.11 harness-core runtime.  Direct pins are frozen for the
+# container-native MindDrive measurement image; ``pip freeze`` is archived with
+# each clean rebuild as durable provenance.
+duckdb==1.1.3
+nvidia-ml-py==13.610.43
+numpy==1.26.4
+pandas==2.1.4
+psutil==5.9.0
+pyarrow==22.0.0
+PyYAML==6.0.1

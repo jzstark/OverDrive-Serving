@@ -1,0 +1,548 @@
+{
+  "scope": "previously observed scene-0103, development only",
+  "source_stream_hash": "5c93a2091cbce70a219d80ed48d0e71f7a7b7b3e2e6ba2919dc6764a4c40cb89",
+  "frames": [
+    {
+      "frame_id": 0,
+      "t_source_ms": 1533151603512.404,
+      "source_seq": 1349,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151603512.404,
+      "observation_end_ms": 1533151603512.404,
+      "prediction_anchor_ms": 1533151603512.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151603512404.jpg",
+          "t_source_ms": 1533151603512.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.61,
+        "accel_y_mps2": -0.08,
+        "speed_mps": 8.56,
+        "steering_angle": -0.16
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 0.0 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-0.0s) [0.0, 0.0], Acceleration: X -0.61, Y -0.08 m/s^2, Velocity: 8.56 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "4f5e35aa6c6a426ca945e206fb2f4921",
+        "sample_id": "3e8750f331d7499e9b5123e9eb70f2e2",
+        "sample_token": "3e8750f331d7499e9b5123e9eb70f2e2",
+        "source_row_index": 1349,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.25, -0.08], [8.47, -0.28], [12.65, -0.57], [16.83, -0.96], [21.09, -1.48], [25.36, -2.17]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 1,
+      "t_source_ms": 1533151604012.404,
+      "source_seq": 1350,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151604012.404,
+      "observation_end_ms": 1533151604012.404,
+      "prediction_anchor_ms": 1533151604012.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151604012404.jpg",
+          "t_source_ms": 1533151604012.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.61,
+        "accel_y_mps2": -0.08,
+        "speed_mps": 8.56,
+        "steering_angle": -0.16
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 0.5 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-0.5s) [-4.25, 0.0], Acceleration: X -0.61, Y -0.08 m/s^2, Velocity: 8.56 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X -0.58, Y -0.34 m/s^2, Velocity: 8.36 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "ba01f58b926a472b9d146cb5a54e9a2e",
+        "sample_id": "3950bd41f74548429c0f7700ff3d8269",
+        "sample_token": "3950bd41f74548429c0f7700ff3d8269",
+        "source_row_index": 1350,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.22, -0.12], [8.4, -0.34], [12.59, -0.66], [16.86, -1.1], [21.14, -1.71], [25.52, -2.42]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 2,
+      "t_source_ms": 1533151604512.404,
+      "source_seq": 1351,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151604512.404,
+      "observation_end_ms": 1533151604512.404,
+      "prediction_anchor_ms": 1533151604512.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151604512404.jpg",
+          "t_source_ms": 1533151604512.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.61,
+        "accel_y_mps2": -0.08,
+        "speed_mps": 8.56,
+        "steering_angle": -0.16
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 1.0 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-1.0s) [-8.47, -0.11], Acceleration: X -0.61, Y -0.08 m/s^2, Velocity: 8.56 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-0.5s) [-4.22, 0.01], Acceleration: X -0.58, Y -0.34 m/s^2, Velocity: 8.36 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X -0.29, Y -0.39 m/s^2, Velocity: 8.24 m/s, Steering angle: -0.32 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "a4f0ea2892094f4586a0e2c84f456d8e",
+        "sample_id": "c5f58c19249d4137ae063b0e9ecd8b8e",
+        "sample_token": "c5f58c19249d4137ae063b0e9ecd8b8e",
+        "source_row_index": 1351,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.19, -0.1], [8.39, -0.31], [12.67, -0.63], [16.96, -1.12], [21.36, -1.7], [25.74, -2.34]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 3,
+      "t_source_ms": 1533151605012.404,
+      "source_seq": 1352,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151605012.404,
+      "observation_end_ms": 1533151605012.404,
+      "prediction_anchor_ms": 1533151605012.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151605012404.jpg",
+          "t_source_ms": 1533151605012.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.61,
+        "accel_y_mps2": -0.08,
+        "speed_mps": 8.56,
+        "steering_angle": -0.16
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 1.5 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-1.5s) [-12.64, -0.38], Acceleration: X -0.61, Y -0.08 m/s^2, Velocity: 8.56 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-1.0s) [-8.4, -0.14], Acceleration: X -0.58, Y -0.34 m/s^2, Velocity: 8.36 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-0.5s) [-4.19, -0.02], Acceleration: X -0.29, Y -0.39 m/s^2, Velocity: 8.24 m/s, Steering angle: -0.32 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X -0.27, Y -0.45 m/s^2, Velocity: 8.19 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "78c6783107c4461e830783480eeda657",
+        "sample_id": "700c1a25559b4433be532de3475e58a9",
+        "sample_token": "700c1a25559b4433be532de3475e58a9",
+        "source_row_index": 1352,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.19, -0.08], [8.48, -0.28], [12.78, -0.64], [17.19, -1.1], [21.58, -1.61], [26.02, -2.16]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 4,
+      "t_source_ms": 1533151605512.404,
+      "source_seq": 1353,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151605512.404,
+      "observation_end_ms": 1533151605512.404,
+      "prediction_anchor_ms": 1533151605512.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151605512404.jpg",
+          "t_source_ms": 1533151605512.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.61,
+        "accel_y_mps2": -0.08,
+        "speed_mps": 8.56,
+        "steering_angle": -0.16
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 2.0 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-2.0s) [-16.8, -0.76], Acceleration: X -0.61, Y -0.08 m/s^2, Velocity: 8.56 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-1.5s) [-12.57, -0.4], Acceleration: X -0.58, Y -0.34 m/s^2, Velocity: 8.36 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-1.0s) [-8.37, -0.17], Acceleration: X -0.29, Y -0.39 m/s^2, Velocity: 8.24 m/s, Steering angle: -0.32 (positive: left turn, negative: right turn), (t-0.5s) [-4.19, -0.03], Acceleration: X -0.27, Y -0.45 m/s^2, Velocity: 8.19 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X -0.22, Y -0.35 m/s^2, Velocity: 8.25 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "fa18edcec56e4a87a5cbd9e04a2f3a09",
+        "sample_id": "747aa46b9a4641fe90db05d97db2acea",
+        "sample_token": "747aa46b9a4641fe90db05d97db2acea",
+        "source_row_index": 1353,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.28, -0.08], [8.59, -0.33], [13.0, -0.66], [17.4, -1.05], [21.84, -1.49], [26.21, -1.94]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 5,
+      "t_source_ms": 1533151606012.404,
+      "source_seq": 1354,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151606012.404,
+      "observation_end_ms": 1533151606012.404,
+      "prediction_anchor_ms": 1533151606012.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151606012404.jpg",
+          "t_source_ms": 1533151606012.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.61,
+        "accel_y_mps2": -0.08,
+        "speed_mps": 8.56,
+        "steering_angle": -0.16
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 2.5 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-2.5s) [-21.04, -1.18], Acceleration: X -0.61, Y -0.08 m/s^2, Velocity: 8.56 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-2.0s) [-16.83, -0.72], Acceleration: X -0.58, Y -0.34 m/s^2, Velocity: 8.36 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-1.5s) [-12.64, -0.39], Acceleration: X -0.29, Y -0.39 m/s^2, Velocity: 8.24 m/s, Steering angle: -0.32 (positive: left turn, negative: right turn), (t-1.0s) [-8.46, -0.15], Acceleration: X -0.27, Y -0.45 m/s^2, Velocity: 8.19 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-0.5s) [-4.28, -0.02], Acceleration: X -0.22, Y -0.35 m/s^2, Velocity: 8.25 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X -0.3, Y -0.3 m/s^2, Velocity: 8.42 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "42563f19747741318b4983bbc61a47b1",
+        "sample_id": "f4f86af4da3b49e79497deda5c5f223a",
+        "sample_token": "f4f86af4da3b49e79497deda5c5f223a",
+        "source_row_index": 1354,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.31, -0.15], [8.72, -0.38], [13.13, -0.67], [17.57, -1.0], [21.95, -1.34], [25.82, -1.65]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 6,
+      "t_source_ms": 1533151606512.404,
+      "source_seq": 1355,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151606512.404,
+      "observation_end_ms": 1533151606512.404,
+      "prediction_anchor_ms": 1533151606512.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151606512404.jpg",
+          "t_source_ms": 1533151606512.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.61,
+        "accel_y_mps2": -0.08,
+        "speed_mps": 8.56,
+        "steering_angle": -0.16
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 3.0 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-3.0s) [-25.35, -1.82], Acceleration: X -0.61, Y -0.08 m/s^2, Velocity: 8.56 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-2.5s) [-21.14, -1.23], Acceleration: X -0.58, Y -0.34 m/s^2, Velocity: 8.36 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-2.0s) [-16.96, -0.77], Acceleration: X -0.29, Y -0.39 m/s^2, Velocity: 8.24 m/s, Steering angle: -0.32 (positive: left turn, negative: right turn), (t-1.5s) [-12.78, -0.4], Acceleration: X -0.27, Y -0.45 m/s^2, Velocity: 8.19 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-1.0s) [-8.6, -0.14], Acceleration: X -0.22, Y -0.35 m/s^2, Velocity: 8.25 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-0.5s) [-4.32, 0.02], Acceleration: X -0.3, Y -0.3 m/s^2, Velocity: 8.42 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X -0.18, Y -0.49 m/s^2, Velocity: 8.55 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "a1e3e016cc5442b7b9c84652615b24f7",
+        "sample_id": "6832e717621341568c759151b5974512",
+        "sample_token": "6832e717621341568c759151b5974512",
+        "source_row_index": 1355,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.43, -0.09], [8.85, -0.24], [13.31, -0.43], [17.7, -0.64], [21.58, -0.83], [24.83, -0.97]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 7,
+      "t_source_ms": 1533151607012.404,
+      "source_seq": 1356,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151607012.404,
+      "observation_end_ms": 1533151607012.404,
+      "prediction_anchor_ms": 1533151607012.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151607012404.jpg",
+          "t_source_ms": 1533151607012.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.58,
+        "accel_y_mps2": -0.34,
+        "speed_mps": 8.36,
+        "steering_angle": -0.27
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 3.0 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-3.0s) [-25.57, -1.66], Acceleration: X -0.58, Y -0.34 m/s^2, Velocity: 8.36 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-2.5s) [-21.39, -1.11], Acceleration: X -0.29, Y -0.39 m/s^2, Velocity: 8.24 m/s, Steering angle: -0.32 (positive: left turn, negative: right turn), (t-2.0s) [-17.22, -0.66], Acceleration: X -0.27, Y -0.45 m/s^2, Velocity: 8.19 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-1.5s) [-13.04, -0.32], Acceleration: X -0.22, Y -0.35 m/s^2, Velocity: 8.25 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-1.0s) [-8.76, -0.07], Acceleration: X -0.3, Y -0.3 m/s^2, Velocity: 8.42 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-0.5s) [-4.43, 0.0], Acceleration: X -0.18, Y -0.49 m/s^2, Velocity: 8.55 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X 0.09, Y -0.22 m/s^2, Velocity: 8.74 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "054c2431ba324912bb4799b9217f5b7b",
+        "sample_id": "c59e60042a8643e899008da2e446acca",
+        "sample_token": "c59e60042a8643e899008da2e446acca",
+        "source_row_index": 1356,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.42, -0.06], [8.89, -0.16], [13.29, -0.28], [17.18, -0.38], [20.43, -0.45], [22.52, -0.51]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 8,
+      "t_source_ms": 1533151607512.404,
+      "source_seq": 1357,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151607512.404,
+      "observation_end_ms": 1533151607512.404,
+      "prediction_anchor_ms": 1533151607512.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151607512404.jpg",
+          "t_source_ms": 1533151607512.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.29,
+        "accel_y_mps2": -0.39,
+        "speed_mps": 8.24,
+        "steering_angle": -0.32
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 3.0 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-3.0s) [-25.83, -1.38], Acceleration: X -0.29, Y -0.39 m/s^2, Velocity: 8.24 m/s, Steering angle: -0.32 (positive: left turn, negative: right turn), (t-2.5s) [-21.66, -0.88], Acceleration: X -0.27, Y -0.45 m/s^2, Velocity: 8.19 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-2.0s) [-17.48, -0.48], Acceleration: X -0.22, Y -0.35 m/s^2, Velocity: 8.25 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-1.5s) [-13.2, -0.18], Acceleration: X -0.3, Y -0.3 m/s^2, Velocity: 8.42 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-1.0s) [-8.87, -0.05], Acceleration: X -0.18, Y -0.49 m/s^2, Velocity: 8.55 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-0.5s) [-4.43, 0.0], Acceleration: X 0.09, Y -0.22 m/s^2, Velocity: 8.74 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X 0.12, Y -0.11 m/s^2, Velocity: 8.91 m/s, Steering angle: -0.11 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "94449679456646028efd31ec73c6ae47",
+        "sample_id": "fa65a298c01f44e7a182bbf9e5fe3697",
+        "sample_token": "fa65a298c01f44e7a182bbf9e5fe3697",
+        "source_row_index": 1357,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.48, -0.04], [8.88, -0.11], [12.78, -0.16], [16.04, -0.19], [18.12, -0.22], [20.15, -0.25]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 9,
+      "t_source_ms": 1533151608012.404,
+      "source_seq": 1358,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151608012.404,
+      "observation_end_ms": 1533151608012.404,
+      "prediction_anchor_ms": 1533151608012.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151608012404.jpg",
+          "t_source_ms": 1533151608012.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.27,
+        "accel_y_mps2": -0.45,
+        "speed_mps": 8.19,
+        "steering_angle": -0.3
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 3.0 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-3.0s) [-26.14, -0.96], Acceleration: X -0.27, Y -0.45 m/s^2, Velocity: 8.19 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-2.5s) [-21.96, -0.54], Acceleration: X -0.22, Y -0.35 m/s^2, Velocity: 8.25 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-2.0s) [-17.68, -0.22], Acceleration: X -0.3, Y -0.3 m/s^2, Velocity: 8.42 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-1.5s) [-13.35, -0.07], Acceleration: X -0.18, Y -0.49 m/s^2, Velocity: 8.55 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-1.0s) [-8.91, 0.0], Acceleration: X 0.09, Y -0.22 m/s^2, Velocity: 8.74 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-0.5s) [-4.48, 0.02], Acceleration: X 0.12, Y -0.11 m/s^2, Velocity: 8.91 m/s, Steering angle: -0.11 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X -0.27, Y 0.04 m/s^2, Velocity: 8.86 m/s, Steering angle: 0.0 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "350b563e0523486391eba9d010337e2d",
+        "sample_id": "a98fba72bde9433fb882032d18aedb2e",
+        "sample_token": "a98fba72bde9433fb882032d18aedb2e",
+        "source_row_index": 1358,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [4.4, -0.05], [8.3, -0.08], [11.56, -0.1], [13.65, -0.11], [15.68, -0.13], [17.08, -0.14]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 10,
+      "t_source_ms": 1533151608512.404,
+      "source_seq": 1359,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151608512.404,
+      "observation_end_ms": 1533151608512.404,
+      "prediction_anchor_ms": 1533151608512.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151608512404.jpg",
+          "t_source_ms": 1533151608512.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.22,
+        "accel_y_mps2": -0.35,
+        "speed_mps": 8.25,
+        "steering_angle": -0.27
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 3.0 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-3.0s) [-26.36, -0.38], Acceleration: X -0.22, Y -0.35 m/s^2, Velocity: 8.25 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-2.5s) [-22.07, -0.08], Acceleration: X -0.3, Y -0.3 m/s^2, Velocity: 8.42 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-2.0s) [-17.75, 0.05], Acceleration: X -0.18, Y -0.49 m/s^2, Velocity: 8.55 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-1.5s) [-13.31, 0.11], Acceleration: X 0.09, Y -0.22 m/s^2, Velocity: 8.74 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-1.0s) [-8.88, 0.11], Acceleration: X 0.12, Y -0.11 m/s^2, Velocity: 8.91 m/s, Steering angle: -0.11 (positive: left turn, negative: right turn), (t-0.5s) [-4.4, 0.07], Acceleration: X -0.27, Y 0.04 m/s^2, Velocity: 8.86 m/s, Steering angle: 0.0 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X -1.87, Y -0.02 m/s^2, Velocity: 8.32 m/s, Steering angle: 0.0 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "3d1b68481c894b0c84291b7d923e2e23",
+        "sample_id": "b6b0d9f2f2e14a3aaa2c8aedeb1edb69",
+        "sample_token": "b6b0d9f2f2e14a3aaa2c8aedeb1edb69",
+        "source_row_index": 1359,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [3.9, -0.06], [7.15, -0.08], [9.24, -0.11], [11.27, -0.14], [12.67, -0.15], [13.58, -0.17]</PLANNING>"
+      }
+    },
+    {
+      "frame_id": 11,
+      "t_source_ms": 1533151609012.404,
+      "source_seq": 1360,
+      "scene_id": "scene-0103",
+      "observation_start_ms": 1533151609012.404,
+      "observation_end_ms": 1533151609012.404,
+      "prediction_anchor_ms": 1533151609012.404,
+      "target_horizons_ms": [
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0
+      ],
+      "sensor_refs": [
+        {
+          "modality": "camera",
+          "sensor_id": "CAM_FRONT",
+          "path": "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151609012404.jpg",
+          "t_source_ms": 1533151609012.404,
+          "frame_transform": null,
+          "valid": true
+        }
+      ],
+      "history_refs": [],
+      "uses_future_context": false,
+      "ego_state": {
+        "accel_x_mps2": -0.3,
+        "accel_y_mps2": -0.3,
+        "speed_mps": 8.42,
+        "steering_angle": -0.3
+      },
+      "nav": {},
+      "extras": {
+        "prompt": "You are an autonomous driving agent. You have access to a front view camera image of a vehicle <image>. Your task is to do your best to predict future waypoints for the vehicle over the next 3 timesteps, given the vehicle's intent inferred from the images.Provided are the previous ego vehicle status recorded over the last 3.0 seconds (at 0.5-second intervals). This includes the x and y coordinates of the ego vehicle. Positive x means forward direction while positive y means leftwards. The data is presented in the format [x, y]:.(t-3.0s) [-25.95, 0.0], Acceleration: X -0.3, Y -0.3 m/s^2, Velocity: 8.42 m/s, Steering angle: -0.3 (positive: left turn, negative: right turn), (t-2.5s) [-21.63, 0.13], Acceleration: X -0.18, Y -0.49 m/s^2, Velocity: 8.55 m/s, Steering angle: -0.27 (positive: left turn, negative: right turn), (t-2.0s) [-17.19, 0.18], Acceleration: X 0.09, Y -0.22 m/s^2, Velocity: 8.74 m/s, Steering angle: -0.16 (positive: left turn, negative: right turn), (t-1.5s) [-12.77, 0.17], Acceleration: X 0.12, Y -0.11 m/s^2, Velocity: 8.91 m/s, Steering angle: -0.11 (positive: left turn, negative: right turn), (t-1.0s) [-8.3, 0.13], Acceleration: X -0.27, Y 0.04 m/s^2, Velocity: 8.86 m/s, Steering angle: 0.0 (positive: left turn, negative: right turn), (t-0.5s) [-3.9, 0.06], Acceleration: X -1.87, Y -0.02 m/s^2, Velocity: 8.32 m/s, Steering angle: 0.0 (positive: left turn, negative: right turn), (t-0.0s) [0.0, 0.0], Acceleration: X -2.78, Y 0.02 m/s^2, Velocity: 7.21 m/s, Steering angle: -0.03 (positive: left turn, negative: right turn)\n",
+        "sample_data_token": "579c17cec3f94f0cbb84b8b95590841c",
+        "sample_id": "796b1988dd254f74bf2fb19ba9c5b8c6",
+        "sample_token": "796b1988dd254f74bf2fb19ba9c5b8c6",
+        "source_row_index": 1360,
+        "target_text": "<PLANNING>Predicted future movement details for the next 3 seconds (sampled at 0.5-second intervals), including BEV location in x and y directions (in meters). Positive x means forward direction while positive y means leftwards. The output is formatted as [x, y]: [3.25, -0.03], [5.34, -0.06], [7.36, -0.09], [8.77, -0.11], [9.68, -0.12], [10.42, -0.13]</PLANNING>"
+      }
+    }
+  ],
+  "images_sha256": {
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151603512404.jpg": "0e2067a1618c4424050c45c393ada8c9dbf130fff8d6015004fce901dc07984d",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151604012404.jpg": "d5624fcecf12310c3d0760362e097c38cdcdce987e032aaf2883071cd14e2732",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151604512404.jpg": "0bb82b89f9e6ce47d9e1bcd747b01fe3fd342ccc67eb7a9c693a3fc3fc73a6bc",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151605012404.jpg": "54384bc8c4896f349bdc643b573f398fbb03ee842ac2af2af2c602a62f48f79d",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151605512404.jpg": "fc82f0d43b5c2d93b5f5aedc3ef491e7a2d5e3c5ac86be4918d8a0b991205ce5",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151606012404.jpg": "85b1b0937c423c393e4a79cfd755d31d6dc3711ca42d778514091b0f507a3b17",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151606512404.jpg": "5e4d9975dcf69a7533a68e760b7cd0194ae64d9dd8665efb6c6e740ff5f714bb",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151607012404.jpg": "d3af1fcf714ea2e40e874f69adb6e2abfb4fc7eff5827e016b8b50b4f5f2f500",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151607512404.jpg": "3b2a7c953923f91f569523d45d2b670bddf2b90b483bfeeee1ee323e8fce6101",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151608012404.jpg": "081173c3a683512349f94905fa8bbb07c5b5e181cabf53d10812412c3a108a4e",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151608512404.jpg": "f4cb74ce2a03facad9490b4ae1da64581eb5ae7982151b0e76236f527e4e5b28",
+    "/home/stark/overdrive_data/datasets/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151609012404.jpg": "e8275a4c6eae82284334d554b31abd979c3e1ba137e73ab2f158854627684423"
+  }
+}

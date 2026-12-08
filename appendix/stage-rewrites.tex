@@ -1,0 +1,40 @@
+\section{Why the stage rewrites preserve the program}
+\paragraph{Model.}
+A frame supplies the same ordered input to the original and the transformed program. A stage reads input values, intermediate values and named state, then produces values, writes state and may perform outside effects. A state may persist across frames. The set $\Fut$ contains the canonical states that a later frame reads. A program's history after a frame is the contents of these states. Two names for the same storage denote one state. Scopes have distinct instances: two requests create two instances even when they happen to have identical inputs.
+
+The adapter description is \emph{faithful} when it accounts for the dependencies, mutable aliases, external effects and reset behavior used by the rules. A stage is pure when it writes no state and its complete list of external effects is empty. The proof fixes the build and numerical execution: equal declared inputs and state give equal results. This includes random generators, positions, cache cursors and metadata whenever they influence a later read. An independently reset per-target generator starts from the same state on a given target in both executions.
+
+\begin{theorem}[History invariance; Theorem 1 of the paper]
+Let $K$ be the stages marked \rulefont{Keep}. Every stage outside $K$ must satisfy \rulefont{Optional}, and no stage in $K$ may read a state that a stage outside $K$ writes. For any input sequence and any set $\Gamma$ of selected frames, executing $K$ in input order on every frame, and the optional work on frames in $\Gamma$, gives the same history after every frame as full processing. The observed outputs on every frame in $\Gamma$ are equal.
+\end{theorem}
+\begin{proof}
+Compare two runs that start from the same state, one full and one split. The rules ensure three facts. First, every stage writing $\Fut$ is kept. Second, \rulefont{Keep-Up} retains the producers of the values that kept stages read. Third, optional stages are pure or confine their writes to scratch and generators reset for each target, with no outside effects. The conflict premise applies after resolving aliases.
+
+Induct on the frames. At entry to the first frame both runs agree on $\Fut$ and on every state read by a kept stage. Suppose this holds on entry to frame $t$. Traverse the kept stages in their original dependency order. Each reads the same frame inputs and the same intermediate values, since their producers are kept and have already run. Each reads the same state: the entry values agree, prior kept writes agree, and optional work cannot write a state that it reads. Thus the stage produces the same values and performs the same writes in both runs. Every writer of $\Fut$ was in this traversal. History therefore agrees after the frame, as do the states that kept stages will read next. This proves the induction step even when all optional work is skipped.
+
+On a frame $t\in\Gamma$, traverse all stages in the original order. Optional computations read the same frame inputs, kept-stage results and live history. Scratch starts from the common target reset; earlier optional writes on this target agree by induction in stage order. Hence each observed output agrees. Skipping optional work on an earlier frame cannot affect this argument.
+\end{proof}
+\paragraph{Example.}
+An update that encodes a camera frame, appends its features to KV memory and advances the valid length must execute even on a frame with no published trajectory. A temporary generator reset for each selected target can belong to optional work. A shared generator whose state the next update reads cannot. The theorem concerns values on corresponding frames; the timestamps at which a result becomes available are measured in Q3.
+
+\begin{lemma}[Stability within a scope]
+If $\mathit{Stable}(v,\sigma)$ is derived, $v$ is constant throughout each instance of $\sigma$.
+\end{lemma}
+\begin{proof}
+Induct on the derivation. An input bound in an enclosing scope keeps its value for the instance. A snapshot constructed once in an enclosing scope is read-only thereafter, even if its producer used randomness when constructing it. For the remaining rule, a pure producer reads only values already proven stable. Re-executing it returns the same value. Mutable state cannot independently satisfy a stability premise.
+\end{proof}
+
+\begin{theorem}[Reuse]
+If $\mathit{Reuse}(s,\sigma)$ is derived, returning the outputs of the first call of $s$ for later calls within the same instance of $\sigma$ preserves all observable outputs and state.
+\end{theorem}
+\begin{proof}
+The rule requires a pure stage with every read stable in $\sigma$. The lemma gives identical operands, hence identical outputs. Skipping a repeated call removes no write or outside effect. Every consumer therefore receives exactly what the original call supplied. Invalidate the stored value at the scope boundary or on a change of build.
+\end{proof}
+\begin{theorem}[Delete]
+If $\mathit{Delete}(s)$ is derived, removing $s$ preserves every observed output and state.
+\end{theorem}
+\begin{proof}
+The rule requires purity, no observed output of $s$, and no live consumer of any output of $s$. Removing the stage therefore changes neither state nor the inputs of any remaining stage. Induction over the remaining stages gives the same observations.
+\end{proof}
+\paragraph{Numerical candidates.}
+Changing layer precision or arithmetic creates a new candidate whose behavior must be measured. For a fixed finite population of $N$ inputs, a full census gives its exact deviation fraction. For a uniform sample of $n$ inputs without replacement, the number of events has a hypergeometric distribution conditional on the unknown total event count. Invert its lower tail for a one-sided upper confidence limit on that total. For $k$ frozen candidates use failure probability $\delta/k$ per candidate. By the union bound all $k$ upper limits hold together with probability at least $1-\delta$, so selecting the fastest admitted candidate retains the bound. The population, event definition and shortlist must be fixed before inspecting these data. The 107-clip census in Q4 uses the first, exact procedure.

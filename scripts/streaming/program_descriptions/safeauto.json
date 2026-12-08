@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "name": "safeauto",
+  "scopes": {
+    "deployment": null,
+    "stream": "deployment",
+    "frame": "stream",
+    "request": "frame",
+    "question": "request",
+    "token": "question"
+  },
+  "values": {
+    "weights": {
+      "scope": "deployment",
+      "snapshot": false
+    },
+    "quant_metadata": {
+      "scope": "deployment",
+      "snapshot": false
+    },
+    "video": {
+      "scope": "request",
+      "snapshot": false
+    },
+    "question": {
+      "scope": "question",
+      "snapshot": false
+    },
+    "pixels": {
+      "scope": "request",
+      "snapshot": true
+    },
+    "features": {
+      "scope": "question",
+      "snapshot": false
+    },
+    "embeddings": {
+      "scope": "question",
+      "snapshot": false
+    },
+    "hidden": {
+      "scope": "question",
+      "snapshot": false
+    },
+    "expanded_scales": {
+      "scope": "token",
+      "snapshot": false
+    },
+    "answer": {
+      "scope": "token",
+      "snapshot": false
+    }
+  },
+  "states": {
+    "python_rng": {
+      "scope": "stream",
+      "alias": "python_rng",
+      "future_readers": [
+        "prepare"
+      ],
+      "reset": null
+    },
+    "conversation": {
+      "scope": "request",
+      "alias": "conversation",
+      "future_readers": [
+        "prompt"
+      ],
+      "reset": "per_target"
+    },
+    "prefix_cache": {
+      "scope": "request",
+      "alias": "prefix_cache",
+      "future_readers": [],
+      "reset": "per_target"
+    }
+  },
+  "stages": [
+    {
+      "id": "prepare",
+      "reads": [
+        "video",
+        "python_rng"
+      ],
+      "outputs": [
+        "pixels"
+      ],
+      "scope": "request",
+      "source": "scripts/streaming/safeauto_toolbox_worker.py",
+      "resources": [
+        "cpu"
+      ],
+      "writes": [
+        "python_rng"
+      ],
+      "effects": [],
+      "effects_complete": true
+    },
+    {
+      "id": "vision",
+      "reads": [
+        "pixels",
+        "weights"
+      ],
+      "outputs": [
+        "features"
+      ],
+      "scope": "question",
+      "source": "scripts/streaming/safeauto_toolbox_worker.py",
+      "resources": [
+        "gpu"
+      ],
+      "writes": [],
+      "effects": [],
+      "effects_complete": true
+    },
+    {
+      "id": "prompt",
+      "reads": [
+        "question",
+        "conversation",
+        "features"
+      ],
+      "outputs": [
+        "embeddings"
+      ],
+      "scope": "question",
+      "source": "scripts/streaming/safeauto_toolbox_worker.py",
+      "resources": [
+        "cpu"
+      ],
+      "writes": [],
+      "effects": [],
+      "effects_complete": true
+    },
+    {
+      "id": "prefill",
+      "reads": [
+        "embeddings",
+        "weights"
+      ],
+      "outputs": [
+        "hidden"
+      ],
+      "scope": "question",
+      "source": "scripts/streaming/prefix_kv_reuse.py",
+      "resources": [
+        "gpu"
+      ],
+      "writes": [
+        "prefix_cache"
+      ],
+      "effects": [],
+      "effects_complete": true,
+      "prefix": {
+        "attention": "causal",
+        "positions": "default_unpadded",
+        "match": "expanded_embeddings",
+        "cache_scope": "request",
+        "guard_source": "scripts/streaming/prefix_kv_reuse.py",
+        "evaluation": "deterministic"
+      }
+    },
+    {
+      "id": "scales",
+      "reads": [
+        "quant_metadata"
+      ],
+      "outputs": [
+        "expanded_scales"
+      ],
+      "scope": "token",
+      "source": "scripts/streaming/quant_scale_precompute.py",
+      "resources": [
+        "gpu"
+      ],
+      "writes": [],
+      "effects": [],
+      "effects_complete": true
+    },
+    {
+      "id": "decode",
+      "reads": [
+        "hidden",
+        "weights",
+        "expanded_scales",
+        "prefix_cache"
+      ],
+      "outputs": [
+        "answer"
+      ],
+      "scope": "token",
+      "source": "scripts/streaming/safeauto_toolbox_worker.py",
+      "resources": [
+        "gpu"
+      ],
+      "writes": [
+        "prefix_cache"
+      ],
+      "effects": [],
+      "effects_complete": true
+    },
+    {
+      "id": "append_answer",
+      "reads": [
+        "answer"
+      ],
+      "outputs": [],
+      "scope": "question",
+      "source": "scripts/streaming/safeauto_toolbox_worker.py",
+      "resources": [
+        "cpu"
+      ],
+      "writes": [
+        "conversation"
+      ],
+      "effects": [],
+      "effects_complete": true
+    }
+  ],
+  "observable_outputs": [
+    "answer"
+  ],
+  "factors": [
+    {
+      "key": "feature",
+      "choices": [
+        0,
+        1
+      ],
+      "stages": [
+        "vision"
+      ],
+      "changes": [
+        "work_count",
+        "memory_lifetime"
+      ],
+      "requires_decisions": [
+        {
+          "kind": "reuse",
+          "stage": "vision"
+        }
+      ],
+      "contract_target": "exact_target"
+    },
+    {
+      "key": "prefix",
+      "choices": [
+        0,
+        1
+      ],
+      "stages": [
+        "prefill"
+      ],
+      "changes": [
+        "work_count",
+        "shape",
+        "kv_layout"
+      ],
+      "requires_decisions": [
+        {
+          "kind": "guarded_prefix_reuse",
+          "stage": "prefill"
+        }
+      ],
+      "contract_target": "numeric"
+    },
+    {
+      "key": "precision",
+      "choices": [
+        "fp16",
+        "nf4",
+        "fp4"
+      ],
+      "stages": [
+        "prefill",
+        "decode"
+      ],
+      "changes": [
+        "precision",
+        "weight_bytes"
+      ],
+      "requires_decisions": [],
+      "contract_target": "numeric"
+    },
+    {
+      "key": "scales",
+      "choices": [
+        0,
+        1
+      ],
+      "stages": [
+        "scales",
+        "decode"
+      ],
+      "changes": [
+        "work_count",
+        "memory_lifetime"
+      ],
+      "requires_decisions": [
+        {
+          "kind": "hoist",
+          "stage": "scales"
+        }
+      ],
+      "contract_target": "exact_target"
+    },
+    {
+      "key": "graph",
+      "choices": [
+        0,
+        1
+      ],
+      "stages": [
+        "decode"
+      ],
+      "changes": [
+        "launch",
+        "shape",
+        "kv_layout"
+      ],
+      "requires_decisions": [],
+      "contract_target": "numeric"
+    }
+  ],
+  "constraints": [
+    {
+      "when": {
+        "scales": [
+          1
+        ]
+      },
+      "require": {
+        "precision": [
+          "nf4",
+          "fp4"
+        ]
+      },
+      "kind": "applicability",
+      "reason": "scale precompute requires quantized weights"
+    }
+  ],
+  "execution_entry": "scripts/streaming/safeauto_toolbox_worker.py",
+  "description_origin": "Manual adapter facts checked against repository source; decisions are derived by frame_program.py."
+}

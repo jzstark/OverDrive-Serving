@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+envroot=${OVERDRIVE_TRT_ENV:?Set OVERDRIVE_TRT_ENV to the TensorRT-LLM environment directory}
+pkgs="$envroot/lib/python3.12/site-packages"
+pylib="$("$envroot/bin/python" -c 'import sysconfig;print(sysconfig.get_config_var("LIBDIR"))')"
+export LD_LIBRARY_PATH="$envroot/lib:$pylib:$pkgs/tensorrt_libs:$pkgs/torch/lib:$pkgs/nvidia/cu13/lib:$pkgs/nvidia/nccl/lib:$pkgs/nvidia/cudnn/lib:$pkgs/nvidia/cusparselt/lib:$pkgs/nvidia/nvshmem/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export PATH="$envroot/bin:$PATH"
+exec "$envroot/bin/python" "$@"

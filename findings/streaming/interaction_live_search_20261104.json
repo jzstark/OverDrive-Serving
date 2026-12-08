@@ -1,0 +1,4353 @@
+{
+  "status": "complete",
+  "searches": [
+    {
+      "part": "safeauto",
+      "method": "fixed",
+      "seed": 0,
+      "selected": "1_1_fp4_1_1",
+      "trace": [
+        {
+          "key": "0_0_fp16_0_0",
+          "loss": 1840.3713971666666,
+          "cost_s": 34.00959634780884,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_fixed_0/query_00/records.json",
+          "record_sha256": "53455ef13a0d5400ff0d64fa1906173e31399dcd17b72c2e209ff538fb4ca283",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_1_fp4_1_1",
+          "loss": 867.4703768333334,
+          "cost_s": 26.015806913375854,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_fixed_0/query_01/records.json",
+          "record_sha256": "82e1fd778b5da381b271bcea4fd04976de892c459dd097fb6548a67762468afa",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 2,
+      "query_s": 60.02540326118469,
+      "search_s": 60.03323769569397,
+      "native_ms": 1840.3713971666666,
+      "confirmation": {
+        "key": "1_1_fp4_1_1",
+        "loss": 867.0230638333333,
+        "cost_s": 26.006892919540405,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_fixed_0/confirmation/records.json",
+        "record_sha256": "2f1814f80b9964e5e14ae44664b75e629582a91a2f8369751634c4df60a0977f",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2900000000000027
+          },
+          {
+            "request": [
+              0,
+              "6"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2900000000000027
+          },
+          {
+            "request": [
+              1,
+              "6"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          }
+        ]
+      }
+    },
+    {
+      "part": "impromptu",
+      "method": "fixed",
+      "seed": 0,
+      "selected": "fp8_1_16_4_8",
+      "trace": [
+        {
+          "key": "bf16_0_0_2_4",
+          "loss": 1275.1087366666666,
+          "cost_s": 110.02067613601685,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_fixed_0/query_00/records.json",
+          "record_sha256": "22ec6beac2d35c12acfff7a6a3a0d93b9dfa6b2b68693be0bb92e866e81979ae",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "fp8_1_16_4_8",
+          "loss": 664.2650668333333,
+          "cost_s": 114.02237010002136,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_fixed_0/query_01/records.json",
+          "record_sha256": "ceb7baadb24e3d597a4f216f255514982bfcf8dd9adaa8968683ff4c5171b6c1",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 2,
+      "query_s": 224.0430462360382,
+      "search_s": 224.05624341964722,
+      "native_ms": 1275.1087366666666,
+      "confirmation": {
+        "key": "fp8_1_16_4_8",
+        "loss": 656.8305089166666,
+        "cost_s": 74.0143449306488,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_fixed_0/confirmation/records.json",
+        "record_sha256": "dfbe1df27fe9b9ac8a9b898299472b602c2c2eab36b05aa8e0ecc8288670e7ae",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.11457735400471282
+          },
+          {
+            "request": [
+              0,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06183274395154412
+          },
+          {
+            "request": [
+              0,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05492653559269173
+          },
+          {
+            "request": [
+              0,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.07111153061201522
+          },
+          {
+            "request": [
+              0,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0980766019153944
+          },
+          {
+            "request": [
+              0,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.056948448838183396
+          },
+          {
+            "request": [
+              0,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20769719072139184
+          },
+          {
+            "request": [
+              0,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20270832404815844
+          },
+          {
+            "request": [
+              0,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10677073180627142
+          },
+          {
+            "request": [
+              0,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05666666666666605
+          },
+          {
+            "request": [
+              0,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06666666666666643
+          },
+          {
+            "request": [
+              0,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10333333333333321
+          },
+          {
+            "request": [
+              1,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.11457735400471282
+          },
+          {
+            "request": [
+              1,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06183274395154412
+          },
+          {
+            "request": [
+              1,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05492653559269173
+          },
+          {
+            "request": [
+              1,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.07111153061201522
+          },
+          {
+            "request": [
+              1,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0980766019153944
+          },
+          {
+            "request": [
+              1,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.056948448838183396
+          },
+          {
+            "request": [
+              1,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20769719072139184
+          },
+          {
+            "request": [
+              1,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20270832404815844
+          },
+          {
+            "request": [
+              1,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10677073180627142
+          },
+          {
+            "request": [
+              1,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05666666666666605
+          },
+          {
+            "request": [
+              1,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06666666666666643
+          },
+          {
+            "request": [
+              1,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10333333333333321
+          },
+          {
+            "request": [
+              2,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.11457735400471282
+          },
+          {
+            "request": [
+              2,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06183274395154412
+          },
+          {
+            "request": [
+              2,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05492653559269173
+          },
+          {
+            "request": [
+              2,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.07111153061201522
+          },
+          {
+            "request": [
+              2,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0980766019153944
+          },
+          {
+            "request": [
+              2,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.056948448838183396
+          },
+          {
+            "request": [
+              2,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20769719072139184
+          },
+          {
+            "request": [
+              2,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20270832404815844
+          },
+          {
+            "request": [
+              2,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10677073180627142
+          },
+          {
+            "request": [
+              2,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05666666666666605
+          },
+          {
+            "request": [
+              2,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06666666666666643
+          },
+          {
+            "request": [
+              2,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10333333333333321
+          }
+        ]
+      },
+      "cache_cleanup": {
+        "path": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_fixed_0/cache",
+        "files": 385,
+        "bytes": 23897713,
+        "wall_s": 0.02084183692932129
+      }
+    },
+    {
+      "part": "minddrive",
+      "method": "fixed",
+      "seed": 0,
+      "selected": "1_6_1_1",
+      "trace": [
+        {
+          "key": "0_0_0_0",
+          "loss": 508.60175833333335,
+          "cost_s": 36.007577896118164,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_fixed_0/query_00/evaluation/records.json",
+          "record_sha256": "2b497af68ee9a0fa22f0d55bfa040c1cc7e5b64bf8ceb3a0ed59f5318222ca40",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_6_1_1",
+          "loss": 272.4912161666667,
+          "cost_s": 154.03665685653687,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_fixed_0/query_01/evaluation/records.json",
+          "record_sha256": "e010c033ad6d42591779f7408ac135051b7f46a4126764ce4bf84d5f127520fd",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 2,
+      "query_s": 190.04423475265503,
+      "search_s": 190.0642488002777,
+      "native_ms": 508.60175833333335,
+      "confirmation": {
+        "key": "1_6_1_1",
+        "loss": 266.83604383333335,
+        "cost_s": 152.02756595611572,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_fixed_0/confirmation/evaluation/records.json",
+        "record_sha256": "71a31490dfe08a099a1337c87bc6d263dab1ab8f5cb1a8744710fd320c75f2cf",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00020727214712375615
+          },
+          {
+            "request": [
+              0,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0003855429752205241
+          },
+          {
+            "request": [
+              0,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002317607470550231
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00035625391663418436
+          },
+          {
+            "request": [
+              0,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00016542368902725769
+          },
+          {
+            "request": [
+              0,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 9.619516136060253e-05
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00020727214712375615
+          },
+          {
+            "request": [
+              1,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0003855429752205241
+          },
+          {
+            "request": [
+              1,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002317607470550231
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00035625391663418436
+          },
+          {
+            "request": [
+              1,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00016542368902725769
+          },
+          {
+            "request": [
+              1,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 9.619516136060253e-05
+          }
+        ]
+      }
+    },
+    {
+      "part": "safeauto",
+      "method": "forward",
+      "seed": 0,
+      "selected": "1_1_fp4_1_1",
+      "trace": [
+        {
+          "key": "0_0_fp16_0_0",
+          "loss": 1891.7471651666667,
+          "cost_s": 36.007482290267944,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_0/query_00/records.json",
+          "record_sha256": "434d7493fdb59c1f1fb2cb2ae4e2517189652bab8d40155e1b64542252e53170",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_0_fp16_0_0",
+          "loss": 1808.0631056666666,
+          "cost_s": 32.0071816444397,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_0/query_01/records.json",
+          "record_sha256": "699c5da9dc5827045925593cab6c8208e6a20743cab76ea8c9647ac25bf35335",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_1_fp16_0_0",
+          "loss": 1265.0663881666667,
+          "cost_s": 26.006182193756104,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_0/query_02/records.json",
+          "record_sha256": "c01d64630861846592e561e0bfd1c4a3e1649e237296726c75958f387ee87ffe",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_1_fp4_0_0",
+          "loss": 1085.862618,
+          "cost_s": 24.00599455833435,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_0/query_03/records.json",
+          "record_sha256": "652769e1396c53ea31d35b362b9c189dcb805fec45f5df525141e4ebb2ff1c23",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_nf4_0_0",
+          "loss": 1089.4306445,
+          "cost_s": 24.006458282470703,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_0/query_04/records.json",
+          "record_sha256": "8ea0a31f9fb2176aa84dba5c9a83351093652d40fba35dd6e4cc57cd4da37ea1",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_fp4_1_0",
+          "loss": 972.7762816666667,
+          "cost_s": 24.006991386413574,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_0/query_05/records.json",
+          "record_sha256": "d5be84303b0cdce09ae2ed70ca6259278fa4a638372df0103e4146eb3d13415a",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_fp4_1_1",
+          "loss": 901.4420333333334,
+          "cost_s": 28.006760120391846,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_0/query_06/records.json",
+          "record_sha256": "6907b5f506a3ebc1101b53f16aa38769e7844d96ca5dca65fa58bd590826bd0e",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 7,
+      "query_s": 194.04705047607422,
+      "search_s": 194.06898260116577,
+      "native_ms": 1891.7471651666667,
+      "confirmation": {
+        "key": "1_1_fp4_1_1",
+        "loss": 867.5247353333333,
+        "cost_s": 28.005345821380615,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_0/confirmation/records.json",
+        "record_sha256": "395999c85c075074a8cfd03e76cb474273ec58f6ea9efe759b3cbc0599d54f86",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2900000000000027
+          },
+          {
+            "request": [
+              0,
+              "6"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2900000000000027
+          },
+          {
+            "request": [
+              1,
+              "6"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          }
+        ]
+      }
+    },
+    {
+      "part": "impromptu",
+      "method": "forward",
+      "seed": 0,
+      "selected": "fp8_1_4_2_4",
+      "trace": [
+        {
+          "key": "bf16_0_0_2_4",
+          "loss": 1258.3270648333332,
+          "cost_s": 108.02473092079163,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_0/query_00/records.json",
+          "record_sha256": "15915bf54aa6da3563b4046321b97eb052fad422de91c5dd6b8aae3c45ee2860",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "fp8_0_0_2_4",
+          "loss": 1051.6259365833334,
+          "cost_s": 126.02466249465942,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_0/query_01/records.json",
+          "record_sha256": "4e30fdbc2ca291a8b8e8763c88f2597ea076dc2291497a4754fdba431eaf4a72",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_0_2_4",
+          "loss": 656.428567,
+          "cost_s": 106.02897453308105,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_0/query_02/records.json",
+          "record_sha256": "761ab396ccee5af773b5c227f933241b953d190e068bc3832609eeb49423a5a4",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_16_2_4",
+          "loss": 591.9813266944444,
+          "cost_s": 112.02159857749939,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_0/query_03/records.json",
+          "record_sha256": "969a002eba8e18284c8eddd1f523b04165dfbd923ad45a155e17f7dd56b7f6b4",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_4_2_4",
+          "loss": 583.9305871666667,
+          "cost_s": 112.0282654762268,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_0/query_04/records.json",
+          "record_sha256": "16c14e8d74fec95cd1522124824f2d628393f5dbd2a429c74e7f21746c099b95",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_4_4_8",
+          "loss": 661.54087325,
+          "cost_s": 114.02814197540283,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_0/query_05/records.json",
+          "record_sha256": "8ea14ffb8119ba854df626835c525b95aa94245780a5de42c2ca1a993d58b59a",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 6,
+      "query_s": 678.1563739776611,
+      "search_s": 678.2179520130157,
+      "native_ms": 1258.3270648333332,
+      "confirmation": {
+        "key": "fp8_1_4_2_4",
+        "loss": 607.953267,
+        "cost_s": 72.01444888114929,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_0/confirmation/records.json",
+        "record_sha256": "045d5b8094b9440b9c698e94c1d503deea7b19906e86575a62f68e0e4bdc1ce1",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              0,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.034661152125560535
+          },
+          {
+            "request": [
+              0,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1642177526886695
+          },
+          {
+            "request": [
+              0,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.04037483025671561
+          },
+          {
+            "request": [
+              0,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10337959396220023
+          },
+          {
+            "request": [
+              0,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              0,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              0,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1400984469371591
+          },
+          {
+            "request": [
+              0,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05616639216384836
+          },
+          {
+            "request": [
+              0,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              0,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.27666666666666656
+          },
+          {
+            "request": [
+              0,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12720412860835076
+          },
+          {
+            "request": [
+              1,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              1,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.034661152125560535
+          },
+          {
+            "request": [
+              1,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1642177526886695
+          },
+          {
+            "request": [
+              1,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.04037483025671561
+          },
+          {
+            "request": [
+              1,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10337959396220023
+          },
+          {
+            "request": [
+              1,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              1,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              1,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1400984469371591
+          },
+          {
+            "request": [
+              1,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05616639216384836
+          },
+          {
+            "request": [
+              1,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              1,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.27666666666666656
+          },
+          {
+            "request": [
+              1,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12720412860835076
+          },
+          {
+            "request": [
+              2,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              2,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.034661152125560535
+          },
+          {
+            "request": [
+              2,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1642177526886695
+          },
+          {
+            "request": [
+              2,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.04037483025671561
+          },
+          {
+            "request": [
+              2,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10337959396220023
+          },
+          {
+            "request": [
+              2,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              2,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              2,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1400984469371591
+          },
+          {
+            "request": [
+              2,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05616639216384836
+          },
+          {
+            "request": [
+              2,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              2,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.27666666666666656
+          },
+          {
+            "request": [
+              2,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12720412860835076
+          }
+        ]
+      },
+      "cache_cleanup": {
+        "path": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_0/cache",
+        "files": 1243,
+        "bytes": 84528604,
+        "wall_s": 0.033391475677490234
+      }
+    },
+    {
+      "part": "minddrive",
+      "method": "forward",
+      "seed": 0,
+      "selected": "0_6_1_1",
+      "trace": [
+        {
+          "key": "0_0_0_0",
+          "loss": 392.9508754166667,
+          "cost_s": 34.006327390670776,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_0/query_00/evaluation/records.json",
+          "record_sha256": "4aa472a44ff759c4d4e3e17101cc8f36d4f48c25fd366c49618c42b75218aa9e",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_0_0_0",
+          "loss": 397.14589574999997,
+          "cost_s": 32.00698781013489,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_0/query_01/evaluation/records.json",
+          "record_sha256": "732b922ca7d01ffcfc05ffe5502adb55d519751d6e663cb66806a10945495399",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "0_3_0_0",
+          "loss": 361.41322691666664,
+          "cost_s": 32.006744146347046,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_0/query_02/evaluation/records.json",
+          "record_sha256": "30308faae5584a9804f849c501c706e516bd8fab3b8fc15b9e7150a6d1ff3b62",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "0_6_0_0",
+          "loss": 358.14618,
+          "cost_s": 30.00722074508667,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_0/query_03/evaluation/records.json",
+          "record_sha256": "0e1702bc5ff04c4425b947516110fdab96f91ac6ef347e2bb9b993ca29ed658b",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "0_6_1_0",
+          "loss": 350.00832375,
+          "cost_s": 30.007928133010864,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_0/query_04/evaluation/records.json",
+          "record_sha256": "5ac751cf99550d1dcb1b39a80ddbac69288c583743e2ecc677147913b1f54a9f",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "0_6_1_1",
+          "loss": 300.36754241666665,
+          "cost_s": 152.10175609588623,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_0/query_05/evaluation/records.json",
+          "record_sha256": "2498d15a638d575231c31820f8b98cd91bb6ccdfb96d72314d8e9c7aae9d3129",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 6,
+      "query_s": 310.1369643211365,
+      "search_s": 310.2283868789673,
+      "native_ms": 392.9508754166667,
+      "confirmation": {
+        "key": "0_6_1_1",
+        "loss": 300.5894808333333,
+        "cost_s": 152.03505563735962,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_0/confirmation/evaluation/records.json",
+        "record_sha256": "fe485942266510b2e3929bfa1ad85969ac0e895774bac951ac904fc8d3b0118c",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0001460307727824787
+          },
+          {
+            "request": [
+              0,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.000342022982522979
+          },
+          {
+            "request": [
+              0,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00022496051045131673
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00023369665422839087
+          },
+          {
+            "request": [
+              0,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002353750933595645
+          },
+          {
+            "request": [
+              0,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00043246893843267215
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0001460307727824787
+          },
+          {
+            "request": [
+              1,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.000342022982522979
+          },
+          {
+            "request": [
+              1,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00022496051045131673
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00023369665422839087
+          },
+          {
+            "request": [
+              1,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002353750933595645
+          },
+          {
+            "request": [
+              1,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00043246893843267215
+          }
+        ]
+      }
+    },
+    {
+      "part": "safeauto",
+      "method": "joint",
+      "seed": 0,
+      "selected": "1_1_fp4_1_1",
+      "trace": [
+        {
+          "key": "0_0_fp16_0_0",
+          "loss": 1837.9824174999999,
+          "cost_s": 34.0067663192749,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_0/query_00/records.json",
+          "record_sha256": "10508f79e2cc36bee303c38238115054526967bd487af4e5df74f585c434692e",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "0_1_nf4_0_0",
+          "loss": 1161.3644478333333,
+          "cost_s": 26.005162715911865,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_0/query_01/records.json",
+          "record_sha256": "4ce7a48bd78c1e4bd32cbfe0d1f1b6042b73d43fad7500f64c05c5fae45da813",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "0_1_nf4_1_1",
+          "loss": 972.7629005,
+          "cost_s": 30.00902485847473,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_0/query_02/records.json",
+          "record_sha256": "88119dec20aa98030eebde6f9b940ed5ad81e2e922c0934038f0ed3a37678b9d",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "0_1_nf4_1_1",
+          "loss": 966.4269456666666,
+          "cost_s": 28.006513118743896,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_0/query_03/records.json",
+          "record_sha256": "35b44e0c6cec7d3f2248b418226aecf5d768b50348c6fef716ccfd8bbd40fc3d",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_fp4_1_1",
+          "loss": 856.612513,
+          "cost_s": 26.006462335586548,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_0/query_04/records.json",
+          "record_sha256": "9ca7b5d4e8ad8ae520c0718ed3ffe17f08d730feb158976372f04eaf532e74c7",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_nf4_0_1",
+          "loss": 889.0720503333333,
+          "cost_s": 28.006231784820557,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_0/query_05/records.json",
+          "record_sha256": "6a5356362cebec78b8e6f4df1cf60fdde03536c4f159ab310ae1cf209861adf4",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_nf4_1_0",
+          "loss": 941.3979685,
+          "cost_s": 22.007579803466797,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_0/query_06/records.json",
+          "record_sha256": "30c1a4825747f39fe878c191a458bc655bee7615dfaaee545a6fd249e439ec70",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_fp4_1_1",
+          "loss": 881.1107308333334,
+          "cost_s": 26.014675617218018,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_0/query_07/records.json",
+          "record_sha256": "570ac8f474ab9d8a3c9553bde25099f5f2835dc70895965a0ddd170f41f4222e",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 8,
+      "query_s": 220.06241655349731,
+      "search_s": 220.10688519477844,
+      "native_ms": 1837.9824174999999,
+      "confirmation": {
+        "key": "1_1_fp4_1_1",
+        "loss": 888.2862255,
+        "cost_s": 26.005982875823975,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_0/confirmation/records.json",
+        "record_sha256": "548d293f7119c30bce9731c535c9cff2f2f6c57a6b5cd869a3d911e2bbf22b0f",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2900000000000027
+          },
+          {
+            "request": [
+              0,
+              "6"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2900000000000027
+          },
+          {
+            "request": [
+              1,
+              "6"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          }
+        ]
+      }
+    },
+    {
+      "part": "impromptu",
+      "method": "joint",
+      "seed": 0,
+      "selected": "fp8_1_16_2_4",
+      "trace": [
+        {
+          "key": "bf16_0_0_2_4",
+          "loss": 1265.5636340555557,
+          "cost_s": 108.01922917366028,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/query_00/records.json",
+          "record_sha256": "f617e3c55df6a089cb42b9729860aafa4029ed4bffddceb343a1ab670be1816e",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "fp8_0_4_2_4",
+          "loss": 897.2941311111111,
+          "cost_s": 126.02277445793152,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/query_01/records.json",
+          "record_sha256": "1253e7f0ac6c869f931bdcf3e06f3484192ba261917cc9c423f03ac00e4f9655",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_4_4_8",
+          "loss": 667.2164355833334,
+          "cost_s": 116.0238528251648,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/query_02/records.json",
+          "record_sha256": "dc88e39fbdc7ad2570b074851c350df5bef7207e17b8c5c4bc255c48bb4554ca",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_4_4_8",
+          "loss": 628.0597461111112,
+          "cost_s": 74.01247501373291,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/query_03/records.json",
+          "record_sha256": "79fb70203c5f47a782b9784c1d73ba1c3dca187cf1fb887dffe373f6cac8a595",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_16_4_8",
+          "loss": 627.6903809722222,
+          "cost_s": 110.0320634841919,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/query_04/records.json",
+          "record_sha256": "333cc3914d7e548af31f58233d2e9f13ada201ee2ce05d15275796331b281412",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_0_16_4_8",
+          "loss": 998.3398129444445,
+          "cost_s": 130.02384495735168,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/query_05/records.json",
+          "record_sha256": "8814550f85320dd8293f1c582d745bb674b9af3cf5193c8e1ac2aec0f5cc90d4",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_16_2_4",
+          "loss": 580.4007390277777,
+          "cost_s": 110.02398586273193,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/query_06/records.json",
+          "record_sha256": "a15684aa67683da8afc16f0e3281e8e8aa2bb91a8ede5bae058682ee040ffaba",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_16_2_4",
+          "loss": 573.1013662222223,
+          "cost_s": 70.02255249023438,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/query_07/records.json",
+          "record_sha256": "af8a43d8e4c7add1b4a447d437b5186df0b5156b40b78374be4985e6fde8f7b7",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 8,
+      "query_s": 844.1807782649994,
+      "search_s": 844.2484121322632,
+      "native_ms": 1265.5636340555557,
+      "confirmation": {
+        "key": "fp8_1_16_2_4",
+        "loss": 575.4793055277778,
+        "cost_s": 70.01400780677795,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/confirmation/records.json",
+        "record_sha256": "b358fb6da702daf649f0ce5c73cda26c4d04b1365034c877b33ef93fc47044fb",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              0,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.031666666666666655
+          },
+          {
+            "request": [
+              0,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.08375112106292948
+          },
+          {
+            "request": [
+              0,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12747732410702373
+          },
+          {
+            "request": [
+              0,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.094344327563676
+          },
+          {
+            "request": [
+              0,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              0,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              0,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13518241020358218
+          },
+          {
+            "request": [
+              0,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05000000000000001
+          },
+          {
+            "request": [
+              0,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              0,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2766666666666671
+          },
+          {
+            "request": [
+              0,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13046577717465963
+          },
+          {
+            "request": [
+              1,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              1,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.031666666666666655
+          },
+          {
+            "request": [
+              1,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.08375112106292948
+          },
+          {
+            "request": [
+              1,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12747732410702373
+          },
+          {
+            "request": [
+              1,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.094344327563676
+          },
+          {
+            "request": [
+              1,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              1,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              1,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13518241020358218
+          },
+          {
+            "request": [
+              1,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05000000000000001
+          },
+          {
+            "request": [
+              1,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              1,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2766666666666671
+          },
+          {
+            "request": [
+              1,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13046577717465963
+          },
+          {
+            "request": [
+              2,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              2,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.031666666666666655
+          },
+          {
+            "request": [
+              2,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.08375112106292948
+          },
+          {
+            "request": [
+              2,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12747732410702373
+          },
+          {
+            "request": [
+              2,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.094344327563676
+          },
+          {
+            "request": [
+              2,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              2,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              2,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13518241020358218
+          },
+          {
+            "request": [
+              2,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05000000000000001
+          },
+          {
+            "request": [
+              2,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              2,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2766666666666671
+          },
+          {
+            "request": [
+              2,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13046577717465963
+          }
+        ]
+      },
+      "cache_cleanup": {
+        "path": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_0/cache",
+        "files": 1337,
+        "bytes": 97304936,
+        "wall_s": 0.036576032638549805
+      }
+    },
+    {
+      "part": "minddrive",
+      "method": "joint",
+      "seed": 0,
+      "selected": "1_6_1_1",
+      "trace": [
+        {
+          "key": "0_0_0_0",
+          "loss": 380.18242541666666,
+          "cost_s": 32.00568461418152,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_0/query_00/evaluation/records.json",
+          "record_sha256": "008ddaf41e1f496b81ebf0bb2c999a421296b062537074bf0cf97bbb26287de9",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_0_1_0",
+          "loss": 343.47408975,
+          "cost_s": 30.00554347038269,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_0/query_01/evaluation/records.json",
+          "record_sha256": "9eaf76b138b1461b49acfff042054a11684a0b620ec1d34fcddb74908815fc7d",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_3_1_1",
+          "loss": 280.57314233333335,
+          "cost_s": 154.03988814353943,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_0/query_02/evaluation/records.json",
+          "record_sha256": "399ffc95b1ea10ed0cf22cce40c5b01071db7043185b859e165b5771d4eff46a",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_3_1_1",
+          "loss": 272.5017115,
+          "cost_s": 152.02570605278015,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_0/query_03/evaluation/records.json",
+          "record_sha256": "1d84f8e36078b080ef5cf7306eea47eecd633fe0194b4692b78271db1770e57a",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_6_1_1",
+          "loss": 265.0595420833333,
+          "cost_s": 150.04353189468384,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_0/query_04/evaluation/records.json",
+          "record_sha256": "31331f53f1c6b6fa4c1a62a7936e56bdc1886d4f0e3a3d38a3106878234c3092",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_6_0_1",
+          "loss": 273.4263305833333,
+          "cost_s": 156.05478262901306,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_0/query_05/evaluation/records.json",
+          "record_sha256": "76bd97a47d1bcb2e9990314e87747a8f1dcf9f41d978e27c5a3c7e40a7bbf561",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_3_0_1",
+          "loss": 271.05601341666664,
+          "cost_s": 156.02899646759033,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_0/query_06/evaluation/records.json",
+          "record_sha256": "ec7f7a76a216631cd9f8e385f3d3dc35270d2a3e64d1675c1cb49f48085bcab4",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_6_1_1",
+          "loss": 266.9687445,
+          "cost_s": 152.04669761657715,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_0/query_07/evaluation/records.json",
+          "record_sha256": "f892f8a6fd6759be90b6d3b47fa20ac467569b6d1ae5cfc93617917782e117dd",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 8,
+      "query_s": 982.2508308887482,
+      "search_s": 982.3450286388397,
+      "native_ms": 380.18242541666666,
+      "confirmation": {
+        "key": "1_6_1_1",
+        "loss": 277.0088001666667,
+        "cost_s": 150.02885699272156,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_0/confirmation/evaluation/records.json",
+        "record_sha256": "e945b822d1f2148be08d99a0c9e0909db139c53bbe90ecdd0f51a355ace744c6",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0001690468802824636
+          },
+          {
+            "request": [
+              0,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0004774909266796139
+          },
+          {
+            "request": [
+              0,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00020278782245517724
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002513297767309511
+          },
+          {
+            "request": [
+              0,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00014783586093298866
+          },
+          {
+            "request": [
+              0,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0004461919831553791
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0001690468802824636
+          },
+          {
+            "request": [
+              1,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0004774909266796139
+          },
+          {
+            "request": [
+              1,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00020278782245517724
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002513297767309511
+          },
+          {
+            "request": [
+              1,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00014783586093298866
+          },
+          {
+            "request": [
+              1,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0004461919831553791
+          }
+        ]
+      }
+    },
+    {
+      "part": "safeauto",
+      "method": "joint",
+      "seed": 1,
+      "selected": "1_1_nf4_1_1",
+      "trace": [
+        {
+          "key": "0_0_fp16_0_0",
+          "loss": 1881.0027479999999,
+          "cost_s": 36.007511377334595,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_1/query_00/records.json",
+          "record_sha256": "b5d0782c8f4f3e2def82e03f1ae992ffbfd83f2994bdf5c5145cc32e0c9725d0",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "0_1_fp16_0_1",
+          "loss": 1324.0864236666666,
+          "cost_s": 34.008384227752686,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_1/query_01/records.json",
+          "record_sha256": "245ae76dc1947c51028a8579317ce9b8a631832062ac847f8a2ce2f9dc8f70c8",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_1_fp4_0_1",
+          "loss": 914.1600573333333,
+          "cost_s": 28.0071017742157,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_1/query_02/records.json",
+          "record_sha256": "714d8742b312870a0147d085c5b1fe6da07592edc856726a89c3c24023e3c395",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_fp4_0_1",
+          "loss": 878.3474166666667,
+          "cost_s": 28.015211582183838,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_1/query_03/records.json",
+          "record_sha256": "35a75c9eff4c5c0df46b6e89b528decba46d4b30e5bb93b950f3379c324e8990",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_nf4_1_1",
+          "loss": 887.2223623333333,
+          "cost_s": 28.006556034088135,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_1/query_04/records.json",
+          "record_sha256": "ac84cbedd707113272f72fe86de2f22c04b5fe45f018a918c94b37ea58ea835e",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_fp4_1_1",
+          "loss": 873.9253686666667,
+          "cost_s": 26.006891012191772,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_1/query_05/records.json",
+          "record_sha256": "387a3578410764fc5192aa8bd4f1f4e4a779a9efd850126a784189699b7e967f",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "0_1_nf4_1_1",
+          "loss": 1007.0321486666667,
+          "cost_s": 28.007168769836426,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_1/query_06/records.json",
+          "record_sha256": "9c51fc485269c0b6d512e60f127fd90893cc5da2c7bddb5b4c16aa39c11d69bc",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_fp4_1_1",
+          "loss": 893.8337383333334,
+          "cost_s": 28.006060123443604,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_1/query_07/records.json",
+          "record_sha256": "f2154c2b3d0200b5fc651ac253ad30169610cf50c9d4ee85003a1648a76a794c",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 8,
+      "query_s": 236.06488490104675,
+      "search_s": 236.09771633148193,
+      "native_ms": 1881.0027479999999,
+      "confirmation": {
+        "key": "1_1_nf4_1_1",
+        "loss": 862.9584715,
+        "cost_s": 26.006650924682617,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_joint_1/confirmation/records.json",
+        "record_sha256": "eedc47a27e0308e1887e556daf4035d41d81d8d16b3f248a0b025c10bfbb7324",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.019999999999999574
+          },
+          {
+            "request": [
+              0,
+              "6"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.019999999999999574
+          },
+          {
+            "request": [
+              1,
+              "6"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "part": "impromptu",
+      "method": "joint",
+      "seed": 1,
+      "selected": "fp8_1_16_2_4",
+      "trace": [
+        {
+          "key": "bf16_0_0_2_4",
+          "loss": 1245.9415151111111,
+          "cost_s": 106.01912522315979,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/query_00/records.json",
+          "record_sha256": "e4d7ccab8a0a7d67f4d4b741293deb1ddc8514d57217a1f381dd9add8de9f22e",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "fp8_0_4_2_4",
+          "loss": 855.5656749722223,
+          "cost_s": 122.03919887542725,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/query_01/records.json",
+          "record_sha256": "688beb6b615274fa2694ffcdbef3d84f80cae0cdc8d734254500f6478dda40ab",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_4_4_8",
+          "loss": 638.6950155,
+          "cost_s": 112.01855397224426,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/query_02/records.json",
+          "record_sha256": "1a9e68bb2da8dfc9d1bfe4bd733d85124d1f11a83e5f347f2dfffcd369e49ec3",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_4_4_8",
+          "loss": 630.1949736111111,
+          "cost_s": 72.01282167434692,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/query_03/records.json",
+          "record_sha256": "e56f3a5550d50e3309a60df5a9c521bda601e8e7c49ce3f9b9476f07eb377a14",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_16_4_8",
+          "loss": 639.8006171944444,
+          "cost_s": 112.02765083312988,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/query_04/records.json",
+          "record_sha256": "71f0e8a7d8c0bfa34b9cb5e14735a0a70c3792105e29e21b4bf48d1fef46c121",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_0_16_4_8",
+          "loss": 969.1128038055556,
+          "cost_s": 128.0314610004425,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/query_05/records.json",
+          "record_sha256": "815831c533e28c47750c84de65ab858a373a99a7bfe7d7504941ee23d1c22373",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_16_2_4",
+          "loss": 576.2225670555556,
+          "cost_s": 110.02113056182861,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/query_06/records.json",
+          "record_sha256": "53ef18f6362c1b39e1da97fdfda869f43d8a1933d0ef1f1ebe856d7d80007e7b",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_16_2_4",
+          "loss": 577.3693938611111,
+          "cost_s": 70.01195740699768,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/query_07/records.json",
+          "record_sha256": "9a8ab67b28a5c630c0f1a7528a006f471100882b835af0639a81007b6ed50a5c",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 8,
+      "query_s": 832.1818995475769,
+      "search_s": 832.2347769737244,
+      "native_ms": 1245.9415151111111,
+      "confirmation": {
+        "key": "fp8_1_16_2_4",
+        "loss": 599.6273926944444,
+        "cost_s": 72.01518154144287,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/confirmation/records.json",
+        "record_sha256": "817115f7d01338447c74c1ffb2f7ead9d0b8bdeebdfcd0fb8dbb79cf8a65eee8",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              0,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.031666666666666655
+          },
+          {
+            "request": [
+              0,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.08375112106292948
+          },
+          {
+            "request": [
+              0,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12747732410702373
+          },
+          {
+            "request": [
+              0,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.094344327563676
+          },
+          {
+            "request": [
+              0,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              0,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              0,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13518241020358218
+          },
+          {
+            "request": [
+              0,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05000000000000001
+          },
+          {
+            "request": [
+              0,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              0,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2766666666666671
+          },
+          {
+            "request": [
+              0,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13046577717465963
+          },
+          {
+            "request": [
+              1,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              1,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.031666666666666655
+          },
+          {
+            "request": [
+              1,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.08375112106292948
+          },
+          {
+            "request": [
+              1,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12747732410702373
+          },
+          {
+            "request": [
+              1,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.094344327563676
+          },
+          {
+            "request": [
+              1,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              1,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              1,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13518241020358218
+          },
+          {
+            "request": [
+              1,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05000000000000001
+          },
+          {
+            "request": [
+              1,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              1,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2766666666666671
+          },
+          {
+            "request": [
+              1,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13046577717465963
+          },
+          {
+            "request": [
+              2,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              2,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.031666666666666655
+          },
+          {
+            "request": [
+              2,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.08375112106292948
+          },
+          {
+            "request": [
+              2,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12747732410702373
+          },
+          {
+            "request": [
+              2,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.094344327563676
+          },
+          {
+            "request": [
+              2,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              2,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              2,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13518241020358218
+          },
+          {
+            "request": [
+              2,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05000000000000001
+          },
+          {
+            "request": [
+              2,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              2,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2766666666666671
+          },
+          {
+            "request": [
+              2,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.13046577717465963
+          }
+        ]
+      },
+      "cache_cleanup": {
+        "path": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_joint_1/cache",
+        "files": 1337,
+        "bytes": 97305041,
+        "wall_s": 0.04613971710205078
+      }
+    },
+    {
+      "part": "minddrive",
+      "method": "joint",
+      "seed": 1,
+      "selected": "1_3_1_1",
+      "trace": [
+        {
+          "key": "0_0_0_0",
+          "loss": 385.273997,
+          "cost_s": 32.00589036941528,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_1/query_00/evaluation/records.json",
+          "record_sha256": "76fa9cb636ae23208e5d5602956f8a15472ed4e5b6e2d8f4a9f4fc682162c511",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_6_0_0",
+          "loss": 330.68163400000003,
+          "cost_s": 30.00481605529785,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_1/query_01/evaluation/records.json",
+          "record_sha256": "3d4766a2a92072711fb23e7b1e429ed200e1fb0985ade72513c56d6a33bcc00b",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_6_1_1",
+          "loss": 267.5631241666667,
+          "cost_s": 154.023592710495,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_1/query_02/evaluation/records.json",
+          "record_sha256": "5aed4a902fc8aa1bb83e852e088f622f861ca8a35109e5783f72da179f780644",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_6_1_1",
+          "loss": 276.11588766666665,
+          "cost_s": 152.0258207321167,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_1/query_03/evaluation/records.json",
+          "record_sha256": "ebd222b64c64f18b9e41b07e398093a2ef80b78e34d793448f67fb67b2ca47c5",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_3_1_1",
+          "loss": 267.60778275,
+          "cost_s": 152.04040217399597,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_1/query_04/evaluation/records.json",
+          "record_sha256": "1c21c2b772a40313488df7f6e841cab5e5c48ecceb80dcd63f5c4036a9845e4f",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_3_1_0",
+          "loss": 315.25245475,
+          "cost_s": 30.006211519241333,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_1/query_05/evaluation/records.json",
+          "record_sha256": "914c56086ff76d682968687577a452108889528e18eae8286e70c76a5cf6ca7d",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "0_3_1_1",
+          "loss": 300.37715125,
+          "cost_s": 152.02961015701294,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_1/query_06/evaluation/records.json",
+          "record_sha256": "a8e7a5ee3048fedbee92f81d9da00c86e41515e91f735d0bc58a4fa0a0272aa0",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_3_1_1",
+          "loss": 267.6414716666667,
+          "cost_s": 152.024512052536,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_1/query_07/evaluation/records.json",
+          "record_sha256": "f682cb10cc3da6821d013f083365e00858a274878dc1274a882f45a7df81e868",
+          "repeat": 1,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 8,
+      "query_s": 854.1608557701111,
+      "search_s": 854.2445538043976,
+      "native_ms": 385.273997,
+      "confirmation": {
+        "key": "1_3_1_1",
+        "loss": 272.8578225,
+        "cost_s": 154.0421540737152,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_joint_1/confirmation/evaluation/records.json",
+        "record_sha256": "31e1b032aeac16319e1dd3b3fcf67aefe72688c1fc904195fdbab09ffb4026f6",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0001690468802824636
+          },
+          {
+            "request": [
+              0,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0004774909266796139
+          },
+          {
+            "request": [
+              0,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00020278782245517724
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002513297767309511
+          },
+          {
+            "request": [
+              0,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00014783586093298866
+          },
+          {
+            "request": [
+              0,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0004461919831553791
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0001690468802824636
+          },
+          {
+            "request": [
+              1,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0004774909266796139
+          },
+          {
+            "request": [
+              1,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00020278782245517724
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002513297767309511
+          },
+          {
+            "request": [
+              1,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00014783586093298866
+          },
+          {
+            "request": [
+              1,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0004461919831553791
+          }
+        ]
+      }
+    },
+    {
+      "part": "safeauto",
+      "method": "forward",
+      "seed": 1,
+      "selected": "1_1_nf4_1_1",
+      "trace": [
+        {
+          "key": "0_0_fp16_0_0",
+          "loss": 1906.9427156666666,
+          "cost_s": 34.00575804710388,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_1/query_00/records.json",
+          "record_sha256": "af630116ed11d600767e761f0562c73edf8a793dceda3789678c78fc3700c74a",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_0_fp16_0_0",
+          "loss": 1727.5701131666667,
+          "cost_s": 32.01089334487915,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_1/query_01/records.json",
+          "record_sha256": "637aff0e2846c1b6c08d47d18c3e1cced796e0a7460e483cb0834a761c080d0f",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_1_fp16_0_0",
+          "loss": 1265.4288056666667,
+          "cost_s": 26.008052110671997,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_1/query_02/records.json",
+          "record_sha256": "d0a7646c94357309b9336aa3a6a19a66fdb211f8f491cec5b4dfa3dbad573e1c",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_1_nf4_0_0",
+          "loss": 1062.065758,
+          "cost_s": 24.005746126174927,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_1/query_03/records.json",
+          "record_sha256": "cb0718fbc79836a2aeac51cf032626a79dc487f6a80ab17b6caa390c59665104",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_fp4_0_0",
+          "loss": 1067.7306558333332,
+          "cost_s": 24.005200386047363,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_1/query_04/records.json",
+          "record_sha256": "16ee0b0f9472ef15628f45efafddb05dab6684872750fdb6cd22a8d44a6a82a6",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_nf4_1_0",
+          "loss": 924.9336505,
+          "cost_s": 22.004819869995117,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_1/query_05/records.json",
+          "record_sha256": "3be73949bee47ce278b3497cd805b91765feb1dab2883341720d1e259391a05e",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_1_nf4_1_1",
+          "loss": 862.4469591666667,
+          "cost_s": 26.004973649978638,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_1/query_06/records.json",
+          "record_sha256": "868135dc839f40f119a5fff762a0ee305b72be5203a64f7c575282dce64fb968",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 7,
+      "query_s": 188.04544353485107,
+      "search_s": 188.07741928100586,
+      "native_ms": 1906.9427156666666,
+      "confirmation": {
+        "key": "1_1_nf4_1_1",
+        "loss": 908.334334,
+        "cost_s": 28.008422374725342,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_forward_1/confirmation/records.json",
+        "record_sha256": "8dcecc1be6ed4b63342d91b36bffbb0be395084ef9464888605a349bc25762de",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.019999999999999574
+          },
+          {
+            "request": [
+              0,
+              "6"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.019999999999999574
+          },
+          {
+            "request": [
+              1,
+              "6"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "part": "impromptu",
+      "method": "forward",
+      "seed": 1,
+      "selected": "fp8_1_4_2_4",
+      "trace": [
+        {
+          "key": "bf16_0_0_2_4",
+          "loss": 1240.6172020555555,
+          "cost_s": 106.01920795440674,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_1/query_00/records.json",
+          "record_sha256": "86b2a01a954b7b78c8bae5fe869a518b986107f8ddfd31f21123bd18a84e5905",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "fp8_0_0_2_4",
+          "loss": 1022.2199081388889,
+          "cost_s": 124.01950311660767,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_1/query_01/records.json",
+          "record_sha256": "eb22aa099c8d7328b8833a58c077f6ddd93ed329e4564ad974ad232c4b4d324f",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_0_2_4",
+          "loss": 652.4036618055555,
+          "cost_s": 106.02834033966064,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_1/query_02/records.json",
+          "record_sha256": "9239aa87c91e6747bc3c99c23c371b411f5f82013ff3a57672b4b335a4636e94",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_4_2_4",
+          "loss": 581.66337825,
+          "cost_s": 110.01761531829834,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_1/query_03/records.json",
+          "record_sha256": "b06b98c6724546f94dc69453483e7cb2b1465c945650baf2faf20a4cf9e97834",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_16_2_4",
+          "loss": 583.5145798333333,
+          "cost_s": 110.01818442344666,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_1/query_04/records.json",
+          "record_sha256": "1da0636f94ef593894998c97ac0abed9ba598728644695f22f41a9eafa49d947",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "fp8_1_4_4_8",
+          "loss": 628.1275039444445,
+          "cost_s": 112.01991748809814,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_1/query_05/records.json",
+          "record_sha256": "d1bbaf6160369f375114dfda3ee0e46905ef8ab35529ce713b3bdb0be6dc767f",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 6,
+      "query_s": 668.1227686405182,
+      "search_s": 668.1703596115112,
+      "native_ms": 1240.6172020555555,
+      "confirmation": {
+        "key": "fp8_1_4_2_4",
+        "loss": 569.99429725,
+        "cost_s": 70.0112795829773,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_1/confirmation/records.json",
+        "record_sha256": "ec998f8430708a72cabdd24b9b2a1ca0c2e1b2d26b023c1dfbf8705442c23e18",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              0,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.034661152125560535
+          },
+          {
+            "request": [
+              0,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1642177526886695
+          },
+          {
+            "request": [
+              0,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.04037483025671561
+          },
+          {
+            "request": [
+              0,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10337959396220023
+          },
+          {
+            "request": [
+              0,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              0,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              0,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1400984469371591
+          },
+          {
+            "request": [
+              0,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05616639216384836
+          },
+          {
+            "request": [
+              0,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              0,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.27666666666666656
+          },
+          {
+            "request": [
+              0,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12720412860835076
+          },
+          {
+            "request": [
+              1,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              1,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.034661152125560535
+          },
+          {
+            "request": [
+              1,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1642177526886695
+          },
+          {
+            "request": [
+              1,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.04037483025671561
+          },
+          {
+            "request": [
+              1,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10337959396220023
+          },
+          {
+            "request": [
+              1,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              1,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              1,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1400984469371591
+          },
+          {
+            "request": [
+              1,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05616639216384836
+          },
+          {
+            "request": [
+              1,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              1,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.27666666666666656
+          },
+          {
+            "request": [
+              1,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12720412860835076
+          },
+          {
+            "request": [
+              2,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.154269150262862
+          },
+          {
+            "request": [
+              2,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.034661152125560535
+          },
+          {
+            "request": [
+              2,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1642177526886695
+          },
+          {
+            "request": [
+              2,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.04037483025671561
+          },
+          {
+            "request": [
+              2,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10337959396220023
+          },
+          {
+            "request": [
+              2,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.043328245008187306
+          },
+          {
+            "request": [
+              2,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.17836597110608848
+          },
+          {
+            "request": [
+              2,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.1400984469371591
+          },
+          {
+            "request": [
+              2,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05616639216384836
+          },
+          {
+            "request": [
+              2,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.016666666666666313
+          },
+          {
+            "request": [
+              2,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.27666666666666656
+          },
+          {
+            "request": [
+              2,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.12720412860835076
+          }
+        ]
+      },
+      "cache_cleanup": {
+        "path": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_forward_1/cache",
+        "files": 1243,
+        "bytes": 84528492,
+        "wall_s": 0.03323650360107422
+      }
+    },
+    {
+      "part": "minddrive",
+      "method": "forward",
+      "seed": 1,
+      "selected": "1_6_1_1",
+      "trace": [
+        {
+          "key": "0_0_0_0",
+          "loss": 380.3209325,
+          "cost_s": 32.00655150413513,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_1/query_00/evaluation/records.json",
+          "record_sha256": "31df8b262de884ba18363b15ef20ed2122f262e1ce635c435786e7dd367cec6e",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_0_0_0",
+          "loss": 359.79318525,
+          "cost_s": 32.007959842681885,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_1/query_01/evaluation/records.json",
+          "record_sha256": "5b1d6dffc4eb81a7d46cb08174e6514cb065c47632638bf4d51faf2dfceb6c3d",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_6_0_0",
+          "loss": 327.86313516666667,
+          "cost_s": 30.00634455680847,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_1/query_02/evaluation/records.json",
+          "record_sha256": "6d835f5531980aade56dc0df4ec3b500e5499eef3077416c1c486dc3b479042e",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_3_0_0",
+          "loss": 330.419648,
+          "cost_s": 28.005407094955444,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_1/query_03/evaluation/records.json",
+          "record_sha256": "cdff9e1500cadc0bf3991eb5f2b8cd3ba06f8727365cd5ccaf21d31810b75cd0",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_6_1_0",
+          "loss": 315.4298049166667,
+          "cost_s": 28.006463289260864,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_1/query_04/evaluation/records.json",
+          "record_sha256": "ceb99f3a037f24b9845a3fbec72428600b6a4ef33cc40df1d8da62e18dea4d0f",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        },
+        {
+          "key": "1_6_1_1",
+          "loss": 277.477455,
+          "cost_s": 152.0246593952179,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_1/query_05/evaluation/records.json",
+          "record_sha256": "82f00e63797fc1844bfc203161f2c13e2cae613ae62990c87f1a3a4c0bb0b456",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 6,
+      "query_s": 302.0573856830597,
+      "search_s": 302.156836271286,
+      "native_ms": 380.3209325,
+      "confirmation": {
+        "key": "1_6_1_1",
+        "loss": 273.34251558333335,
+        "cost_s": 152.03478002548218,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_forward_1/confirmation/evaluation/records.json",
+        "record_sha256": "581a4a7ff09a8d56ef70888249443d308d045a63601e40ee172b921a7a7b32b9",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00015493166601343884
+          },
+          {
+            "request": [
+              0,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0003716755761191573
+          },
+          {
+            "request": [
+              0,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00024439366042324
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002728106482563051
+          },
+          {
+            "request": [
+              0,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0001605844667279947
+          },
+          {
+            "request": [
+              0,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00011498475055377276
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00015493166601343884
+          },
+          {
+            "request": [
+              1,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0003716755761191573
+          },
+          {
+            "request": [
+              1,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00024439366042324
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002728106482563051
+          },
+          {
+            "request": [
+              1,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0001605844667279947
+          },
+          {
+            "request": [
+              1,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00011498475055377276
+          }
+        ]
+      }
+    },
+    {
+      "part": "safeauto",
+      "method": "fixed",
+      "seed": 1,
+      "selected": "1_1_fp4_1_1",
+      "trace": [
+        {
+          "key": "0_0_fp16_0_0",
+          "loss": 1914.9669763333334,
+          "cost_s": 32.00594210624695,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_fixed_1/query_00/records.json",
+          "record_sha256": "3b1d4eb476903167406080bb68e95f8cc512a38ad6a941a1191cac432f1f82ce",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_1_fp4_1_1",
+          "loss": 909.3505085,
+          "cost_s": 28.00904393196106,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_fixed_1/query_01/records.json",
+          "record_sha256": "61ad9b943e7631ce17cb58d1e7e7312fda40a4b24a64e3001c863b26b7af8b98",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 2,
+      "query_s": 60.01498603820801,
+      "search_s": 60.02078986167908,
+      "native_ms": 1914.9669763333334,
+      "confirmation": {
+        "key": "1_1_fp4_1_1",
+        "loss": 869.4404285,
+        "cost_s": 28.007304906845093,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/safeauto_fixed_1/confirmation/records.json",
+        "record_sha256": "32c6ccadda994a7922c905f696661da2275f7d05e822202a3b46ffa26b2b3bf2",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2900000000000027
+          },
+          {
+            "request": [
+              0,
+              "6"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": true,
+            "bounded": true,
+            "delta": 0.0
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.2900000000000027
+          },
+          {
+            "request": [
+              1,
+              "6"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0600000000000005
+          }
+        ]
+      }
+    },
+    {
+      "part": "impromptu",
+      "method": "fixed",
+      "seed": 1,
+      "selected": "fp8_1_16_4_8",
+      "trace": [
+        {
+          "key": "bf16_0_0_2_4",
+          "loss": 1247.9901271111112,
+          "cost_s": 106.01794910430908,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_fixed_1/query_00/records.json",
+          "record_sha256": "6b3487bb3604eb38bf831d83bd837d5d4a4f7812370164e3e9f735d4fd2286b8",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "fp8_1_16_4_8",
+          "loss": 650.5648929722222,
+          "cost_s": 114.03121304512024,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_fixed_1/query_01/records.json",
+          "record_sha256": "d8085c0e15ff6a62c432aed2131ef13a48b0e75287802f42d788bab12dfcec7c",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 2,
+      "query_s": 220.04916214942932,
+      "search_s": 220.0616238117218,
+      "native_ms": 1247.9901271111112,
+      "confirmation": {
+        "key": "fp8_1_16_4_8",
+        "loss": 655.1161455277778,
+        "cost_s": 74.02259564399719,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_fixed_1/confirmation/records.json",
+        "record_sha256": "9ab6f6c54a2be47bd3b03a09b6a71be7dc984734baa858dd8d687838eeba4fb5",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.11457735400471282
+          },
+          {
+            "request": [
+              0,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06183274395154412
+          },
+          {
+            "request": [
+              0,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05492653559269173
+          },
+          {
+            "request": [
+              0,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.07111153061201522
+          },
+          {
+            "request": [
+              0,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0980766019153944
+          },
+          {
+            "request": [
+              0,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.056948448838183396
+          },
+          {
+            "request": [
+              0,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20769719072139184
+          },
+          {
+            "request": [
+              0,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20270832404815844
+          },
+          {
+            "request": [
+              0,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10677073180627142
+          },
+          {
+            "request": [
+              0,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05666666666666605
+          },
+          {
+            "request": [
+              0,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06666666666666643
+          },
+          {
+            "request": [
+              0,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10333333333333321
+          },
+          {
+            "request": [
+              1,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.11457735400471282
+          },
+          {
+            "request": [
+              1,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06183274395154412
+          },
+          {
+            "request": [
+              1,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05492653559269173
+          },
+          {
+            "request": [
+              1,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.07111153061201522
+          },
+          {
+            "request": [
+              1,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0980766019153944
+          },
+          {
+            "request": [
+              1,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.056948448838183396
+          },
+          {
+            "request": [
+              1,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20769719072139184
+          },
+          {
+            "request": [
+              1,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20270832404815844
+          },
+          {
+            "request": [
+              1,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10677073180627142
+          },
+          {
+            "request": [
+              1,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05666666666666605
+          },
+          {
+            "request": [
+              1,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06666666666666643
+          },
+          {
+            "request": [
+              1,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10333333333333321
+          },
+          {
+            "request": [
+              2,
+              0
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.11457735400471282
+          },
+          {
+            "request": [
+              2,
+              1
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06183274395154412
+          },
+          {
+            "request": [
+              2,
+              2
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05492653559269173
+          },
+          {
+            "request": [
+              2,
+              3
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.07111153061201522
+          },
+          {
+            "request": [
+              2,
+              4
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0980766019153944
+          },
+          {
+            "request": [
+              2,
+              5
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.056948448838183396
+          },
+          {
+            "request": [
+              2,
+              6
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20769719072139184
+          },
+          {
+            "request": [
+              2,
+              7
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.20270832404815844
+          },
+          {
+            "request": [
+              2,
+              8
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10677073180627142
+          },
+          {
+            "request": [
+              2,
+              9
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.05666666666666605
+          },
+          {
+            "request": [
+              2,
+              10
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.06666666666666643
+          },
+          {
+            "request": [
+              2,
+              11
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.10333333333333321
+          }
+        ]
+      },
+      "cache_cleanup": {
+        "path": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/impromptu_fixed_1/cache",
+        "files": 385,
+        "bytes": 23897844,
+        "wall_s": 0.021370410919189453
+      }
+    },
+    {
+      "part": "minddrive",
+      "method": "fixed",
+      "seed": 1,
+      "selected": "1_6_1_1",
+      "trace": [
+        {
+          "key": "0_0_0_0",
+          "loss": 398.26084983333334,
+          "cost_s": 30.00533699989319,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_fixed_1/query_00/evaluation/records.json",
+          "record_sha256": "946ab3b22a455743564e7a0c4d0a92aa383f552c1e0fc38c5a4f2623b3bc8e8f",
+          "repeat": 0,
+          "qualified": true,
+          "exact": true
+        },
+        {
+          "key": "1_6_1_1",
+          "loss": 271.7804255,
+          "cost_s": 152.04346227645874,
+          "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_fixed_1/query_01/evaluation/records.json",
+          "record_sha256": "5e787d50d726be6b1b9b8cfe5bed6d4f343c846aee61dbb0f19b2d68a4226b08",
+          "repeat": 0,
+          "qualified": true,
+          "exact": false
+        }
+      ],
+      "queries": 2,
+      "query_s": 182.04879927635193,
+      "search_s": 182.06943106651306,
+      "native_ms": 398.26084983333334,
+      "confirmation": {
+        "key": "1_6_1_1",
+        "loss": 275.70831983333335,
+        "cost_s": 152.02389931678772,
+        "record": "/home/stark/Code/OverDrive/runs/streaming/interaction_20261103/live_search/minddrive_fixed_1/confirmation/evaluation/records.json",
+        "record_sha256": "a176b5ce8e4b41f5817554e2dbc5229913f4ce82231064d310f04c0b649e70b5",
+        "exact": false,
+        "bounded": true,
+        "checks": [
+          {
+            "request": [
+              0,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00020727214712375615
+          },
+          {
+            "request": [
+              0,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0003855429752205241
+          },
+          {
+            "request": [
+              0,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002317607470550231
+          },
+          {
+            "request": [
+              0,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00035625391663418436
+          },
+          {
+            "request": [
+              0,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00016542368902725769
+          },
+          {
+            "request": [
+              0,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 9.619516136060253e-05
+          },
+          {
+            "request": [
+              1,
+              "0"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00020727214712375615
+          },
+          {
+            "request": [
+              1,
+              "1"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0003855429752205241
+          },
+          {
+            "request": [
+              1,
+              "2"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.0002317607470550231
+          },
+          {
+            "request": [
+              1,
+              "3"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00035625391663418436
+          },
+          {
+            "request": [
+              1,
+              "4"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 0.00016542368902725769
+          },
+          {
+            "request": [
+              1,
+              "5"
+            ],
+            "exact": false,
+            "bounded": true,
+            "delta": 9.619516136060253e-05
+          }
+        ]
+      }
+    }
+  ],
+  "error": null,
+  "agent_calls": 0
+}

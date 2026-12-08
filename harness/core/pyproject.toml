@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avh"
+version = "0.1.0"
+description = "OverDrive harness core: driver, event aggregation, metrics"
+requires-python = ">=3.11"
+dependencies = ["avh-sdk", "pyarrow", "duckdb", "pandas", "pyyaml"]
+
+[project.scripts]
+avh = "avh.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["avh", "avh.*"]

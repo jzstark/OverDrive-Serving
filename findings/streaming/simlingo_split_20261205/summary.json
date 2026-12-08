@@ -1,0 +1,53 @@
+{
+ "space": {
+  "factors": [
+   "graph",
+   "compile",
+   "kv",
+   "unused",
+   "lora",
+   "packed",
+   "position"
+  ],
+  "legal_configurations": 96,
+  "dependency": "kv needs graph=graph"
+ },
+ "gate": {
+  "configurations": 96,
+  "failures": 0,
+  "exact_on_8_frames": 96,
+  "original_call_ms": 97.91779372608289,
+  "fastest_call_ms": 45.122662326321006
+ },
+ "searches": [
+  {
+   "rep": 0,
+   "queries": 8,
+   "search_s": 65.38596452120692,
+   "confirmation_s": 8.880464771995321,
+   "total_min": 1.2377738215533707,
+   "selected_key": "compile=1,graph=graph,kv=0,lora=1,packed=1,position=1,unused=1",
+   "original_ms": 121.1064778472064,
+   "confirmed_ms": 81.86089637456462,
+   "confirmed_exact": "16/16"
+  },
+  {
+   "rep": 1,
+   "queries": 8,
+   "search_s": 64.91112015000544,
+   "confirmation_s": 8.405687428079545,
+   "total_min": 1.2219467929680832,
+   "selected_key": "compile=1,graph=graph,kv=0,lora=1,packed=1,position=1,unused=1",
+   "original_ms": 115.94105296535417,
+   "confirmed_ms": 78.92488733341452,
+   "confirmed_exact": "16/16"
+  }
+ ],
+ "sources_sha256": {
+  "runs/streaming/simlingo_split_20261205/gate.jsonl": "7f9cf36de9df1b33f272fb38c5230ac3d883b623864d863576e3070abf5476c9",
+  "runs/streaming/simlingo_split_20261205/search_0.json": "77526b94fd77d0e052214ac47172b262ecd844e9a89190b3b2d9bb839c9db896",
+  "runs/streaming/simlingo_split_20261205/search_1.json": "743404e3480e69b68c5d2ee8ed069abd6c1854d1b5597321f425ecaae27f6e85",
+  "overdrive/overdrive/backends/pytorch_graph.py": "2d1a02f507e4a4c4589599508b2810d5239b533e61ed2fda08f826fc5ca9c682",
+  "overdrive/overdrive/space.py": "6878232b15fe33f1118421e3d5e21260c909f37b81ce75facc6aaba84ab042b7"
+ }
+}
